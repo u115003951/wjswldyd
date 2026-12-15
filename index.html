@@ -1029,77 +1029,64 @@
       renderHome() {
         const root = document.getElementById("app-root");
         root.innerHTML = `
-          <div class="max-w-3xl mx-auto py-4 sm:py-8 space-y-8">
-            <div class="text-center space-y-2.5">
-              <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 dark:bg-blue-950 dark:text-blue-300 border border-blue-200 dark:border-blue-800">
-                專業醫學與生命科學刷題系統
-              </span>
-              <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-tight">請選擇要練習的題庫科目</h2>
-              <p class="text-sm text-slate-500 dark:text-slate-400">題庫更新自動保留既有作答紀錄、錯題本與書籤進度</p>
+          <div class="max-w-3xl mx-auto py-8 sm:py-14 space-y-10">
+            <div class="text-center space-y-2">
+              <h2 class="text-2xl sm:text-3xl font-semibold text-zinc-900 dark:text-zinc-50 tracking-tight">請選擇練習科目</h2>
+              <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400">題庫更新自動保留既有作答紀錄、錯題本與書籤進度</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-5">
-              <button onclick="App.selectSubject('biology')" class="group text-left bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800 hover:border-emerald-500 dark:hover:border-emerald-500 rounded-2xl p-6 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
-                <div class="space-y-4">
-                  <div class="w-12 h-12 rounded-2xl bg-emerald-100 dark:bg-emerald-950 text-emerald-600 dark:text-emerald-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-                    <i data-lucide="dna" class="w-6 h-6"></i>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 sm:gap-4">
+              <button onclick="App.selectSubject('biology')" class="group text-left bg-white dark:bg-[#121215] border border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 rounded-2xl p-6 h-40 hover:-translate-y-0.5 transition-all flex flex-col justify-between">
+                <div class="flex items-center justify-between w-full">
+                  <div class="w-10 h-10 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/70 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 group-hover:text-emerald-400 group-hover:border-emerald-500/30 flex items-center justify-center transition-colors">
+                    <i data-lucide="dna" class="w-5 h-5"></i>
                   </div>
-                  <div>
-                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">生物題庫</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">細胞學、代謝、遺傳與生理學核心題庫</p>
-                  </div>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-zinc-400 dark:text-zinc-600 group-hover:text-zinc-900 dark:group-hover:text-zinc-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
                 </div>
-                <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold text-emerald-600 dark:text-emerald-400">
-                  <span>進入學習與模擬考</span>
-                  <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                <div>
+                  <h3 class="text-lg font-semibold text-zinc-900 dark:text-zinc-100 tracking-tight">生物題庫</h3>
+                  <p class="text-[11px] font-mono text-zinc-400 dark:text-zinc-500 mt-0.5">Biology</p>
                 </div>
               </button>
 
-              <button onclick="App.selectSubject('chemistry')" class="group text-left bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800 hover:border-blue-500 dark:hover:border-blue-500 rounded-2xl p-6 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
-                <div class="space-y-4">
-                  <div class="w-12 h-12 rounded-2xl bg-blue-100 dark:bg-blue-950 text-blue-600 dark:text-blue-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-                    <i data-lucide="flask-conical" class="w-6 h-6"></i>
+              <button onclick="App.selectSubject('chemistry')" class="group text-left bg-white dark:bg-[#121215] border border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 rounded-2xl p-6 h-40 hover:-translate-y-0.5 transition-all flex flex-col justify-between">
+                <div class="flex items-center justify-between w-full">
+                  <div class="w-10 h-10 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/70 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 group-hover:text-sky-400 group-hover:border-sky-500/30 flex items-center justify-center transition-colors">
+                    <i data-lucide="flask-conical" class="w-5 h-5"></i>
                   </div>
-                  <div>
-                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">化學題庫</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">普通化學、有機化學、酸鹼與電化學計算</p>
-                  </div>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-zinc-400 dark:text-zinc-600 group-hover:text-zinc-900 dark:group-hover:text-zinc-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
                 </div>
-                <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold text-blue-600 dark:text-blue-400">
-                  <span>進入學習與模擬考</span>
-                  <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                <div>
+                  <h3 class="text-lg font-semibold text-zinc-900 dark:text-zinc-100 tracking-tight">化學題庫</h3>
+                  <p class="text-[11px] font-mono text-zinc-400 dark:text-zinc-500 mt-0.5">Chemistry</p>
                 </div>
               </button>
 
-              <button onclick="App.selectSubject('custom')" class="group text-left bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800 hover:border-amber-500 dark:hover:border-amber-500 rounded-2xl p-6 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
-                <div class="space-y-4">
-                  <div class="w-12 h-12 rounded-2xl bg-amber-100 dark:bg-amber-950 text-amber-600 dark:text-amber-400 flex items-center justify-center group-hover:scale-105 transition-transform">
-                    <i data-lucide="folder-plus" class="w-6 h-6"></i>
+              <button onclick="App.selectSubject('custom')" class="group text-left bg-white dark:bg-[#121215] border border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 rounded-2xl p-6 h-40 hover:-translate-y-0.5 transition-all flex flex-col justify-between">
+                <div class="flex items-center justify-between w-full">
+                  <div class="w-10 h-10 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/70 dark:border-zinc-800 text-zinc-700 dark:text-zinc-300 group-hover:text-amber-400 group-hover:border-amber-500/30 flex items-center justify-center transition-colors">
+                    <i data-lucide="folder-plus" class="w-5 h-5"></i>
                   </div>
-                  <div>
-                    <h3 class="text-xl font-bold text-slate-900 dark:text-white">自訂題庫</h3>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">支援無上限自訂題庫分類與千頁 PDF 智慧匯入</p>
-                  </div>
+                  <i data-lucide="arrow-up-right" class="w-4 h-4 text-zinc-400 dark:text-zinc-600 group-hover:text-zinc-900 dark:group-hover:text-zinc-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all"></i>
                 </div>
-                <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-xs font-semibold text-amber-600 dark:text-amber-400">
-                  <span>開啟個人專屬題庫</span>
-                  <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-1 transition-transform"></i>
+                <div>
+                  <h3 class="text-lg font-semibold text-zinc-900 dark:text-zinc-100 tracking-tight">自訂題庫</h3>
+                  <p class="text-[11px] font-mono text-zinc-400 dark:text-zinc-500 mt-0.5">Custom PDF</p>
                 </div>
               </button>
             </div>
 
-            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
+            <div class="bg-white/70 dark:bg-[#121215]/80 border border-zinc-200/70 dark:border-zinc-800/80 rounded-xl px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-2.5 text-xs text-zinc-500 dark:text-zinc-400">
               <div class="flex items-center gap-2">
-                <i data-lucide="cloud" class="w-4 h-4 text-blue-500 shrink-0"></i>
+                <i data-lucide="cloud" class="w-3.5 h-3.5 text-zinc-400 shrink-0"></i>
                 <span>支援 6 碼跨裝置進度同步（自動以單題為單位智慧合併學習與測驗紀錄）</span>
               </div>
-              <button onclick="App.openSyncModal()" class="text-blue-600 dark:text-blue-400 font-semibold hover:underline shrink-0">設定同步代碼 →</button>
+              <button onclick="App.openSyncModal()" class="text-zinc-800 dark:text-zinc-200 font-medium hover:underline shrink-0">設定同步代碼 →</button>
             </div>
           </div>
         `;
         lucide.createIcons();
       },
-
       /**
        * =====================================================================
        * 화면 2: 과목 대시보드 (커스텀 다중 슬롯 바 + 상단 4대 모의고사/랭킹 메뉴)
