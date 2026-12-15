@@ -555,8 +555,8 @@
         reasons.push("정답 확인필요");
       }
 
-     // 본문 내 그림/표/공통 지문 + 화학 도표·구조식·데이터 참조 키워드 자동 탐지
-      const visualRefRegex = /(following\s+questions?\s+refer\s+to|questions?\s+(?:below|\d+\s*[-–~to]+\s*\d+)\s+refer\s+to|refer\s+to\s+(?:the\s+)?(?:following|figure|diagram|graph|table|chart|illustration|pedigree|cladogram|tree|model|data|scheme)|use\s+(?:the\s+)?(?:following\s+)?(?:figure|diagram|graph|table|chart|illustration|pedigree|cladogram|tree|model|information|data)\s+to\s+answer|(?:figure|table|diagram|graph|chart|scheme|curve)\s+(?:below|above|\d+(?:\.\d+)?)|shown\s+(?:below|above|at\s+right|at\s+left)|represented\s+(?:below|above)|accompanying\s+(?:figure|diagram|graph|table)|following\s+(?:reaction|equilibrium|structures?|compounds?|molecules?|liquids?|substances?|species|data)|(?:lowest|highest)\s+(?:viscosity|boiling\s+point|melting\s+point|vapor\s+pressure)|(?:phase|energy|orbital)\s+diagram|(?:titration|heating|cooling)\s+curve|(?:lewis|structural)\s+formula|voltaic\s+cell|galvanic\s+cell|如右圖|如下圖|如上圖|附圖|下表|上表)/i;
+     // 본문 내 그림/표/공통 지문 + 실제 도표/곡선/회로 참조 키워드만 탐지
+      const visualRefRegex = /(following\s+questions?\s+refer\s+to|questions?\s+(?:below|\d+\s*[-–~to]+\s*\d+)\s+refer\s+to|refer\s+to\s+(?:the\s+)?(?:following|figure|diagram|graph|table|chart|illustration|pedigree|cladogram|tree|model|data|scheme)|use\s+(?:the\s+)?(?:following\s+)?(?:figure|diagram|graph|table|chart|illustration|pedigree|cladogram|tree|model|information|data)\s+to\s+answer|(?:figure|table|diagram|graph|chart|scheme|curve)\s+(?:below|above|\d+(?:\.\d+)?)|shown\s+(?:below|above|at\s+right|at\s+left)|represented\s+(?:below|above)|accompanying\s+(?:figure|diagram|graph|table)|(?:phase|energy|orbital)\s+diagram|(?:titration|heating|cooling)\s+curve|(?:lewis|structural)\s+formula|voltaic\s+cell|galvanic\s+cell|如右圖|如下圖|如上圖|附圖|下表|上表)/i;
       if ((q.needsImage || visualRefRegex.test(plainText)) && !q.image) {
         reasons.push("그림/공통지문 미첨부");
       }
