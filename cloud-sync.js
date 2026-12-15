@@ -224,6 +224,20 @@ const CloudSync = {
   /**
    * 6자리 코드 최초 바인딩(랜덤 전용) 또는 기기 간 양방향 병합(기존 코드만 허용)
    */
+  generateRandomCode() {
+    const chars = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    let code = "";
+    for (let i = 0; i < 6; i++) {
+      code += chars[Math.floor(Math.random() * chars.length)];
+    }
+    return code;
+  },
+
+  async createAutoSyncProfile(rawNickname = "匿名考生") {
+    const code = this.generateRandomCode();
+    const res = await this.bindAndSync(code, rawNickname, true);
+    return { code, ...res };
+  },
   async bindAndSync(rawCode, rawNickname, allowCreate = false) {
     const code = (rawCode || "").trim().toUpperCase();
     if (!/^[A-Z2-9]{6}$/.test(code)) {
