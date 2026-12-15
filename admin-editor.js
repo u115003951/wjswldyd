@@ -92,6 +92,8 @@
       return text.trim();
     }
   };
+
+  /**
    * 3. 대용량(1,200p+) 논블로킹 PDF 청크 파서
    */
   const PdfChunkParser = {
