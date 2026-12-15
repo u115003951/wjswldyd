@@ -222,6 +222,10 @@
             curQ.pageHasImage = true;
           }
 
+          for (const rawLine of lines) {
+            const trimmed = rawLine.trim();
+            if (!trimmed) continue;
+
             if (/^(Chapter\s+\d+[:\s].+|第\s*\d+\s*章.+)/i.test(trimmed)) {
               finalizeQuestion();
               pendingSharedStem = "";
@@ -263,15 +267,15 @@
                   ? `[공통 지문] ${pendingSharedStem.trim()}\n\n${qStartMatch[2]}`
                   : qStartMatch[2];
                 curQ = {
-                chapterId: currentChapter.id,
-                rawStem: stemText,
-                rawOptions: [],
-                answerIndex: null,
-                rawExplanation: "",
-                sourcePage: pageNum,
-                forceNeedsImage: hasShared,
-                pageHasImage
-              };
+                  chapterId: currentChapter.id,
+                  rawStem: combinedStem,
+                  rawOptions: [],
+                  answerIndex: null,
+                  rawExplanation: "",
+                  sourcePage: pageNum,
+                  forceNeedsImage: hasShared,
+                  pageHasImage
+                };
                 pendingSharedStem = "";
                 collectingSharedStem = false;
                 curOptIdx = -1;
@@ -323,6 +327,7 @@
               curQ.rawStem += " " + trimmed;
             }
           }
+        }
 
         if (onProgress) onProgress(endPage, totalPages, questions.length);
         await new Promise((r) => setTimeout(r, 0));
