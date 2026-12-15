@@ -2237,43 +2237,50 @@
           this.state.view = "reviewList";
           const { subject, dataset } = this.state;
           const records = ProgressStore.getRecords(subject);
-  
+
           const filtered = dataset.questions.filter((q) => {
             const r = records[q.id];
             if (!r) return false;
             return type === "wrong" ? (r.testStatus === "wrong" && !r.graduated) : r.bookmarked;
           });
-  
+
           const title = type === "wrong" ? "錯題本清單（尚未畢業）" : "我的最愛書籤清單";
-  
+
           const root = document.getElementById("app-root");
           root.innerHTML = `
             <div class="max-w-3xl mx-auto space-y-4">
               <div class="flex items-center justify-between">
-                <button onclick="App.renderDashboard()" class="text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-blue-600 flex items-center gap-1">
+                <button onclick="App.renderDashboard()" class="text-xs font-medium text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 flex items-center gap-1 transition-colors">
                   <i data-lucide="arrow-left" class="w-4 h-4"></i> 返回題庫總覽
                 </button>
-                <h3 class="font-bold text-base">${title} (${filtered.length} 題)</h3>
+                <h3 class="font-semibold text-sm sm:text-base text-zinc-900 dark:text-zinc-100">${title} (${filtered.length} 題)</h3>
               </div>
               ${filtered.length === 0 ? `
-                <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-10 text-center text-sm text-slate-500">目前清單中沒有題目</div>
+                <div class="bg-white dark:bg-[#121215] border border-zinc-200/80 dark:border-zinc-800 rounded-2xl p-10 text-center text-sm text-zinc-500 dark:text-zinc-400">目前清單中沒有題目</div>
               ` : `
                 <div class="space-y-2.5">
                   ${filtered.map((q) => {
                     const ch = dataset.chapters.find((c) => c.id === q.chapterId);
                     const r = records[q.id];
                     return `
-                      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 flex items-center justify-between gap-4">
+                      <div class="bg-white dark:bg-[#121215] border border-zinc-200/80 dark:border-zinc-800 rounded-2xl p-4 flex items-center justify-between gap-4">
                         <div class="min-w-0">
-                          <div class="flex items-center gap-2 text-xs text-slate-400">
-                            <span class="font-semibold text-blue-600 dark:text-blue-400">${ch ? ch.title : q.chapterId}</span>
+                          <div class="flex items-center gap-2 text-xs text-zinc-400">
+                            <span class="font-medium text-zinc-700 dark:text-zinc-300">${ch ? ch.title : q.chapterId}</span>
                             <span>·</span>
                             <span class="font-mono">${q.id}</span>
-                            ${type === "wrong" ? `<span class="text-rose-500 font-semibold">熟練度 ${r.wrongStreak || 0}/2</span>` : ""}
+                            ${type === "wrong" ? `<span class="text-rose-500 font-medium">熟練度 ${r.wrongStreak || 0}/2</span>` : ""}
                           </div>
-                          <p class="text-sm font-medium text-slate-800 dark:text-slate-200 truncate mt-1">${this.stripHtml(q.questionHtml)}</p>
+                          <p class="text-sm font-medium text-zinc-800 dark:text-zinc-200 truncate mt-1">${this.stripHtml(q.questionHtml)}</p>
                         </div>
-                        <button onclick="App.openSingleQuestionInStudy('${q.id}')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shrink-0">前往學習</button>
+                        <div class="flex items-center gap-1.5 shrink-0">
+                          <button onclick="App.removeReviewItem('${type}', '${q.id}')" class="px-2.5 py-2 rounded-xl text-xs font-medium bg-zinc-100 hover:bg-rose-500/15 text-zinc-500 hover:text-rose-500 dark:bg-zinc-900 dark:hover:bg-rose-500/15 dark:text-zinc-400 dark:hover:text-rose-400 transition-colors" title="從清單移除">
+                            移除
+                          </button>
+                          <button onclick="App.openSingleQuestionInStudy('${q.id}')" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-zinc-900 hover:bg-zinc-800 text-white dark:bg-zinc-100 dark:hover:bg-white dark:text-zinc-950 transition-colors">
+                            前往學習
+                          </button>
+                        </div>
                       </div>
                     `;
                   }).join("")}
@@ -2283,7 +2290,20 @@
           `;
           lucide.createIcons();
         },
-  
+
+        removeReviewItem(type, questionId) {
+          const { subject } = this.state;
+          if (type === "wrong") {
+            ProgressStore.removeFromWrongList(subject, questionId);
+            this.showToast("已從錯題本移除");
+          } else {
+            ProgressStore.removeFromBookmarkList(subject, questionId);
+            this.showToast("已移除書籤");
+          }
+          this.renderReviewList(type);
+        },
+
+      
         openSingleQuestionInStudy(questionId) {
           const q = this.state.dataset.questions.find((item) => item.id === questionId);
           if (!q) return;
