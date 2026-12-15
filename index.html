@@ -1242,80 +1242,57 @@
           <div class="max-w-4xl mx-auto space-y-6">
             ${isCustom ? this.renderCustomSlotBarHtml() : ""}
 
-            <!-- 상단 액션 바: [隨機模擬考] [官方模擬考] [自由模擬考] [排行榜] -->
-            <div class="grid ${isCustom ? "grid-cols-1" : "grid-cols-2 sm:grid-cols-4"} gap-3">
-              ${!isCustom ? `
-                <button onclick="App.startOfficialExamA()" class="p-3.5 rounded-2xl bg-indigo-600 hover:bg-indigo-500 text-white text-left shadow-xs transition">
-                  <div class="flex items-center justify-between mb-1.5">
-                    <i data-lucide="shuffle" class="w-5 h-5"></i>
-                    <span class="text-[11px] bg-white/20 px-2 py-0.5 rounded-full">${Math.min(cfg.questionCount, questions.length)} 題 · ${cfg.durationMinutes}m</span>
-                  </div>
-                  <div class="font-bold text-sm">隨機模擬考</div>
-                  <div class="text-[11px] text-indigo-100 mt-0.5">常態隨機出題與計時</div>
-                </button>
-
-                <button onclick="App.openOfficialExamBSelector()" class="p-3.5 rounded-2xl bg-blue-600 hover:bg-blue-500 text-white text-left shadow-xs transition">
-                  <div class="flex items-center justify-between mb-1.5">
-                    <i data-lucide="file-check-2" class="w-5 h-5"></i>
-                    <span class="text-[11px] bg-white/20 px-2 py-0.5 rounded-full">${publishedSetsCount} 回已發布</span>
-                  </div>
-                  <div class="font-bold text-sm">官方模擬考</div>
-                  <div class="text-[11px] text-blue-100 mt-0.5">指定範圍回次與獨立榜單</div>
-                </button>
-              ` : ""}
-
-              <button onclick="App.openFreeExamSetup()" class="p-3.5 rounded-2xl bg-slate-800 hover:bg-slate-700 dark:bg-slate-800 dark:hover:bg-slate-700 text-white text-left shadow-xs transition">
-                <div class="flex items-center justify-between mb-1.5">
-                  <i data-lucide="sliders-horizontal" class="w-5 h-5"></i>
-                  <span class="text-[11px] bg-white/15 px-2 py-0.5 rounded-full">不限時</span>
-                </div>
-                <div class="font-bold text-sm">自由模擬考</div>
-                <div class="text-[11px] text-slate-300 mt-0.5">自選章節與題數個人練習</div>
-              </button>
-
-              ${!isCustom ? `
-                <button onclick="App.renderRankingView()" class="p-3.5 rounded-2xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-left shadow-xs transition">
-                  <div class="flex items-center justify-between mb-1.5">
-                    <i data-lucide="trophy" class="w-5 h-5"></i>
-                    <span class="text-[11px] bg-black/15 px-2 py-0.5 rounded-full font-semibold">即時</span>
-                  </div>
-                  <div class="font-bold text-sm">排行榜</div>
-                  <div class="text-[11px] text-slate-900/80 mt-0.5">隨機與官方模擬考成績榜</div>
-                </button>
-              ` : ""}
-            </div>
-
-            <!-- 오답 노트 & 북마크 퀵 카드 -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-              <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 flex items-center justify-between">
+            <!-- 상단 미니멀 3열 액션 바: [自由模擬考] [錯題本] [我的最愛] -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+              <!-- 1. 自由模擬考 -->
+              <div class="bg-white dark:bg-[#121215] border border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-700 rounded-2xl p-4 flex flex-col justify-between gap-3 transition-colors">
                 <div>
-                  <div class="flex items-center gap-2">
-                    <span class="font-bold text-sm text-rose-600 dark:text-rose-400 flex items-center gap-1.5">
-                      <i data-lucide="alert-circle" class="w-4 h-4"></i> 錯題本
+                  <div class="flex items-center justify-between">
+                    <span class="font-semibold text-sm text-zinc-900 dark:text-zinc-100 flex items-center gap-1.5">
+                      <i data-lucide="sliders-horizontal" class="w-4 h-4 text-zinc-500 dark:text-zinc-400"></i> 自由模擬考
                     </span>
-                    <span class="text-xs px-2 py-0.5 rounded-full bg-rose-100 text-rose-700 dark:bg-rose-950 dark:text-rose-300 font-semibold">${activeWrongs.length} 題待複習</span>
+                    <span class="text-[11px] font-mono px-2 py-0.5 rounded-md bg-zinc-100 dark:bg-zinc-900 text-zinc-500 dark:text-zinc-400 border border-zinc-200/60 dark:border-zinc-800">不限時</span>
                   </div>
-                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">重練連續答對 2 次自動「畢業」（已掌握 ${graduatedCount} 題）</p>
+                  <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5">自選章節範圍與題數，進行個人化模擬測驗</p>
                 </div>
-                <div class="flex items-center gap-1.5 shrink-0">
-                  <button onclick="App.renderReviewList('wrong')" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700">清單</button>
-                  <button onclick="App.startWrongReview()" ${activeWrongs.length === 0 ? "disabled" : ""} class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-rose-600 hover:bg-rose-500 disabled:opacity-40 text-white">重練錯題</button>
+                <div class="flex items-center justify-end pt-2 border-t border-zinc-100 dark:border-zinc-800/80">
+                  <button onclick="App.openFreeExamSetup()" class="w-full sm:w-auto px-3.5 py-1.5 rounded-xl text-xs font-medium bg-zinc-900 hover:bg-zinc-800 text-white dark:bg-zinc-100 dark:hover:bg-white dark:text-zinc-950 transition-colors">
+                    開始組卷 →
+                  </button>
                 </div>
               </div>
 
-              <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 flex items-center justify-between">
+              <!-- 2. 錯題本 -->
+              <div class="bg-white dark:bg-[#121215] border border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-700 rounded-2xl p-4 flex flex-col justify-between gap-3 transition-colors">
                 <div>
-                  <div class="flex items-center gap-2">
-                    <span class="font-bold text-sm text-amber-600 dark:text-amber-400 flex items-center gap-1.5">
-                      <i data-lucide="bookmark" class="w-4 h-4"></i> 我的最愛（書籤）
+                  <div class="flex items-center justify-between">
+                    <span class="font-semibold text-sm text-zinc-900 dark:text-zinc-100 flex items-center gap-1.5">
+                      <i data-lucide="alert-circle" class="w-4 h-4 text-rose-500"></i> 錯題本
                     </span>
-                    <span class="text-xs px-2 py-0.5 rounded-full bg-amber-100 text-amber-700 dark:bg-amber-950 dark:text-amber-300 font-semibold">${bookmarkedList.length} 題</span>
+                    <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/20">${activeWrongs.length} 題待複習</span>
                   </div>
-                  <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">收藏重點與易混淆題目，可隨時查看清單或連續複習</p>
+                  <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5">連續答對 2 次自動畢業（已掌握 ${graduatedCount} 題）</p>
                 </div>
-                <div class="flex items-center gap-1.5 shrink-0">
-                  <button onclick="App.renderReviewList('bookmark')" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700">清單</button>
-                  <button onclick="App.startBookmarkReview()" ${bookmarkedList.length === 0 ? "disabled" : ""} class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-amber-500 hover:bg-amber-400 disabled:opacity-40 text-slate-950">複習書籤</button>
+                <div class="flex items-center justify-end gap-1.5 pt-2 border-t border-zinc-100 dark:border-zinc-800/80">
+                  <button onclick="App.renderReviewList('wrong')" class="px-3 py-1.5 rounded-xl text-xs font-medium bg-zinc-100 hover:bg-zinc-200/80 text-zinc-700 dark:bg-zinc-900 dark:hover:bg-zinc-800 dark:text-zinc-300 transition-colors">清單</button>
+                  <button onclick="App.startWrongReview()" ${activeWrongs.length === 0 ? "disabled" : ""} class="px-3 py-1.5 rounded-xl text-xs font-medium bg-rose-600 hover:bg-rose-500 disabled:opacity-35 text-white transition-colors">重練錯題</button>
+                </div>
+              </div>
+
+              <!-- 3. 我的最愛（書籤） -->
+              <div class="bg-white dark:bg-[#121215] border border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-700 rounded-2xl p-4 flex flex-col justify-between gap-3 transition-colors">
+                <div>
+                  <div class="flex items-center justify-between">
+                    <span class="font-semibold text-sm text-zinc-900 dark:text-zinc-100 flex items-center gap-1.5">
+                      <i data-lucide="bookmark" class="w-4 h-4 text-amber-500"></i> 書籤
+                    </span>
+                    <span class="text-[11px] font-medium px-2 py-0.5 rounded-md bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20">${bookmarkedList.length} 題</span>
+                  </div>
+                  <p class="text-xs text-zinc-500 dark:text-zinc-400 mt-1.5">收藏重點與易混淆題目，隨時查看或連續複習</p>
+                </div>
+                <div class="flex items-center justify-end gap-1.5 pt-2 border-t border-zinc-100 dark:border-zinc-800/80">
+                  <button onclick="App.renderReviewList('bookmark')" class="px-3 py-1.5 rounded-xl text-xs font-medium bg-zinc-100 hover:bg-zinc-200/80 text-zinc-700 dark:bg-zinc-900 dark:hover:bg-zinc-800 dark:text-zinc-300 transition-colors">清單</button>
+                  <button onclick="App.startBookmarkReview()" ${bookmarkedList.length === 0 ? "disabled" : ""} class="px-3 py-1.5 rounded-xl text-xs font-medium bg-amber-500 hover:bg-amber-400 disabled:opacity-35 text-zinc-950 transition-colors">複習書籤</button>
                 </div>
               </div>
             </div>
