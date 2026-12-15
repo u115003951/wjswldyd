@@ -1,0 +1,2366 @@
+{
+  "subject": "chemistry",
+  "subjectName": "化學題庫",
+  "updatedAt": "2026-12-15T11:51:21.383Z",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "C12 Intermolecular Forces and Liquids and Solids",
+      "order": 1
+    }
+  ],
+  "officialExamConfig": {
+    "questionCount": 4,
+    "durationMinutes": 10
+  },
+  "officialExamSets": [
+    {
+      "setId": "chem_set_01",
+      "title": "第1回 普通化學綜合測驗（第1~2章）",
+      "durationMinutes": 10,
+      "published": true,
+      "questionIds": [
+        "chem_ch01_0001",
+        "chem_ch01_0002",
+        "chem_ch02_0001",
+        "chem_ch02_0002"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem_ch01_0001",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances is expected to have the highest boiling point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "F<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "I<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0002",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances is expected to have the lowest melting point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "BrI"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CsI"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "LiI"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "NaI"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "RbI"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0003",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances is expected to have the highest boiling point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "HBr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "HCl"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "HF"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "HI"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0004",
+      "chapterId": "ch01",
+      "questionHtml": "Helium atoms do not combine to form He 2 molecules, yet He atoms do attract one another weakly through",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "dipole - dipole forces."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "ion - dipole forces."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "dispersion forces."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "dipole - induced dipole forces."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "hydrogen bonding."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0005",
+      "chapterId": "ch01",
+      "questionHtml": "The molecular property related to the ease with which the electron density in a neutral atom or molecule can be distorted is called",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "a dipole moment."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "po larizability."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "a dispersion force."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "surface tension."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "a van der Waals force."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0006",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances will have both dispersion forces and dipole - dipole forces?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "HCl"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "BCl<sub>3</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "H<sub>2</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CO<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0007",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances should exhibit hydrogen bonding in the liquid state?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "PH<sub>3</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "H<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "H<sub>2</sub> S"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "NH<sub>3</sub> Page 204"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0008",
+      "chapterId": "ch01",
+      "questionHtml": "Which two properties are more typical of molecular compounds than of ionic compounds? 1. They are gases or liquids at room temperature. 2. They have high melting points. 3. Solids do not conduct electricity, but liquids do. 4. Atoms share electrons.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1 and 4"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1 and 3"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2 and 3"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2 and 4"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "3 and 4"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0009",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following substances should have the highest boiling point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Kr"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>3</sub> Cl"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "N<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0010",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following substances should have the lowest boiling point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CBr<sub>4</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CBr<sub>3</sub> F"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "CBr<sub>2</sub> F<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CBrF<sub>3</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CF<sub>4</sub>"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0011",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following liquids would have the highest viscosity at 25°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CH<sub>3</sub> OCH<sub>3</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CH<sub>2</sub> Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "C<sub>2</sub> H<sub>5</sub> OH"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>3</sub> Br"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "HOCH<sub>2</sub> CH<sub>2</sub> OH"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0012",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following liquids would have the lowest viscosity at 25°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "A"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "B"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "D"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "E"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0013",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following characteristics indicates the presence of weak intermolecular forces in a liquid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "a low hea t of vaporization"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "a high critical temperature"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "a low vapor pressure Page 205"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "a high boiling point"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0014",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following properties indicates the presence of a liquid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "a high heat of vaporization"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "a high critical temperature"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "a high vapor pressure"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "a high boiling point"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0015",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following prope rties indicates the presence of in a liquid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "a low heat of vaporization"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "a low critical temperature"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "a low vapor pressure"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "a low boiling point"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0016",
+      "chapterId": "ch01",
+      "questionHtml": "For which of the following species are the intermolecular interactions entirely due to dispersion forces?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "C<sub>2</sub> H<sub>6</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CH<sub>3</sub> OCH<sub>3</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "NO<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "H<sub>2</sub>S"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CaNo<sub>3</sub>"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0017",
+      "chapterId": "ch01",
+      "questionHtml": "For which of the following species are the dispersion forces strongest?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "C<sub>4</sub> H<sub>10</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "C<sub>5</sub> H<sub>12</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "C<sub>6</sub> H<sub>14</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "C<sub>7</sub>H<sub>16</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "C<sub>8</sub>H<sub>18</sub>"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0018",
+      "chapterId": "ch01",
+      "questionHtml": "Each of the following substances is a liquid at −50°C. Place these liquids in order of <i>increasing</i> vapor pressure: dimethyl ether (CH<sub>3</sub>OCH<sub>3</sub>), propane (C<sub>3</sub>H<sub>8</sub>), and ethanol (CH<sub>3</sub>CH<sub>2</sub>OH).",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "ethanol < propane < dimethyl ether"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "ethanol < dimethyl ether < propane"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "propane < dimethyl ether < ethanol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "dimethyl ether < ethanol < propane"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "propane < ethanol < dimethyl ether"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0019",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following would be expected to have the temperature?",
+      "image": "images/chem_ch01_0019.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "ethanol, bp = 78°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "methanol, bp = 65°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "water, bp = 100°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "acetone, bp = 56°C"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0020",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following would be expected to have the temperature?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "ethanol, bp = 78°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "methanol, bp = 65°C Page weak intermolecular forces in"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "water, bp = 100°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "acetone, bp = 56°C<sub>12</sub>.6 206"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "propane < ethanol < dimethyl ether 12.6 highest vapor pressure at room"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0021",
+      "chapterId": "ch01",
+      "questionHtml": "Given the following liquids and their boiling points, which has the at its normal boiling point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "ethanol, bp = 78°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "me thanol, bp = 65°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "water, bp = 100°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "benzene, bp = 80°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "The vapor pressure of each of the liquids at its normal boiling point would be the same."
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0022",
+      "chapterId": "ch01",
+      "questionHtml": "Choose the response that lists the member of each of the following pairs that has the higher boiling point. (I) H<sub>2</sub> O or KI (II) HF or HI (III) Cl<sub>2</sub> or Br<sub>2</sub>",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "H<sub>2</sub> O, HF, and Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "KI, HF, and Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "KI, HI , and Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "H<sub>2</sub>O, HI, and Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "KI, HI, and Br<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0023",
+      "chapterId": "ch01",
+      "questionHtml": "Arrange the following in order of increasing boiling point: RbCl, CH<sub>3</sub>Cl, CH<sub>3</sub>OH, CH<sub>4</sub>.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CH<sub>3</sub> OH < CH<sub>3</sub> Cl < RbCl < CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CH<sub>3</sub> OH < CH 4 < CH<sub>3</sub> Cl < RbCl"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "RbCl < CH<sub>3</sub> Cl < CH<sub>3</sub> OH < CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>4</sub> < CH<sub>3</sub> OH < CH<sub>3</sub>Cl < RbCl"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CH<sub>4</sub> < CH<sub>3</sub>Cl < CH<sub>3</sub>OH < RbCl"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0024",
+      "chapterId": "ch01",
+      "questionHtml": "Krypton has a higher melting point than argon because of its",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "hydrogen bonding."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "stronger dispersion forces."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "permanent dipole moment."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "ionic bonds."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "greater ionization energy."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0025",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances should exhibit hydrogen bonding in the liquid state?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "PH<sub>3</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "He"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "H<sub>2</sub> S"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CH<sub>3</sub>OH"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0026",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances should exhibit hydrogen bonding in the liquid state?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "(1) and (2)"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "(1) and (3)"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "(2) and (3) Page highest vapor pressure 12.6 2 or Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "(2) and (4)"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "(3) and (4)12.2 207"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0027",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the responses includes all of the following that can form hydrogen bonds with water molecules?<br>(1) Na<sup>+</sup> &nbsp; (2) CH<sub>3</sub>COOH &nbsp; (3) C<sub>2</sub>H<sub>6</sub> &nbsp; (4) CH<sub>3</sub>NH<sub>2</sub>",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "(1) and (2)"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "(1) and (3)"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "(2) and (3)"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "(2) and (4)"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "(3) and (4)"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0028",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following atoms does not participate in hydrogen bonding?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "S"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "O"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "F"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "N"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0029",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following substances would ha ve the highest critical temperature?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CH<sub>3</sub> Cl"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "C<sub>2</sub> H<sub>6</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "F<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "H<sub>2</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CO<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0030",
+      "chapterId": "ch01",
+      "questionHtml": "Each of the following substances is a gas at 25°C and 1 atmosphere pressure. Which one will liquefy most easily when compressed at a constant temperature?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "F<sub>2</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "H<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "HF"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "SiH<sub>4</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Ar"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0031",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following is not true with regard to water?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Water has a high heat capacity."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Water has an unusually high boiling point."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Water can form hydrogen bonds."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "Ice is more dense than liquid water."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Water is a polar molecule."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0032",
+      "chapterId": "ch01",
+      "questionHtml": "Which property of water allows a razor blade to float on it without sinking?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "viscosity"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "surface tension"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "density"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "specific heat"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "triple point"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0033",
+      "chapterId": "ch01",
+      "questionHtml": "An example of a covalent network solid is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "diamond."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "potassium."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "iodine."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "sodium chlorid e."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of these."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0034",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following is an example of a covalent network solid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "SiO<sub>2</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "K"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "I<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CaCl<sub>2</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of these."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0035",
+      "chapterId": "ch01",
+      "questionHtml": "The structural form of the element Ge closely resembles the structure of",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "C (diamond)."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "N (diatomic)."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "As (tetrahedral)."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "S (S 8 ring)."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Kr (monatomic)."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0036",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances crystallizes as a molecular solid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "KI"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "SiO<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Sn"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>3</sub> OH"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Al<sub>2</sub> (SO<sub>4</sub>)3 Page 208"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0037",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances crystallizes as a covalent crystal?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CaO"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "SiO<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "CO<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "Pb"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "KMnO<sub>4</sub>"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0038",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following crystallizes in a metallic lattice?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "NaMnO<sub>4</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "K"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "LiClO<sub>4</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "K<sub>2</sub> Cr<sub>2</sub> O<sub>7</sub>"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0039",
+      "chapterId": "ch01",
+      "questionHtml": "The number of atoms in a body - centered cubic unit cell is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "4."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "8."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0040",
+      "chapterId": "ch01",
+      "questionHtml": "The number of atoms in a face - cente red cubic unit cell is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "4."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "8."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0041",
+      "chapterId": "ch01",
+      "questionHtml": "Silver metal crystallizes in a face - centered cubic lattice with L as the length of one edge of the unit cube. The center - to - ce nter distance between nearest silver atoms is 1",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "L/2."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2 2 1"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2L."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "L / 2 . 2"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0042",
+      "chapterId": "ch01",
+      "questionHtml": "The numb er of nearest neighbors (atoms that make contact) around each atom in a face - centered cubic lattice of a metal is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "6."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "8."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "12."
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0043",
+      "chapterId": "ch01",
+      "questionHtml": "Potassium crystallizes in a body - ce ntered cubic lattice. How many atoms are there per unit cell?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "4"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "6"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "8 3"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0044",
+      "chapterId": "ch01",
+      "questionHtml": "Palladium crystallizes in a face - centered cubic unit cell. Its density is 12.0 g/cm at 27°C . Calculate the atomic radius of Pd.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "138 pm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.95 × 10 nm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.95 × 10 cm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "154 pm – 8"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "0.109 nm – 8"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0045",
+      "chapterId": "ch01",
+      "questionHtml": "Vanadium crystallizes in a body - centered cubic lattice, and the length of the edge of a unit cell is 305 pm. What is the density of V? 3 – 30 3",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "5.96 g/cm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2.98 g/cm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.98 × 10 g/cm Page 209"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "5.96 × 10 g/cm 3 3"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "11.9 g/cm – 6 3"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0046",
+      "chapterId": "ch01",
+      "questionHtml": "Potassium bromide, KBr, crystallizes like NaCl in a face - centered lattice. The ionic radii + – – of K and Br ions are 133 pm and 195 pm, respectively. Assuming that all Br ions are + positioned in the face and corners of the unit cell, wh ile the K ions are positioned along the edge alternating between anions, calculate the length of a unit cell edge.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "230 pm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "328 pm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "523 pm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "656 pm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "780 pm 3"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0047",
+      "chapterId": "ch01",
+      "questionHtml": "Platinum ha s a face - centered cubic crystal structure and a density of 21.5 g/cm . What is the radius of the platinum atom?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "69 pm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "98 pm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "139 pm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "196 pm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "277 pm"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0048",
+      "chapterId": "ch01",
+      "questionHtml": "The zincblende s tructure of ZnS has the relatively large sulfide ions arranged at the lattice points of a face - centered cubic structure. The edge length of this cubic unit cell is 540.9 pm. Determine the density of zincblende. 3 3",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.081 g/cm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.023 g/c m"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "4.091 g/cm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.046 g/cm 3 3"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.032 g/cm 3"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0049",
+      "chapterId": "ch01",
+      "questionHtml": "The mineral manganosite, manganese(II) oxide, crystallizes in the rock salt structure (the 3 face - centered structure adopted by NaCl) with a density of 5.365 g/cm . Find the unit cell edge length of manganosite.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "444.5 pm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "352.8 pm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "280.0 pm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "368.2 pm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "417.9 pm"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0050",
+      "chapterId": "ch01",
+      "questionHtml": "MgO has the same crystal structure as NaCl, face - centered cubic. H ow many oxide ions 2+ surround each Mg ion as nearest neighbors?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "4"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "6"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "8"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "10"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "12"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0051",
+      "chapterId": "ch01",
+      "questionHtml": "The triple point of iodine is at 0.12 atm and 115°C. Thus, liquid I<sub>2</sub>",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "is more dense t han I<sub>2</sub> (s)."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "cannot exist above 115°C."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "is liquid at room temperature."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "cannot have a vapor pressure less than 91 torr."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0052",
+      "chapterId": "ch01",
+      "questionHtml": "A liquid boils when its",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "vapor pressure is exactly 1 atmosphere."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "vapor pressure is equal to, or greater than, the external pressure pushing on it."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "temperature is equal to 273 K (standard temperature)."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "temperature is greater than room temperature. Page 210"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0053",
+      "chapterId": "ch01",
+      "questionHtml": "The heat capacity of liquid water is 4.18 J/g kJ/mol. How many kilojoules of heat must be provided to convert 1.00 g of liquid water at 67°C into 1.00 g of steam at 100°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "22.7 kJ"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "40.8 kJ"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.2 kJ"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2,400 J"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "40.8 J"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0054",
+      "chapterId": "ch01",
+      "questionHtml": "The specific heat of liquid ethanol, C<sub>2</sub> H is 39.3 kJ/mol. The boiling point of ethanol is 78.3 °C. What amount of enthal required to heat 50.0 g of liquid ethanol from 23.0 °C to ethanol vapor at 78.3 °C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "42.7 kJ"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "49.5 kJ"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "179 kJ"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1970 kJ"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "6840 kJ"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0055",
+      "chapterId": "ch01",
+      "questionHtml": "Use the graph of vapor pressure to d etermine the normal boiling point of CHCl",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "19°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "52°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "60°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "64°C"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0056",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following is not an endothermic process?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "melting of a solid"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "vaporization"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "raising the temperature of a gas Page · °C and the heat of vaporization is 40.7"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "condensation of water vapor"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "sublimation of dry ice 12.6 211"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0057",
+      "chapterId": "ch01",
+      "questionHtml": "Acetic acid has a heat of fusion of 10.8 kJ/mol and a heat of vaporization of 24.3 kJ/mol. What is the expected value for the heat of sublimation of acetic acid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "35.1 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "– 13.5 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "+13.5 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "– 35.1 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Not enough information is given to answer the question."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0058",
+      "chapterId": "ch01",
+      "questionHtml": "Use the graph of vapor pressure to determine the normal boiling point of O<sub>2</sub> .",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "92 K"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "90 K"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "88 K"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "84 K"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "O 2 doesn't boil because it is always a gas."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0059",
+      "chapterId": "ch01",
+      "questionHtml": "Calculate the amount of h eat that must be absorbed by 10.0 g of ice at – 20°C to convert it to liquid water at 60.0°C. Given: specific heat (ice) = 2.1 J/g · °C; specific heat (water) = 4.18 J/g · °C; ∆ H fus = 6.0 kJ/mol.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "420 J"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2,900 J"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "6,300 J"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "63 kJ"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "7. 5 J"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0060",
+      "chapterId": "ch01",
+      "questionHtml": "Calculate the amount of heat needed to melt 2.00 kg of iron at its melting point (1,809 K), given that ∆ H fus = 13.80 kJ/mol.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "494 kJ"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "27,600 kJ"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "27.6 kJ"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "27,600 J"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "25 ,000 kJ Page 212"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0061",
+      "chapterId": "ch01",
+      "questionHtml": "What mass of water would need to evaporate from your skin in order to dissipate 1.7 × 5 10 J of heat from your body? H<sub>2</sub> O(l) → H<sub>2</sub> O(g) ∆ H vap = 40.7 kJ/mol 4 6",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "7.52 × 10 g"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "418 g"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "75.2 g"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "58.4 g"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "6.92 × 10 g"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0062",
+      "chapterId": "ch01",
+      "questionHtml": "How much energy (heat) is required to convert 52.0 g of ice at – 10.0°C to steam at 100°C? specific heat of ice: 2.09 J/g · °C ∆ H fus = 6.0 2 kJ/mol specific heat of water: 4.18 J/g · °C ∆ H vap = 40.7 kJ/mol specific heat of steam: 1.84 J/g · °C",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2,570 kJ"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1,086 kJ"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "157.8 kJ"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "40.2 kJ"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "22,957 kJ"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0063",
+      "chapterId": "ch01",
+      "questionHtml": "The v apor pressure of a liquid in a closed container depends upon",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "the amount of liquid."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "the surface area of the liquid."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "the volume of the container."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "the temperature."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0064",
+      "chapterId": "ch01",
+      "questionHtml": "The vapor pressure of ethanol is 400 mmHg at 63.5°C. Its molar heat of vaporization is 39.3 kJ/mol. What is vapor pressure of ethanol, in mmHg, at 34.9°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1,510 mmHg"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "100 mmHg"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "200 mmHg"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.0099 mmHg"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "4.61 mmHg"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0065",
+      "chapterId": "ch01",
+      "questionHtml": "Solid iodine has a vapor pressure of 1.0 mmHg at 39°C. How many moles of iodine will sublime into a 500. mL flask at this temperature? If the volume of the flask is doubled at constant temperature, what will hap pen to the equilibrium vapor pressure of I 2 ? (Assume some solid I 2 is always present in the container.) – 4",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2.1 × 10 mol; vapor pressure increases – 2"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2.0 × 10 mol; vapor pressure increases – 5"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.6 × 10 mol; no change in vapor pressure – 4"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.1 × 10 mol; no change in vapor pressure – 5"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.6 × 10 mol; vapor pressure decreases"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0066",
+      "chapterId": "ch01",
+      "questionHtml": "3.59 g of water was introduced into an evacuated 1.50 L flask at 30°C. What mass of water will evaporate? (Vapor pres sure of water at 30°C is 31.82 mmHg.) – 3",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.0455 g"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.455 g"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.04187 g"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.52 × 10 g"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "0.4187 g Page 213"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0067",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following elements would have the lowest melting point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Kr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "S<sub>8</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "Ca"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "K"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0068",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following gases would have the highest critical temperature?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "O<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "CO<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "NH<sub>3</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Ne"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0069",
+      "chapterId": "ch01",
+      "questionHtml": "The molar heats of sublimation and fusion of iodine are 62.3 kJ/mol and15.3 kJ/mol, respectively. Calculate the molar heat of vaporization of liquid iodine.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "77.6 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "47.0 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "– 47.0 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "– 77.6 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "4.07 kJ/mol"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0070",
+      "chapterId": "ch01",
+      "questionHtml": "Octane is a liquid component of gasoline. Given the following vapor pressures of octane at various temperatures, estimate the boiling point of octane in Leadville, Colorad o, where the atmospheric pressure is 496 mmHg. 400 mmHg @ 104°C, 500 mmHg @ 111°C, 600 mmHg @ 117°C, 700 mmHg @ 122°C, 760 mmHg @ 125°C",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "125°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "120°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "115°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "110°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "105°C"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0071",
+      "chapterId": "ch01",
+      "questionHtml": "Use the following data to determine the molar heat of vaporization of chlorine. T (°C) – 84.5 – 71.2 – 47.3 P (mmHg)40.0 100.0 400.0",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "34,700 J"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "21,900 J"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "317 J"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "712 J"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "9.99 kJ"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0072",
+      "chapterId": "ch01",
+      "questionHtml": "The molar enthalpy of vaporization of hexane (C<sub>6</sub> H<sub>14</sub>) is 28.9 kJ/mol, and its normal boiling point is 68.73°C. What is the vapor pressure of hexane at 25°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "171 torr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4.44 torr"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "117 torr"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "3370 torr"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "759 torr"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0073",
+      "chapterId": "ch01",
+      "questionHtml": "The molar enthalpy of vaporization of boron tribromide is 30.5 kJ/mol, and its normal boiling point is 91°C. What is the vapor pressure of BBr 3 at 20°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "11.5 torr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "311 torr"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "5.31 torr"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "143 torr"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "66.1 torr"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0074",
+      "chapterId": "ch01",
+      "questionHtml": "The molar enthalpy of vaporization of carbon disulfide is 26.74 kJ/mol, and its normal boiling point is 46°C. What is the vapor pressure of CS 2 at 0°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "447 torr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4160 torr"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "313 torr"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "139 torr"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "5.47 torr Page 214"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0075",
+      "chapterId": "ch01",
+      "questionHtml": "The normal boiling point of methanol (CH<sub>3</sub> OH) is 64.6°C. Given that the vapor pressure of methanol is 75.0 torr at 15.2°C, calculate the molar enthalpy of vaporization of methanol.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.383 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "3.00 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "38.0 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "27.5 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "74.7 kJ/mol"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0076",
+      "chapterId": "ch01",
+      "questionHtml": "The normal boiling point of bromine is 58.8°C. Given that the vapor pressure of bromine is 75.0 torr at 2.5°C, calculate the molar enthalpy of vaporization of bromine.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.76 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "31.3 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.90 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "3.57 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "29.7 kJ/mol"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0077",
+      "chapterId": "ch01",
+      "questionHtml": "Find the temperature at which water boils on a day in the mountains when the barometric pressure is 593 mmHg. (Given: the heat of vaporization of water is 40.79 kJ/mol)",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "93.1°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "117°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "41.5°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "97.0°C E)68.1°C"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0078",
+      "chapterId": "ch01",
+      "questionHtml": "Find the temperature at which ethanol boils on a day in the mountains when the barometric pressure is 547 mmHg. (Given: The heat of vaporization of ethanol is 39.3 kJ/mol ; the normal boiling point of ethanol is 78.3°C.)",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "76.5°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "69.9°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "10.0°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "77.9°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "74.6°C Page 215"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0079",
+      "chapterId": "ch01",
+      "questionHtml": "Based on the phase diagram shown below, how will the melting point of the substa nce change if the pressure is increased above 1 atm?",
+      "image": "images/chem_ch01_0079.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "The melting point will decrease."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "The melting point will remain the same."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "The melting point will increase."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "The substance will not melt at pressures of 1 atm and above; instead, the soli d sublimes to form the gas phase."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    }
+  ]
+}
