@@ -174,7 +174,8 @@
           });
         }
 
-        const needsImage = Boolean(curQ.forceNeedsImage) || /(following\s+(?:information|table|figure|diagram|graph|evolutionary)|refer\s+to\s+(?:the\s+)?(?:figure|diagram|graph|table|chart|following|pedigree|cladogram|tree)|use\s+(?:the\s+)?(?:following\s+)?(?:figure|diagram|graph|table|chart|pedigree|cladogram|tree|information|data)\s+to\s+answer|(?:figure|table|diagram|graph)\s+(?:below|above|\d+)|shown\s+(?:below|above)|represented\s+(?:below|above)|accompanying\s+(?:figure|diagram|table)|下圖|附圖|下表)/i.test(curQ.rawStem);
+        const visualPattern = /(following\s+(?:information|table|figure|diagram|graph|evolutionary|reaction|equilibrium|structures?|compounds?|molecules?|liquids?|substances?|species|data)|refer\s+to\s+(?:the\s+)?(?:figure|diagram|graph|table|chart|following|pedigree|cladogram|tree|data|scheme)|use\s+(?:the\s+)?(?:following\s+)?(?:figure|diagram|graph|table|chart|pedigree|cladogram|tree|information|data)\s+to\s+answer|(?:figure|table|diagram|graph|scheme|curve)\s+(?:below|above|\d+(?:\.\d+)?)|shown\s+(?:below|above|at\s+right|at\s+left)|represented\s+(?:below|above)|accompanying\s+(?:figure|diagram|table)|(?:lowest|highest)\s+(?:viscosity|boiling\s+point|melting\s+point|vapor\s+pressure)|(?:phase|energy|orbital)\s+diagram|(?:titration|heating|cooling)\s+curve|(?:lewis|structural)\s+formula|voltaic\s+cell|galvanic\s+cell|如右圖|如下圖|如上圖|附圖|下表|上表)/i;
+        const needsImage = Boolean(curQ.forceNeedsImage) || Boolean(curQ.pageHasImage) || visualPattern.test(curQ.rawStem);
 
         questions.push({
           id: `${prefix}_${curQ.chapterId}_${seq}`,
@@ -202,21 +203,22 @@
           const textContent = await page.getTextContent();
           const lines = this.extractOrderedLines(textContent.items, viewport.width);
 
-          for (const line of lines) {
-            const trimmed = line.trim();
-            if (!trimmed) continue;
-
-            if (/^Copyright\s*©/i.test(trimmed)) continue;
-            if (/^Page\s+\d+$/i.test(trimmed)) continue;
-            if (/^\d+$/.test(trimmed)) continue;
-            if (/^(Bloom's Taxonomy|Category|Section|Learning Outcome|Global LO|Topic)\s*:/i.test(trimmed)) continue;
-
-            if (/^\d+\.\d+\s+(?:Multiple-Choice|Student Edition|End-of-Chapter|Self-Quiz|Test Your Understanding|Concept Check).*/i.test(trimmed)) {
-              finalizeQuestion();
-              pendingSharedStem = "";
-              collectingSharedStem = false;
-              continue;
-            }
+          // 페이지 내 실제 삽입된 이미지(구조식, 그래프, 도표 그림) 존재 여부 자동 감지
+          let pageHasImage = false;
+          try {
+            const opList = await page.getOperatorList();
+            const imgOps = new Set([
+              pdfjsLib.OPS.paintImageXObject,
+              pdfjsLib.OPS.paintInlineImageXObject,
+              pdfjsLib.OPS.paintImageXObjectRepeat
+            ]);
+            pageHasImage = opList.fnArray.some((fn) => imgOps.has(fn));
+          } catch (_) {
+            pageHasImage = false;
+          }
+          if (pageHasImage && curQ) {
+            curQ.pageHasImage = true;
+          }
 
             if (/^(Chapter\s+\d+[:\s].+|第\s*\d+\s*章.+)/i.test(trimmed)) {
               finalizeQuestion();
@@ -259,14 +261,15 @@
                   ? `[공통 지문] ${pendingSharedStem.trim()}\n\n${qStartMatch[2]}`
                   : qStartMatch[2];
                 curQ = {
-                  chapterId: currentChapter.id,
-                  sourcePage: pageNum,
-                  rawStem: combinedStem,
-                  rawOptions: [],
-                  answerIndex: null,
-                  rawExplanation: "",
-                  forceNeedsImage: hasShared
-                };
+                chapterId: currentChapter.id,
+                rawStem: stemText,
+                rawOptions: [],
+                answerIndex: null,
+                rawExplanation: "",
+                sourcePage: pageNum,
+                forceNeedsImage: hasShared,
+                pageHasImage
+              };
                 pendingSharedStem = "";
                 collectingSharedStem = false;
                 curOptIdx = -1;
@@ -504,8 +507,8 @@
         reasons.push("정답 확인필요");
       }
 
-      // 본문 내 그림/표/공통 지문 참조 키워드 자동 탐지
-      const visualRefRegex = /(following\s+questions?\s+refer\s+to|questions?\s+(?:below|\d+\s*[-–~to]+\s*\d+)\s+refer\s+to|refer\s+to\s+(?:the\s+)?(?:following|figure|diagram|graph|table|chart|illustration|pedigree|cladogram|tree|model)|use\s+(?:the\s+)?(?:following\s+)?(?:figure|diagram|graph|table|chart|illustration|pedigree|cladogram|tree|model|information|data)\s+to\s+answer|(?:figure|table|diagram|graph|chart)\s+(?:below|above|\d+(?:\.\d+)?)|shown\s+(?:below|above|at\s+right|at\s+left)|represented\s+(?:below|above)|accompanying\s+(?:figure|diagram|graph|table)|如右圖|如下圖|如上圖|附圖|下表|上表)/i;
+     // 본문 내 그림/표/공통 지문 + 화학 도표·구조식·데이터 참조 키워드 자동 탐지
+      const visualRefRegex = /(following\s+questions?\s+refer\s+to|questions?\s+(?:below|\d+\s*[-–~to]+\s*\d+)\s+refer\s+to|refer\s+to\s+(?:the\s+)?(?:following|figure|diagram|graph|table|chart|illustration|pedigree|cladogram|tree|model|data|scheme)|use\s+(?:the\s+)?(?:following\s+)?(?:figure|diagram|graph|table|chart|illustration|pedigree|cladogram|tree|model|information|data)\s+to\s+answer|(?:figure|table|diagram|graph|chart|scheme|curve)\s+(?:below|above|\d+(?:\.\d+)?)|shown\s+(?:below|above|at\s+right|at\s+left)|represented\s+(?:below|above)|accompanying\s+(?:figure|diagram|graph|table)|following\s+(?:reaction|equilibrium|structures?|compounds?|molecules?|liquids?|substances?|species|data)|(?:lowest|highest)\s+(?:viscosity|boiling\s+point|melting\s+point|vapor\s+pressure)|(?:phase|energy|orbital)\s+diagram|(?:titration|heating|cooling)\s+curve|(?:lewis|structural)\s+formula|voltaic\s+cell|galvanic\s+cell|如右圖|如下圖|如上圖|附圖|下表|上表)/i;
       if ((q.needsImage || visualRefRegex.test(plainText)) && !q.image) {
         reasons.push("그림/공통지문 미첨부");
       }
