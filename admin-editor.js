@@ -61,11 +61,19 @@
       });
 
       if (mode === "chemistry") {
-        text = text.replace(/\b([A-Z][a-z]?(?:\d+)?(?:[A-Z][a-z]?\d*)*)\s*([2-9]?[+-])(?=\s|[,.;:)\]）]|$)/g, (m, formula, charge) => {
+        // 1) PDF 추출 시 원소기호/닫는괄호와 숫자 사이에 낀 공백 제거 (예: HOCH 2 CH 2 OH -> HOCH2CH2OH, (NH 4 ) 2 -> (NH4)2)
+        text = text
+          .replace(/\(\s+([A-Z])/g, "($1")
+          .replace(/([A-Za-z0-9])\s+\)/g, "$1)")
+          .replace(/([A-Z][a-z]?|\))\s+(\d+)(?=\s*(?:[A-Z(]|[,.;:)\]）]|$|\s+[2-9]?[+-]))/g, "$1$2");
+
+        // 2) 이온 전하 위첨자 변환 (예: SO4 2-, Fe 3+, OH-)
+        text = text.replace(/\b([A-Z][a-z]?(?:\d+)?(?:[A-Z][a-z]?\d*|\([A-Za-z0-9]+\)\d*)*)\s*([2-9]?[+-])(?=\s|[,.;:)\]）]|$)/g, (m, formula, charge) => {
           const subbed = formula.replace(/([A-Za-z\)])(\d+)/g, "$1<sub>$2</sub>");
           return `${subbed}<sup>${charge}</sup>`;
         });
 
+        // 3) 다원자 화학식 및 단일 원소+숫자 아래첨자 변환 (예: HOCH2CH2OH -> HOCH<sub>2</sub>CH<sub>2</sub>OH)
         text = text.replace(/\b((?:[A-Z][a-z]?\d*|\([A-Za-z0-9]+\)\d+){2,}|[A-Z][a-z]?\d+)\b/g, (token) => {
           if (/^(Section|Page|Chapter|Ans|Answer|Category)$/i.test(token)) return token;
           return token.replace(/([A-Za-z\)])(\d+)/g, "$1<sub>$2</sub>");
@@ -77,15 +85,13 @@
         text = text.replace(/([A-Za-z0-9])([\u4e00-\u9fff])/g, "$1 $2");
         text = text.replace(/([\u4e00-\u9fff])([A-Za-z0-9])/g, "$1 $2");
         text = text
-          .replace(/\b(CO|H2O|O2|NAD|FAD|FADH2)\b/g, (m) => m.replace(/(\D)(\d+)/g, "$1<sub>$2</sub>"))
-          .replace(/\bNAD\+/g, "NAD<sup>+</sup>");
+          .replace(/\b(CO2|H2O|O2|N2|NH3|CH4|C6H12O6|NADH|NADPH|FADH2)\b/g, (m) => m.replace(/(\D)(\d+)/g, "$1<sub>$2</sub>"))
+          .replace(/\b(NAD|NADP)\+/g, "$1<sup>+</sup>");
       }
 
       return text.trim();
     }
   };
-
-  /**
    * 3. 대용량(1,200p+) 논블로킹 PDF 청크 파서
    */
   const PdfChunkParser = {
