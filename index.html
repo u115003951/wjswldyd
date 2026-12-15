@@ -619,7 +619,7 @@
         cur.graduated = false;
         records[questionId] = cur;
         this.saveRecords(subject, records);
-        if (window.CloudSync && subject !== "custom") window.CloudSync.scheduleBackgroundSync();
+        if (window.CloudSync && subject !== "custom") window.CloudSync.scheduleBackgroundSync(true);
       },
 
       removeFromBookmarkList(subject, questionId) {
@@ -629,7 +629,7 @@
         cur.bookmarkUpdatedAt = Date.now();
         records[questionId] = cur;
         this.saveRecords(subject, records);
-        if (window.CloudSync && subject !== "custom") window.CloudSync.scheduleBackgroundSync();
+        if (window.CloudSync && subject !== "custom") window.CloudSync.scheduleBackgroundSync(true);
       },
 
       recordTestResult(subject, questionId, isCorrect, isWrongReviewMode = false) {
@@ -740,30 +740,37 @@
           if (!loc) { merged[qid] = { ...rem }; return; }
           if (!rem) { merged[qid] = { ...loc }; return; }
 
-          const studyDone = Boolean(loc.studyDone || rem.studyDone);
-          const studyUpdatedAt = Math.max(loc.studyUpdatedAt || 0, rem.studyUpdatedAt || 0);
-          const bookmarked = Boolean(loc.bookmarked || rem.bookmarked);
-          const bookmarkUpdatedAt = Math.max(loc.bookmarkUpdatedAt || 0, rem.bookmarkUpdatedAt || 0);
+          const locStudyAt = loc.studyUpdatedAt || 0;
+          const remStudyAt = rem.studyUpdatedAt || 0;
+          const studyDone = remStudyAt > locStudyAt
+            ? Boolean(rem.studyDone)
+            : (locStudyAt > remStudyAt ? Boolean(loc.studyDone) : Boolean(loc.studyDone || rem.studyDone));
+          const studyUpdatedAt = Math.max(locStudyAt, remStudyAt);
+
+          const locBmAt = loc.bookmarkUpdatedAt || 0;
+          const remBmAt = rem.bookmarkUpdatedAt || 0;
+          const bookmarked = remBmAt > locBmAt
+            ? Boolean(rem.bookmarked)
+            : (locBmAt > remBmAt ? Boolean(loc.bookmarked) : Boolean(loc.bookmarked || rem.bookmarked));
+          const bookmarkUpdatedAt = Math.max(locBmAt, remBmAt);
+
+          const locTestAt = loc.testUpdatedAt || 0;
+          const remTestAt = rem.testUpdatedAt || 0;
 
           let testStatus = loc.testStatus || null;
-          let testUpdatedAt = loc.testUpdatedAt || 0;
+          let testUpdatedAt = locTestAt;
           let wrongStreak = loc.wrongStreak || 0;
           let graduated = Boolean(loc.graduated);
 
-          if (!loc.testStatus && rem.testStatus) {
-            testStatus = rem.testStatus;
-            testUpdatedAt = rem.testUpdatedAt || 0;
+          if (remTestAt > locTestAt) {
+            testStatus = rem.testStatus || null;
+            testUpdatedAt = remTestAt;
             wrongStreak = rem.wrongStreak || 0;
             graduated = Boolean(rem.graduated);
-          } else if (loc.testStatus && rem.testStatus && loc.testStatus !== rem.testStatus) {
-            if ((rem.testUpdatedAt || 0) > (loc.testUpdatedAt || 0)) {
+          } else if (locTestAt === remTestAt) {
+            if (!loc.testStatus && rem.testStatus) {
               testStatus = rem.testStatus;
-              testUpdatedAt = rem.testUpdatedAt || 0;
-              wrongStreak = rem.wrongStreak || 0;
-              graduated = Boolean(rem.graduated);
             }
-          } else if (loc.testStatus === rem.testStatus) {
-            testUpdatedAt = Math.max(loc.testUpdatedAt || 0, rem.testUpdatedAt || 0);
             wrongStreak = Math.max(loc.wrongStreak || 0, rem.wrongStreak || 0);
             graduated = Boolean(loc.graduated || rem.graduated);
           }
@@ -777,7 +784,6 @@
       }
     };
     window.ProgressStore = ProgressStore;
-
     /**
      * =========================================================================
      * 6. 메인 애플리케이션 컨트롤러
