@@ -114,7 +114,7 @@ const CloudSync = {
 
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "hidden" && this.getSyncCode()) {
-        this.syncNow(false);
+        this.syncNow(true);
       }
     });
   },
@@ -144,27 +144,36 @@ const CloudSync = {
   },
 
   /**
-   * 단축 키 직렬화 / 역직렬화 (Firestore 1 MiB 문서 크기 한도 방어)
+   * 단축 키 직렬화 / 역직렬화 (삭제된 항목의 타임스탬프까지 보존)
    */
   compactRecords(fullRecords) {
     const out = {};
     for (const [qid, r] of Object.entries(fullRecords || {})) {
       if (!r) continue;
-      // 커스텀 문항 ID 제외 (bio_, chem_ 접두사만 클라우드 동기화)
       if (!qid.startsWith("bio_") && !qid.startsWith("chem_")) continue;
       const item = {};
+
       if (r.studyDone) {
         item.s = true;
         item.su = r.studyUpdatedAt || 0;
+      } else if (r.studyUpdatedAt) {
+        item.su = r.studyUpdatedAt;
       }
+
       if (r.testStatus) {
         item.t = r.testStatus;
         item.tu = r.testUpdatedAt || 0;
+      } else if (r.testUpdatedAt) {
+        item.tu = r.testUpdatedAt;
       }
+
       if (r.bookmarked) {
         item.b = true;
         item.bu = r.bookmarkUpdatedAt || 0;
+      } else if (r.bookmarkUpdatedAt) {
+        item.bu = r.bookmarkUpdatedAt;
       }
+
       if (r.wrongStreak) item.ws = r.wrongStreak;
       if (r.graduated) item.g = true;
 
@@ -238,6 +247,7 @@ const CloudSync = {
     const res = await this.bindAndSync(code, rawNickname, true);
     return { code, ...res };
   },
+
   async bindAndSync(rawCode, rawNickname, allowCreate = false) {
     const code = (rawCode || "").trim().toUpperCase();
     if (!/^[A-Z2-9]{6}$/.test(code)) {
@@ -253,7 +263,6 @@ const CloudSync = {
     const ref = doc(this.db, "sync_profiles", code);
     const snap = await getDoc(ref);
 
-    // 직접 입력한 코드가 DB에 없으면 새 생성 차단 (랜덤 버튼으로만 신규 생성 허용)
     if (!snap.exists() && !allowCreate) {
       throw new Error("查無此同步代碼！若要建立新帳號，請點擊「產生全新代碼」隨機產生。");
     }
@@ -342,6 +351,7 @@ const CloudSync = {
       const stats = this.computeStats(mergedFull);
       const nickname = this.getNickname();
 
+      // records 필드는 삭제된 항목 반영을 위해 전체 맵으로 교체(setDoc without merge on records or explicit overwrite)
       await setDoc(
         ref,
         {
@@ -351,8 +361,7 @@ const CloudSync = {
           stats,
           records: compact,
           updatedAt: now
-        },
-        { merge: true }
+        }
       );
 
       localStorage.setItem(STORAGE_KEYS.LAST_SYNC_AT, String(now));
@@ -364,9 +373,13 @@ const CloudSync = {
     }
   },
 
-  scheduleBackgroundSync() {
+  scheduleBackgroundSync(immediate = false) {
     if (!this.getSyncCode()) return;
     clearTimeout(this._bgTimer);
+    if (immediate) {
+      this.syncNow(true);
+      return;
+    }
     this._bgTimer = setTimeout(() => {
       this.syncNow(false);
     }, 1500);
@@ -630,7 +643,7 @@ const CloudSync = {
     }
   },
   
-/**
+  /**
    * 관리자 제보 수정 완료 처리
    */
   async resolveIssueReport(reportId, adminPin) {
