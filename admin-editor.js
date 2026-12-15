@@ -323,7 +323,6 @@
               curQ.rawStem += " " + trimmed;
             }
           }
-        }
 
         if (onProgress) onProgress(endPage, totalPages, questions.length);
         await new Promise((r) => setTimeout(r, 0));
