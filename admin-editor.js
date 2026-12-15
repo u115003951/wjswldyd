@@ -212,8 +212,8 @@
           });
         }
 
-        const visualPattern = /(following\s+(?:information|table|figure|diagram|graph|evolutionary|reaction|equilibrium|structures?|compounds?|molecules?|liquids?|substances?|species|data)|refer\s+to\s+(?:the\s+)?(?:figure|diagram|graph|table|chart|following|pedigree|cladogram|tree|data|scheme)|use\s+(?:the\s+)?(?:following\s+)?(?:figure|diagram|graph|table|chart|pedigree|cladogram|tree|information|data)\s+to\s+answer|(?:figure|table|diagram|graph|scheme|curve)\s+(?:below|above|\d+(?:\.\d+)?)|shown\s+(?:below|above|at\s+right|at\s+left)|represented\s+(?:below|above)|accompanying\s+(?:figure|diagram|table)|(?:lowest|highest)\s+(?:viscosity|boiling\s+point|melting\s+point|vapor\s+pressure)|(?:phase|energy|orbital)\s+diagram|(?:titration|heating|cooling)\s+curve|(?:lewis|structural)\s+formula|voltaic\s+cell|galvanic\s+cell|如右圖|如下圖|如上圖|附圖|下表|上表)/i;
-        const needsImage = Boolean(curQ.forceNeedsImage) || Boolean(curQ.pageHasImage) || visualPattern.test(curQ.rawStem);
+        const visualPattern = /(refer\s+to\s+(?:the\s+)?(?:figure|diagram|graph|table|chart|following|pedigree|cladogram|tree|data|scheme)|use\s+(?:the\s+)?(?:following\s+)?(?:figure|diagram|graph|table|chart|pedigree|cladogram|tree|information|data)\s+to\s+answer|(?:figure|table|diagram|graph|scheme|curve)\s+(?:below|above|\d+(?:\.\d+)?)|shown\s+(?:below|above|at\s+right|at\s+left)|represented\s+(?:below|above)|accompanying\s+(?:figure|diagram|table)|(?:phase|energy|orbital)\s+diagram|(?:titration|heating|cooling)\s+curve|(?:lewis|structural)\s+formula|voltaic\s+cell|galvanic\s+cell|如右圖|如下圖|如上圖|附圖|下表|上表)/i;
+        const needsImage = Boolean(curQ.forceNeedsImage) || visualPattern.test(curQ.rawStem);
 
         questions.push({
           id: `${prefix}_${curQ.chapterId}_${seq}`,
