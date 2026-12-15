@@ -155,22 +155,6 @@
     </div>
   </div>
 
-  <!-- PWA 홈 화면 추가 안내 배너 -->
-  <div id="pwa-install-banner" class="fixed bottom-4 left-4 right-4 z-40 max-w-lg mx-auto hidden bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-2xl shadow-xl p-4">
-    <div class="flex items-start justify-between gap-3">
-      <div class="flex items-center gap-3">
-        <div class="w-10 h-10 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0 font-bold text-lg">題</div>
-        <div>
-          <h4 class="font-bold text-sm text-slate-900 dark:text-white">將題庫加入主畫面，像 App 一樣使用！</h4>
-          <p id="pwa-guide-desc" class="text-xs text-slate-600 dark:text-slate-300 mt-1 leading-relaxed"></p>
-        </div>
-      </div>
-      <button onclick="App.dismissPwaBanner()" class="p-1 text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 shrink-0" aria-label="關閉提示">
-        <i data-lucide="x" class="w-5 h-5"></i>
-      </button>
-    </div>
-  </div>
-
   <!-- 토스트 알림 컨테이너 -->
   <div id="toast-container" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2 pointer-events-none w-full max-w-sm px-4"></div>
 
@@ -626,6 +610,27 @@
           this.saveRecords(subject, records);
         }
       },
+      removeFromWrongList(subject, questionId) {
+        const records = this.getRecords(subject);
+        const cur = this.getQuestionState(subject, questionId);
+        cur.testStatus = null;
+        cur.testUpdatedAt = Date.now();
+        cur.wrongStreak = 0;
+        cur.graduated = false;
+        records[questionId] = cur;
+        this.saveRecords(subject, records);
+        if (window.CloudSync && subject !== "custom") window.CloudSync.scheduleBackgroundSync();
+      },
+
+      removeFromBookmarkList(subject, questionId) {
+        const records = this.getRecords(subject);
+        const cur = this.getQuestionState(subject, questionId);
+        cur.bookmarked = false;
+        cur.bookmarkUpdatedAt = Date.now();
+        records[questionId] = cur;
+        this.saveRecords(subject, records);
+        if (window.CloudSync && subject !== "custom") window.CloudSync.scheduleBackgroundSync();
+      },
 
       recordTestResult(subject, questionId, isCorrect, isWrongReviewMode = false) {
         const records = this.getRecords(subject);
@@ -809,7 +814,6 @@
 
       async init() {
         this.initTheme();
-        this.initPwaBanner();
         this.bindGlobalShortcuts();
         this.bindAdminSecretTrigger();
 
@@ -821,7 +825,87 @@
           this.promptAdminPin();
         } else {
           this.renderHome();
+          this.checkFirstVisitSync();
         }
+      },
+
+      checkFirstVisitSync() {
+        if (!window.CloudSync || window.CloudSync.getSyncCode()) return;
+
+        const overlay = document.createElement("div");
+        overlay.id = "sync-onboarding-modal";
+        overlay.className = "fixed inset-0 z-50 bg-black/75 backdrop-blur-xs flex items-center justify-center p-4";
+        overlay.innerHTML = `
+          <div class="w-full max-w-md rounded-2xl bg-white dark:bg-[#121215] border border-zinc-200 dark:border-zinc-800 p-6 shadow-2xl space-y-5">
+            <div class="space-y-1.5">
+              <div class="inline-flex items-center gap-1.5 text-[11px] font-mono text-zinc-400">
+                <i data-lucide="cloud" class="w-3.5 h-3.5"></i> CROSS-DEVICE SYNC
+              </div>
+              <h3 class="text-lg font-semibold text-zinc-900 dark:text-zinc-100 tracking-tight">歡迎使用 BioChem 題庫</h3>
+              <p class="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">
+                選擇開始方式，系統將自動為你保存跨裝置作答紀錄與錯題進度。
+              </p>
+            </div>
+
+            <!-- 선택 1: 새 기기로 시작 (자동 코드 발급) -->
+            <button id="btn-onboard-new" class="w-full p-4 rounded-xl bg-zinc-900 hover:bg-zinc-800 dark:bg-zinc-100 dark:hover:bg-white text-white dark:text-zinc-950 text-left transition-colors flex items-center justify-between group">
+              <div>
+                <div class="text-sm font-semibold">首次使用 · 直接開始練習</div>
+                <div class="text-[11px] opacity-70 mt-0.5">自動產生專屬 6 碼同步代碼並即時雲端備份</div>
+              </div>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover:translate-x-0.5 transition-transform shrink-0"></i>
+            </button>
+
+            <div class="relative flex items-center py-0.5">
+              <div class="flex-grow border-t border-zinc-200 dark:border-zinc-800"></div>
+              <span class="px-2.5 text-[11px] text-zinc-400">或在其他裝置已有進度</span>
+              <div class="flex-grow border-t border-zinc-200 dark:border-zinc-800"></div>
+            </div>
+
+            <!-- 선택 2: 기존 6자리 코드 입력 -->
+            <div class="space-y-2">
+              <div class="flex gap-2">
+                <input id="input-onboard-code" type="text" maxlength="6" placeholder="輸入 6 碼同步代碼"
+                  class="flex-1 px-3.5 py-2.5 rounded-xl bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-sm font-mono uppercase tracking-widest text-zinc-900 dark:text-zinc-100 focus:outline-none focus:border-zinc-500" />
+                <button id="btn-onboard-bind" class="px-4 py-2.5 rounded-xl bg-zinc-200 hover:bg-zinc-300 dark:bg-zinc-800 dark:hover:bg-zinc-700 text-xs font-semibold text-zinc-900 dark:text-zinc-100 transition-colors shrink-0">
+                  載入進度
+                </button>
+              </div>
+              <p id="onboard-err" class="hidden text-xs text-rose-500"></p>
+            </div>
+          </div>
+        `;
+        document.body.appendChild(overlay);
+        if (window.lucide) lucide.createIcons();
+
+        // 1) 새 기기 시작 -> 자동 발급
+        document.getElementById("btn-onboard-new").onclick = async () => {
+          const btn = document.getElementById("btn-onboard-new");
+          btn.disabled = true;
+          try {
+            const { code } = await window.CloudSync.createAutoSyncProfile();
+            overlay.remove();
+            if (this.showToast) this.showToast(`已自動建立同步代碼：${code}`);
+          } catch (e) {
+            btn.disabled = false;
+          }
+        };
+
+        // 2) 기존 코드 불러오기
+        document.getElementById("btn-onboard-bind").onclick = async () => {
+          const code = document.getElementById("input-onboard-code").value;
+          const errEl = document.getElementById("onboard-err");
+          errEl.classList.add("hidden");
+          try {
+            await window.CloudSync.bindAndSync(code, "匿名考生", false);
+            overlay.remove();
+            if (this.showToast) this.showToast("進度已成功同步載入！");
+            if (this.renderHome) this.renderHome();
+          } catch (err) {
+            errEl.textContent = err.message || "同步代碼無效";
+            errEl.classList.remove("hidden");
+          }
+        };
       },
 
       initTheme() {
@@ -864,30 +948,6 @@
           toast.style.transition = "opacity 0.2s";
           setTimeout(() => toast.remove(), 220);
         }, 2400);
-      },
-
-      initPwaBanner() {
-        const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
-        const isDismissed = localStorage.getItem("qbank_pwa_banner_dismissed") === "true";
-        if (isStandalone || isDismissed) return;
-
-        const ua = navigator.userAgent.toLowerCase();
-        const isIOS = /iphone|ipad|ipod/.test(ua);
-        const isAndroid = /android/.test(ua);
-        if (!isIOS && !isAndroid) return;
-
-        const descEl = document.getElementById("pwa-guide-desc");
-        if (isIOS) {
-          descEl.innerHTML = `點擊 Safari 下方工具列的 <strong>「分享 (Share)」</strong> 圖示，接著選擇 <strong>「加入主畫面」</strong> 即可全螢幕使用。`;
-        } else {
-          descEl.innerHTML = `點擊瀏覽器右上角 <strong>「⋮」</strong> 選單，選擇 <strong>「加到主畫面」</strong> 或 <strong>「安裝應用程式」</strong> 即可快速啟動。`;
-        }
-        document.getElementById("pwa-install-banner").classList.remove("hidden");
-      },
-
-      dismissPwaBanner() {
-        localStorage.setItem("qbank_pwa_banner_dismissed", "true");
-        document.getElementById("pwa-install-banner").classList.add("hidden");
       },
 
       bindAdminSecretTrigger() {
@@ -1318,18 +1378,18 @@
             ` : ""}
 
             <!-- 단원별 학습 & 테스트 카드 리스트 -->
-            <div class="space-y-3">
+            <div class="space-y-3.5">
               <div class="flex items-center justify-between">
-                <h3 class="font-bold text-base text-slate-900 dark:text-white flex items-center gap-2">
-                  <i data-lucide="layers" class="w-4 h-4 text-blue-600"></i> 章節列表（共 ${dataset.chapters.length} 章 / ${questions.length} 題）
+                <h3 class="font-semibold text-sm sm:text-base text-zinc-900 dark:text-zinc-100 flex items-center gap-2 tracking-tight">
+                  <i data-lucide="layers" class="w-4 h-4 text-zinc-400"></i> 章節列表（共 ${dataset.chapters.length} 章 / ${questions.length} 題）
                 </h3>
-                <label class="flex items-center gap-1.5 text-xs text-slate-600 dark:text-slate-300 cursor-pointer select-none bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-3 py-1.5 rounded-xl">
-                  <input type="checkbox" ${this.state.onlyUnanswered ? "checked" : ""} onchange="App.toggleOnlyUnanswered(this.checked)" class="rounded text-blue-600 focus:ring-blue-500" />
+                <label class="flex items-center gap-2 text-xs text-zinc-600 dark:text-zinc-300 cursor-pointer select-none bg-white dark:bg-[#121215] border border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-300 dark:hover:border-zinc-700 px-3 py-1.5 rounded-xl transition-colors">
+                  <input type="checkbox" ${this.state.onlyUnanswered ? "checked" : ""} onchange="App.toggleOnlyUnanswered(this.checked)" class="rounded border-zinc-300 dark:border-zinc-700 text-zinc-900 dark:text-zinc-100 focus:ring-zinc-500" />
                   <span>只看未作答題目</span>
                 </label>
               </div>
 
-              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
                 ${dataset.chapters.map((ch) => this.renderChapterCardHtml(ch, questions, records)).join("")}
               </div>
             </div>
@@ -1373,78 +1433,78 @@
         const unansweredTest = total - testAnswered;
 
         return `
-          <div class="bg-white dark:bg-slate-900 border ${isCompleted ? "border-emerald-400 dark:border-emerald-700" : "border-slate-200 dark:border-slate-800"} rounded-2xl p-5 shadow-xs flex flex-col justify-between transition">
+          <div class="bg-white dark:bg-[#121215] border ${isCompleted ? "border-emerald-500/40 dark:border-emerald-500/30" : "border-zinc-200/80 dark:border-zinc-800 hover:border-zinc-300 dark:hover:border-zinc-700"} rounded-2xl p-5 flex flex-col justify-between transition-colors">
             <div>
-              <div class="flex items-start justify-between gap-2">
-                <div>
-                  <div class="flex flex-wrap items-center gap-1.5">
-                    <span class="text-xs font-semibold text-blue-600 dark:text-blue-400">共 ${total} 題</span>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-[11px] font-mono text-zinc-400">共 ${total} 題</span>
                     ${this.state.onlyUnanswered ? `
-                      <span class="text-[11px] px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300 font-semibold">
-                        未學習 ${unansweredStudy} 題 · 未測驗 ${unansweredTest} 題
+                      <span class="text-[11px] px-2 py-0.5 rounded-full bg-zinc-100 text-zinc-700 dark:bg-zinc-800/80 dark:text-zinc-300 font-medium">
+                        未學習 ${unansweredStudy} · 未測驗 ${unansweredTest}
                       </span>
                     ` : ""}
                   </div>
-                  <h4 class="font-bold text-base text-slate-900 dark:text-white mt-0.5">${chapter.title}</h4>
+                  <h4 class="font-semibold text-base text-zinc-900 dark:text-zinc-100 mt-1 tracking-tight leading-snug">${chapter.title}</h4>
                 </div>
-                <button onclick="App.confirmResetChapter('${chapter.id}', '${chapter.title}')" class="p-1.5 rounded-lg text-slate-400 hover:text-rose-500 hover:bg-slate-100 dark:hover:bg-slate-800 transition shrink-0" title="重置本章進度">
+                <button onclick="App.confirmResetChapter('${chapter.id}', '${chapter.title}')" class="p-1.5 rounded-lg text-zinc-400 hover:text-rose-500 hover:bg-zinc-100 dark:hover:bg-zinc-800/80 transition-colors shrink-0" title="重置本章進度">
                   <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
                 </button>
               </div>
 
-              <!-- 학습 모드 & 테스트 모드 듀얼 진행률 바 + 마지막 본 문제 번호 표시 -->
+              <!-- 학습 모드 & 테스트 모드 듀얼 진행률 바 -->
               <div class="mt-4 space-y-3">
-                <div class="space-y-1">
+                <div class="space-y-1.5">
                   <div class="flex items-center justify-between text-xs">
-                    <span class="text-slate-600 dark:text-slate-400">學習進度：<strong>${studyDoneCount}/${total}</strong> (${studyPct}%)</span>
-                    <span class="text-[11px] font-medium text-emerald-600 dark:text-emerald-400">
+                    <span class="text-zinc-500 dark:text-zinc-400">學習進度 <strong class="font-mono font-medium text-zinc-800 dark:text-zinc-200">${studyDoneCount}/${total}</strong> <span class="text-zinc-400">(${studyPct}%)</span></span>
+                    <span class="text-[11px] font-medium ${studyLastPos ? "text-emerald-600 dark:text-emerald-400" : "text-zinc-400"}">
                       ${studyLastPos ? `上次看到第 ${studyLastPos.num} 題` : "尚未開始"}
                     </span>
                   </div>
-                  <div class="w-full h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                    <div class="h-full bg-emerald-500 transition-all duration-300" style="width: ${studyPct}%"></div>
+                  <div class="w-full h-1 bg-zinc-100 dark:bg-zinc-800 rounded-full overflow-hidden">
+                    <div class="h-full bg-emerald-500/80 rounded-full transition-all duration-300" style="width: ${studyPct}%"></div>
                   </div>
                 </div>
 
-                <div class="space-y-1">
+                <div class="space-y-1.5">
                   <div class="flex items-center justify-between text-xs">
-                    <span class="text-slate-600 dark:text-slate-400">測驗進度：<strong>${testAnswered}/${total}</strong> (${testPct}%)</span>
+                    <span class="text-zinc-500 dark:text-zinc-400">測驗進度 <strong class="font-mono font-medium text-zinc-800 dark:text-zinc-200">${testAnswered}/${total}</strong> <span class="text-zinc-400">(${testPct}%)</span></span>
                     <div class="flex items-center gap-2">
-                      ${testLastPos ? `<span class="text-[11px] text-slate-400">上次第 ${testLastPos.num} 題</span>` : ""}
-                      <span class="font-semibold ${accuracyPct >= 80 ? "text-emerald-600 dark:text-emerald-400" : accuracyPct >= 60 ? "text-blue-600 dark:text-blue-400" : "text-slate-500"}">
-                        答對率：${testAnswered > 0 ? accuracyPct + "%" : "--"}
+                      ${testLastPos ? `<span class="text-[11px] text-zinc-400">上次第 ${testLastPos.num} 題</span>` : ""}
+                      <span class="text-[11px] font-medium ${accuracyPct >= 80 ? "text-emerald-600 dark:text-emerald-400" : accuracyPct >= 60 ? "text-zinc-700 dark:text-zinc-300" : "text-zinc-400"}">
+                        答對率 ${testAnswered > 0 ? accuracyPct + "%" : "--"}
                       </span>
                     </div>
                   </div>
-                  <div class="w-full h-1.5 bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
-                    <div class="h-full ${isCompleted ? "bg-emerald-500" : "bg-blue-600"} transition-all duration-300" style="width: ${testPct}%"></div>
+                  <div class="w-full h-1 bg-zinc-100 dark:bg-zinc-800 rounded-full overflow-hidden">
+                    <div class="h-full ${isCompleted ? "bg-emerald-500" : "bg-zinc-800 dark:bg-zinc-200"} rounded-full transition-all duration-300" style="width: ${testPct}%"></div>
                   </div>
                 </div>
               </div>
             </div>
 
             ${isCompleted ? `
-              <div class="mt-4 pt-3 border-t border-emerald-100 dark:border-emerald-900/50 space-y-2">
-                <div class="text-xs font-semibold text-emerald-600 dark:text-emerald-400 flex items-center gap-1">
-                  <i data-lucide="award" class="w-4 h-4"></i> 本章節測驗已 100% 完成！${testWrong > 0 ? `（尚有 ${testWrong} 題錯題）` : "（全對達成！）"}
+              <div class="mt-4 pt-3.5 border-t border-zinc-200/70 dark:border-zinc-800/80 space-y-2.5">
+                <div class="text-xs font-medium text-emerald-600 dark:text-emerald-400 flex items-center gap-1.5">
+                  <i data-lucide="award" class="w-3.5 h-3.5"></i> 本章節測驗已 100% 完成${testWrong > 0 ? `（尚有 ${testWrong} 題錯題）` : "（全對達成）"}
                 </div>
                 <div class="grid grid-cols-2 gap-2">
                   ${testWrong > 0 ? `
-                    <button onclick="App.prepareChapterLaunch('${chapter.id}', 'test', true)" class="py-2 px-3 rounded-xl text-xs font-semibold bg-rose-600 hover:bg-rose-500 text-white">只重練錯題 (${testWrong})</button>
+                    <button onclick="App.prepareChapterLaunch('${chapter.id}', 'test', true)" class="py-2 px-3 rounded-xl text-xs font-semibold bg-rose-600 hover:bg-rose-500 text-white transition-colors">只重練錯題 (${testWrong})</button>
                   ` : `
-                    <button onclick="App.prepareChapterLaunch('${chapter.id}', 'study', false)" class="py-2 px-3 rounded-xl text-xs font-semibold bg-emerald-600 hover:bg-emerald-500 text-white">學習複習</button>
+                    <button onclick="App.prepareChapterLaunch('${chapter.id}', 'study', false)" class="py-2 px-3 rounded-xl text-xs font-semibold bg-zinc-900 hover:bg-zinc-800 text-white dark:bg-zinc-100 dark:hover:bg-white dark:text-zinc-950 transition-colors">學習複習</button>
                   `}
-                  <button onclick="App.confirmResetChapter('${chapter.id}', '${chapter.title}')" class="py-2 px-3 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 flex items-center justify-center gap-1">
+                  <button onclick="App.confirmResetChapter('${chapter.id}', '${chapter.title}')" class="py-2 px-3 rounded-xl text-xs font-medium bg-zinc-100 hover:bg-zinc-200 text-zinc-700 dark:bg-zinc-900 dark:hover:bg-zinc-800 dark:text-zinc-300 border border-zinc-200/80 dark:border-zinc-800 flex items-center justify-center gap-1.5 transition-colors">
                     <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i> 重置本章進度
                   </button>
                 </div>
               </div>
             ` : `
-              <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 grid grid-cols-2 gap-2">
-                <button onclick="App.prepareChapterLaunch('${chapter.id}', 'study', false)" class="py-2 px-3 rounded-xl text-xs font-semibold bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:text-emerald-300 dark:hover:bg-emerald-900/60 transition">
+              <div class="mt-4 pt-3.5 border-t border-zinc-200/70 dark:border-zinc-800/80 grid grid-cols-2 gap-2">
+                <button onclick="App.prepareChapterLaunch('${chapter.id}', 'study', false)" class="py-2 px-3 rounded-xl text-xs font-medium bg-zinc-100 hover:bg-zinc-200 text-zinc-700 dark:bg-zinc-900 dark:hover:bg-zinc-800 dark:text-zinc-200 border border-zinc-200/80 dark:border-zinc-800 transition-colors">
                   學習模式
                 </button>
-                <button onclick="App.prepareChapterLaunch('${chapter.id}', 'test', false)" class="py-2 px-3 rounded-xl text-xs font-semibold bg-blue-600 hover:bg-blue-500 text-white transition">
+                <button onclick="App.prepareChapterLaunch('${chapter.id}', 'test', false)" class="py-2 px-3 rounded-xl text-xs font-semibold bg-zinc-900 hover:bg-zinc-800 text-white dark:bg-zinc-100 dark:hover:bg-white dark:text-zinc-950 transition-colors">
                   測驗模式
                 </button>
               </div>
@@ -1758,7 +1818,7 @@
           this.showToast("目前尚未收藏任何書籤題目", "info");
           return;
         }
-        this.launchPlayer(list, "bookmarkReview", 0, null);
+        this.launchPlayer(list, "study", 0, null);
       },
 
       launchPlayer(playlist, mode, startIndex = 0, activeChapterId = null) {
@@ -1846,14 +1906,14 @@
               </div>
 
               <div class="flex items-center gap-1">
-                <button onclick="App.openOmrModal()" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-600 dark:text-slate-300" title="答題卡 (OMR)">
+                <button onclick="App.openOmrModal()" class="p-1.5 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800 text-zinc-600 dark:text-zinc-300 transition-colors" title="答題卡 (OMR)">
                   <i data-lucide="grid" class="w-4 h-4"></i>
                 </button>
-                <button onclick="App.handleToggleBookmark('${q.id}')" class="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 ${qRecord.bookmarked ? "text-amber-500" : "text-slate-400"}" title="加入/取消書籤 (B)">
+                <button onclick="App.handleToggleBookmark('${q.id}')" class="p-1.5 rounded-lg hover:bg-zinc-100 dark:hover:bg-zinc-800 ${qRecord.bookmarked ? "text-amber-500" : "text-zinc-400"} transition-colors" title="加入/取消書籤 (B)">
                   <i data-lucide="bookmark" class="w-4 h-4 ${qRecord.bookmarked ? "fill-amber-500" : ""}"></i>
                 </button>
                 ${subject !== "custom" ? `
-                  <button onclick="App.openIssueReportModal('${q.id}', '${chapterTitle}')" class="px-2 py-1 rounded-lg hover:bg-rose-50 dark:hover:bg-rose-950/40 text-slate-400 hover:text-rose-600 text-[11px] font-medium flex items-center gap-1" title="問題回報">
+                  <button onclick="App.openIssueReportModal('${q.id}', '${chapterTitle}')" class="px-2 py-1 rounded-lg hover:bg-rose-500/10 text-zinc-400 hover:text-rose-500 text-[11px] font-medium flex items-center gap-1 transition-colors" title="問題回報">
                     <i data-lucide="flag" class="w-3.5 h-3.5"></i>
                     <span class="hidden sm:inline">問題回報</span>
                   </button>
@@ -2173,92 +2233,92 @@
         this.renderPlayer();
       },
 
-      renderReviewList(type) {
-        this.state.view = "reviewList";
-        const { subject, dataset } = this.state;
-        const records = ProgressStore.getRecords(subject);
-
-        const filtered = dataset.questions.filter((q) => {
-          const r = records[q.id];
-          if (!r) return false;
-          return type === "wrong" ? (r.testStatus === "wrong" && !r.graduated) : r.bookmarked;
-        });
-
-        const title = type === "wrong" ? "錯題本清單（尚未畢業）" : "我的最愛書籤清單";
-
-        const root = document.getElementById("app-root");
-        root.innerHTML = `
-          <div class="max-w-3xl mx-auto space-y-4">
-            <div class="flex items-center justify-between">
-              <button onclick="App.renderDashboard()" class="text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-blue-600 flex items-center gap-1">
-                <i data-lucide="arrow-left" class="w-4 h-4"></i> 返回題庫總覽
-              </button>
-              <h3 class="font-bold text-base">${title} (${filtered.length} 題)</h3>
-            </div>
-            ${filtered.length === 0 ? `
-              <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-10 text-center text-sm text-slate-500">目前清單中沒有題目</div>
-            ` : `
-              <div class="space-y-2.5">
-                ${filtered.map((q) => {
-                  const ch = dataset.chapters.find((c) => c.id === q.chapterId);
-                  const r = records[q.id];
-                  return `
-                    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 flex items-center justify-between gap-4">
-                      <div class="min-w-0">
-                        <div class="flex items-center gap-2 text-xs text-slate-400">
-                          <span class="font-semibold text-blue-600 dark:text-blue-400">${ch ? ch.title : q.chapterId}</span>
-                          <span>·</span>
-                          <span class="font-mono">${q.id}</span>
-                          ${type === "wrong" ? `<span class="text-rose-500 font-semibold">熟練度 ${r.wrongStreak || 0}/2</span>` : ""}
-                        </div>
-                        <p class="text-sm font-medium text-slate-800 dark:text-slate-200 truncate mt-1">${this.stripHtml(q.questionHtml)}</p>
-                      </div>
-                      <button onclick="App.openSingleQuestionInStudy('${q.id}')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shrink-0">前往學習</button>
-                    </div>
-                  `;
-                }).join("")}
+        renderReviewList(type) {
+          this.state.view = "reviewList";
+          const { subject, dataset } = this.state;
+          const records = ProgressStore.getRecords(subject);
+  
+          const filtered = dataset.questions.filter((q) => {
+            const r = records[q.id];
+            if (!r) return false;
+            return type === "wrong" ? (r.testStatus === "wrong" && !r.graduated) : r.bookmarked;
+          });
+  
+          const title = type === "wrong" ? "錯題本清單（尚未畢業）" : "我的最愛書籤清單";
+  
+          const root = document.getElementById("app-root");
+          root.innerHTML = `
+            <div class="max-w-3xl mx-auto space-y-4">
+              <div class="flex items-center justify-between">
+                <button onclick="App.renderDashboard()" class="text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-blue-600 flex items-center gap-1">
+                  <i data-lucide="arrow-left" class="w-4 h-4"></i> 返回題庫總覽
+                </button>
+                <h3 class="font-bold text-base">${title} (${filtered.length} 題)</h3>
               </div>
-            `}
-          </div>
-        `;
-        lucide.createIcons();
-      },
-
-      openSingleQuestionInStudy(questionId) {
-        const q = this.state.dataset.questions.find((item) => item.id === questionId);
-        if (!q) return;
-        this.launchPlayer([q], "study", 0, null);
-      },
-
-      openOfficialExamBSelector() {
-        const { dataset } = this.state;
-        const sets = (dataset.officialExamSets || []).filter((s) => s.published);
-
-        this.openModal(`
-          <div class="space-y-4">
-            <div class="flex items-center justify-between">
-              <h3 class="text-lg font-bold flex items-center gap-2">
-                <i data-lucide="file-check-2" class="w-5 h-5 text-blue-600"></i> 官方模擬考（指定範圍回次）
-              </h3>
-              <button onclick="App.closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
-            </div>
-            <p class="text-xs text-slate-500 dark:text-slate-400">由管理員依課程進度發布的指定試卷，各回次設有獨立排行榜。</p>
-            <div class="space-y-2.5">
-              ${sets.length === 0 ? `
-                <p class="text-xs text-slate-400 py-6 text-center bg-slate-50 dark:bg-slate-800 rounded-xl">目前尚無已發布的官方模擬考回次</p>
-              ` : sets.map((s) => `
-                <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
-                  <div>
-                    <div class="font-bold text-sm">${s.title}</div>
-                    <div class="text-xs text-slate-500 mt-0.5">共 ${s.questionIds.length} 題 · 限時 ${s.durationMinutes} 分鐘</div>
-                  </div>
-                  <button onclick="App.startOfficialExamB('${s.setId}')" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs shrink-0">開始應試</button>
+              ${filtered.length === 0 ? `
+                <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-10 text-center text-sm text-slate-500">目前清單中沒有題目</div>
+              ` : `
+                <div class="space-y-2.5">
+                  ${filtered.map((q) => {
+                    const ch = dataset.chapters.find((c) => c.id === q.chapterId);
+                    const r = records[q.id];
+                    return `
+                      <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 flex items-center justify-between gap-4">
+                        <div class="min-w-0">
+                          <div class="flex items-center gap-2 text-xs text-slate-400">
+                            <span class="font-semibold text-blue-600 dark:text-blue-400">${ch ? ch.title : q.chapterId}</span>
+                            <span>·</span>
+                            <span class="font-mono">${q.id}</span>
+                            ${type === "wrong" ? `<span class="text-rose-500 font-semibold">熟練度 ${r.wrongStreak || 0}/2</span>` : ""}
+                          </div>
+                          <p class="text-sm font-medium text-slate-800 dark:text-slate-200 truncate mt-1">${this.stripHtml(q.questionHtml)}</p>
+                        </div>
+                        <button onclick="App.openSingleQuestionInStudy('${q.id}')" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-emerald-600 hover:bg-emerald-500 text-white shrink-0">前往學習</button>
+                      </div>
+                    `;
+                  }).join("")}
                 </div>
-              `).join("")}
+              `}
             </div>
-          </div>
-        `);
-      },
+          `;
+          lucide.createIcons();
+        },
+  
+        openSingleQuestionInStudy(questionId) {
+          const q = this.state.dataset.questions.find((item) => item.id === questionId);
+          if (!q) return;
+          this.launchPlayer([q], "study", 0, null);
+        },
+  
+        openOfficialExamBSelector() {
+          const { dataset } = this.state;
+          const sets = (dataset.officialExamSets || []).filter((s) => s.published);
+  
+          this.openModal(`
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <h3 class="text-lg font-bold flex items-center gap-2">
+                  <i data-lucide="file-check-2" class="w-5 h-5 text-blue-600"></i> 官方模擬考（指定範圍回次）
+                </h3>
+                <button onclick="App.closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
+              </div>
+              <p class="text-xs text-slate-500 dark:text-slate-400">由管理員依課程進度發布的指定試卷，各回次設有獨立排行榜。</p>
+              <div class="space-y-2.5">
+                ${sets.length === 0 ? `
+                  <p class="text-xs text-slate-400 py-6 text-center bg-slate-50 dark:bg-slate-800 rounded-xl">目前尚無已發布的官方模擬考回次</p>
+                ` : sets.map((s) => `
+                  <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+                    <div>
+                      <div class="font-bold text-sm">${s.title}</div>
+                      <div class="text-xs text-slate-500 mt-0.5">共 ${s.questionIds.length} 題 · 限時 ${s.durationMinutes} 分鐘</div>
+                    </div>
+                    <button onclick="App.startOfficialExamB('${s.setId}')" class="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs shrink-0">開始應試</button>
+                  </div>
+                `).join("")}
+              </div>
+            </div>
+          `);
+        },
 
       openFreeExamSetup() {
         const { dataset } = this.state;
