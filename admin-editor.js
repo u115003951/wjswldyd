@@ -603,7 +603,184 @@
       await LocalIDB.setDataset(`cache_${this.state.targetSubject}`, this.state.workingData);
       this.render();
     },
+    /**
+     * [추가 1] 현재 선택된 문항의 이미지를 90도 / -90도 / 180도 회전
+     */
+    async rotateSelectedImage(deg = 90) {
+      const q = this.state.workingData.questions.find((item) => item.id === this.state.selectedQuestionId);
+      if (!q || !q.image) {
+        App.showToast("회전할 이미지가 첨부되어 있지 않습니다.", "error");
+        return;
+      }
 
+      const srcUrl = ImageResolver.resolve(q.image);
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+
+      img.onload = async () => {
+        const canvas = document.createElement("canvas");
+        const ctx = canvas.getContext("2d");
+        const rad = (deg * Math.PI) / 180;
+
+        if (Math.abs(deg) % 180 === 90) {
+          canvas.width = img.height;
+          canvas.height = img.width;
+        } else {
+          canvas.width = img.width;
+          canvas.height = img.height;
+        }
+
+        ctx.translate(canvas.width / 2, canvas.height / 2);
+        ctx.rotate(rad);
+        ctx.drawImage(img, -img.width / 2, -img.height / 2);
+
+        canvas.toBlob(async (blob) => {
+          if (!blob) return;
+          const filePath = `images/${q.id}.webp`;
+          this.state.imageBlobs.set(filePath, blob);
+          ImageResolver.registerTempUrl(filePath, URL.createObjectURL(blob));
+          q.image = filePath;
+          await LocalIDB.setDataset(`cache_${this.state.targetSubject}`, this.state.workingData);
+          this.render();
+          App.showToast(`이미지가 ${deg}° 회전되었습니다!`, "success");
+        }, "image/webp", 0.9);
+      };
+
+      img.onerror = () => {
+        App.showToast("이미지를 불러올 수 없어 회전하지 못했습니다.", "error");
+      };
+      img.src = srcUrl;
+    },
+
+    /**
+     * [추가 2] 왼쪽 문항 번호(끝자리 순번) 범위 일괄 삭제
+     */
+    async deleteQuestionRange() {
+      const startEl = document.getElementById("admin-bulk-del-start");
+      const endEl = document.getElementById("admin-bulk-del-end");
+      const from = parseInt(startEl?.value, 10);
+      const to = parseInt(endEl?.value, 10);
+
+      if (isNaN(from) || isNaN(to) || from <= 0 || to < from) {
+        App.showToast("올바른 시작 번호와 끝 번호를 입력하세요. (예: 34 ~ 40)", "error");
+        return;
+      }
+
+      const { workingData, selectedChapterFilter } = this.state;
+      const targets = workingData.questions.filter((q) => {
+        if (selectedChapterFilter !== "ALL" && q.chapterId !== selectedChapterFilter) return false;
+        const m = q.id.match(/_(\d+)$/);
+        if (!m) return false;
+        const num = parseInt(m[1], 10);
+        return num >= from && num <= to;
+      });
+
+      if (targets.length === 0) {
+        App.showToast(`${from}번 ~ ${to}번 사이에 해당하는 문항이 없습니다.`, "error");
+        return;
+      }
+
+      if (!confirm(`현재 필터 범위의 ${from}번 ~ ${to}번 문항 총 ${targets.length}개를 삭제하시겠습니까?`)) {
+        return;
+      }
+
+      const targetIds = new Set(targets.map((t) => t.id));
+      workingData.questions = workingData.questions.filter((q) => !targetIds.has(q.id));
+
+      if (targetIds.has(this.state.selectedQuestionId)) {
+        this.state.selectedQuestionId = workingData.questions[0]?.id || null;
+      }
+
+      await LocalIDB.setDataset(`cache_${this.state.targetSubject}`, workingData);
+      this.render();
+      App.showToast(`${targets.length}개 문항을 일괄 삭제했습니다.`, "success");
+    },
+
+    /**
+     * [추가 3] 우측 하단 AI 파싱 JSON 일괄 자동 입력 (단일 / 다중 문항 동시 지원)
+     */
+    async applyAiParsedJson() {
+      const box = document.getElementById("admin-ai-json-paste-box");
+      const cleaned = (box?.value || "")
+        .trim()
+        .replace(/^```(?:json)?/i, "")
+        .replace(/```$/i, "")
+        .trim();
+
+      if (!cleaned) {
+        App.showToast("적용할 AI 파싱 JSON 텍스트를 먼저 붙여넣어 주세요.", "error");
+        return;
+      }
+
+      let parsed;
+      try {
+        parsed = JSON.parse(cleaned);
+      } catch (err) {
+        App.showToast("JSON 형식 오류: " + err.message, "error");
+        return;
+      }
+
+      const items = Array.isArray(parsed) ? parsed : [parsed];
+      const { workingData, selectedChapterFilter, selectedQuestionId } = this.state;
+      const qMap = new Map(workingData.questions.map((q) => [q.id, q]));
+
+      let updated = 0;
+      let inserted = 0;
+      let lastId = null;
+
+      for (const item of items) {
+        if (!item || typeof item !== "object") continue;
+        const targetId = item.id || selectedQuestionId;
+        if (!targetId) continue;
+
+        const normalizedOpts = Array.isArray(item.options)
+          ? item.options.map((opt, idx) => ({
+              origIdx: typeof opt.origIdx === "number" ? opt.origIdx : idx,
+              textHtml: typeof opt === "string" ? opt : (opt.textHtml || "")
+            }))
+          : [];
+
+        if (qMap.has(targetId)) {
+          const prev = qMap.get(targetId);
+          qMap.set(targetId, {
+            ...prev,
+            questionHtml: item.questionHtml ?? prev.questionHtml,
+            options: normalizedOpts.length > 0 ? normalizedOpts : prev.options,
+            answerIndex: typeof item.answerIndex === "number" ? item.answerIndex : prev.answerIndex,
+            explanationHtml: item.explanationHtml ?? prev.explanationHtml,
+            needsImage: typeof item.needsImage === "boolean" ? item.needsImage : prev.needsImage,
+            image: item.image || prev.image || null
+          });
+          updated++;
+        } else {
+          const fallbackChapter = item.chapterId || (selectedChapterFilter !== "ALL" ? selectedChapterFilter : (workingData.chapters[0]?.id || "ch01"));
+          qMap.set(targetId, {
+            id: targetId,
+            chapterId: fallbackChapter,
+            questionHtml: item.questionHtml || "",
+            image: item.image || null,
+            options: normalizedOpts,
+            answerIndex: typeof item.answerIndex === "number" ? item.answerIndex : null,
+            explanationHtml: item.explanationHtml || "",
+            sourcePage: item.sourcePage || null,
+            needsImage: Boolean(item.needsImage)
+          });
+          inserted++;
+        }
+        lastId = targetId;
+      }
+
+      workingData.questions = Array.from(qMap.values()).sort((a, b) => a.id.localeCompare(b.id));
+      if (lastId) {
+        this.state.selectedQuestionId = lastId;
+        if (this.state.onlyAbnormal) this.state.pinnedQuestionId = lastId;
+      }
+
+      await LocalIDB.setDataset(`cache_${this.state.targetSubject}`, workingData);
+      this.render();
+      App.showToast(`AI 파싱 적용 완료! (기존 교체 ${updated}개 / 신규 추가 ${inserted}개)`, "success");
+    },
+    
     render() {
       const prevListEl = this.container?.querySelector(".admin-question-list-scroll");
       const savedScrollTop = prevListEl ? prevListEl.scrollTop : 0;
@@ -805,6 +982,26 @@
                   <span>확인 필요 이상 문항만 보기</span>
                 </label>
                 <span class="text-[11px] text-slate-400">표시 중: ${list.length} / 범위 ${chapterQCount}문항</span>
+              </div>
+
+              <div class="flex items-center justify-between gap-1.5 pt-1.5 border-t border-slate-100 dark:border-slate-800">
+                <span class="text-[11px] font-bold text-rose-600 dark:text-rose-400 shrink-0">번호 범위 삭제:</span>
+                <div class="flex items-center gap-1">
+                  <input id="admin-bulk-del-start" type="number" min="1" placeholder="시작" class="w-14 px-2 py-1 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs text-center" />
+                  <span class="text-xs text-slate-400">~</span>
+                  <input id="admin-bulk-del-end" type="number" min="1" placeholder="끝" class="w-14 px-2 py-1 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs text-center" />
+                  <button type="button" onclick="AdminStudio.deleteQuestionRange()" class="px-2.5 py-1 rounded-lg bg-rose-600 hover:bg-rose-500 text-white text-[11px] font-bold shrink-0">일괄 삭제</button>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between gap-1.5 pt-1.5 border-t border-slate-100 dark:border-slate-800">
+                <span class="text-[11px] font-bold text-rose-600 dark:text-rose-400 shrink-0">번호 범위 삭제:</span>
+                <div class="flex items-center gap-1">
+                  <input id="admin-bulk-del-start" type="number" min="1" placeholder="시작" class="w-14 px-2 py-1 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs text-center" />
+                  <span class="text-xs text-slate-400">~</span>
+                  <input id="admin-bulk-del-end" type="number" min="1" placeholder="끝" class="w-14 px-2 py-1 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs text-center" />
+                  <button type="button" onclick="AdminStudio.deleteQuestionRange()" class="px-2.5 py-1 rounded-lg bg-rose-600 hover:bg-rose-500 text-white text-[11px] font-bold shrink-0">일괄 삭제</button>
+                </div>
               </div>
 
               <div class="admin-question-list-scroll max-h-[520px] overflow-y-auto space-y-1.5 pr-1">
@@ -1159,9 +1356,16 @@
           </div>
 
           <div class="p-3 rounded-xl border border-dashed border-blue-300 dark:border-blue-800 bg-blue-50/40 dark:bg-blue-950/20 space-y-2">
-            <div class="flex items-center justify-between text-xs">
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
               <span class="font-bold text-blue-700 dark:text-blue-300">첨부 이미지 (이 화면에서 Ctrl+V로 캡처 붙여넣기 또는 왼쪽 PDF 드래그 크롭)</span>
-              ${q.image ? `<button onclick="AdminStudio.removeQuestionImage()" class="text-rose-600 font-semibold hover:underline">이미지 제거</button>` : ""}
+              ${q.image ? `
+                <div class="flex items-center gap-1.5">
+                  <button type="button" onclick="AdminStudio.rotateSelectedImage(-90)" class="px-2 py-0.5 rounded bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-[11px] font-semibold hover:bg-slate-100">↺ 90°</button>
+                  <button type="button" onclick="AdminStudio.rotateSelectedImage(90)" class="px-2 py-0.5 rounded bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-[11px] font-semibold hover:bg-slate-100">↻ 90°</button>
+                  <button type="button" onclick="AdminStudio.rotateSelectedImage(180)" class="px-2 py-0.5 rounded bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-[11px] font-semibold hover:bg-slate-100">⇅ 180°</button>
+                  <button type="button" onclick="AdminStudio.removeQuestionImage()" class="ml-1 text-rose-600 font-semibold hover:underline">이미지 제거</button>
+                </div>
+              ` : ""}
             </div>
             ${q.image ? `
               <div class="flex items-center gap-3">
@@ -1194,10 +1398,17 @@
             <div class="text-[11px] font-bold text-slate-400">실시간 렌더링 미리보기 (학생 화면 기준):</div>
             <div id="admin-live-preview" class="question-html text-sm leading-relaxed">${q.questionHtml || ""}</div>
           </div>
+
+          <div class="p-3.5 rounded-xl bg-indigo-50/60 dark:bg-indigo-950/25 border border-indigo-200 dark:border-indigo-800/60 space-y-2">
+            <div class="flex items-center justify-between gap-2">
+              <label class="text-xs font-bold text-indigo-800 dark:text-indigo-300">🤖 AI 파싱 JSON 일괄 자동 입력 (단일 / 다중 문항 동시 지원)</label>
+              <button type="button" onclick="AdminStudio.applyAiParsedJson()" class="px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold shadow-xs">적용 (A~E·정답 자동 채움)</button>
+            </div>
+            <textarea id="admin-ai-json-paste-box" rows="4" placeholder='Gemini가 파싱해 준 JSON 배열([{ "id": "chem_ch12_0023", ... }])을 통째로 붙여넣고 [적용]을 누르세요. ID가 일치하는 문항들의 본문·A~E 보기·정답이 한 번에 채워집니다.' class="w-full p-2.5 rounded-xl border border-indigo-200 dark:border-indigo-800 bg-white dark:bg-slate-900 text-xs font-mono"></textarea>
+          </div>
         </div>
       `;
     },
-
     setSearchQuery(val) {
       this.state.searchQuery = val;
       this.render();
@@ -2135,6 +2346,184 @@
       return AdminStudio.isAbnormalQuestion(q);
     },
 
+    /**
+     * [기능 1] 현재 선택된 문항의 이미지를 90도 / -90도 / 180도 회전
+     */
+    async rotateSelectedImage(deg = 90) {
+      const q = this.state.workingData.questions.find((item) => item.id === this.state.selectedQuestionId);
+      if (!q || !q.image) {
+        App.showToast("회전할 이미지가 첨부되어 있지 않습니다.", "error");
+        return;
+      }
+
+      const srcUrl = ImageResolver.resolve(q.image);
+      const img = new Image();
+      img.crossOrigin = "anonymous";
+
+      img.onload = async () => {
+        const canvas = document.createElement("canvas");
+        const ctx = canvas.getContext("2d");
+        const rad = (deg * Math.PI) / 180;
+
+        if (Math.abs(deg) % 180 === 90) {
+          canvas.width = img.height;
+          canvas.height = img.width;
+        } else {
+          canvas.width = img.width;
+          canvas.height = img.height;
+        }
+
+        ctx.translate(canvas.width / 2, canvas.height / 2);
+        ctx.rotate(rad);
+        ctx.drawImage(img, -img.width / 2, -img.height / 2);
+
+        canvas.toBlob(async (blob) => {
+          if (!blob) return;
+          const filePath = `images/${q.id}.webp`;
+          this.state.imageBlobs.set(filePath, blob);
+          ImageResolver.registerTempUrl(filePath, URL.createObjectURL(blob));
+          q.image = filePath;
+          await LocalIDB.setDataset(`cache_${this.state.targetSubject}`, this.state.workingData);
+          this.render();
+          App.showToast(`이미지가 ${deg}° 회전되었습니다!`, "success");
+        }, "image/webp", 0.9);
+      };
+
+      img.onerror = () => {
+        App.showToast("이미지를 불러올 수 없어 회전하지 못했습니다.", "error");
+      };
+      img.src = srcUrl;
+    },
+
+    /**
+     * [기능 2] 왼쪽 문항 번호(끝자리 순번) 범위 일괄 삭제
+     */
+    async deleteQuestionRange() {
+      const startEl = document.getElementById("admin-bulk-del-start");
+      const endEl = document.getElementById("admin-bulk-del-end");
+      const from = parseInt(startEl?.value, 10);
+      const to = parseInt(endEl?.value, 10);
+
+      if (isNaN(from) || isNaN(to) || from <= 0 || to < from) {
+        App.showToast("올바른 시작 번호와 끝 번호를 입력하세요. (예: 34 ~ 40)", "error");
+        return;
+      }
+
+      const { workingData, selectedChapterFilter } = this.state;
+      const targets = workingData.questions.filter((q) => {
+        if (selectedChapterFilter !== "ALL" && q.chapterId !== selectedChapterFilter) return false;
+        const m = q.id.match(/_(\d+)$/);
+        if (!m) return false;
+        const num = parseInt(m[1], 10);
+        return num >= from && num <= to;
+      });
+
+      if (targets.length === 0) {
+        App.showToast(`${from}번 ~ ${to}번 사이에 해당하는 문항이 없습니다.`, "error");
+        return;
+      }
+
+      if (!confirm(`현재 필터 범위의 ${from}번 ~ ${to}번 문항 총 ${targets.length}개를 삭제하시겠습니까?`)) {
+        return;
+      }
+
+      const targetIds = new Set(targets.map((t) => t.id));
+      workingData.questions = workingData.questions.filter((q) => !targetIds.has(q.id));
+
+      if (targetIds.has(this.state.selectedQuestionId)) {
+        this.state.selectedQuestionId = workingData.questions[0]?.id || null;
+      }
+
+      await LocalIDB.setDataset(`cache_${this.state.targetSubject}`, workingData);
+      this.render();
+      App.showToast(`${targets.length}개 문항을 일괄 삭제했습니다.`, "success");
+    },
+
+    /**
+     * [기능 3] 우측 하단 AI 파싱 JSON 일괄 자동 입력 (단일 / 다중 문항 동시 지원)
+     */
+    async applyAiParsedJson() {
+      const box = document.getElementById("admin-ai-json-paste-box");
+      const cleaned = (box?.value || "")
+        .trim()
+        .replace(/^```(?:json)?/i, "")
+        .replace(/```$/i, "")
+        .trim();
+
+      if (!cleaned) {
+        App.showToast("적용할 AI 파싱 JSON 텍스트를 먼저 붙여넣어 주세요.", "error");
+        return;
+      }
+
+      let parsed;
+      try {
+        parsed = JSON.parse(cleaned);
+      } catch (err) {
+        App.showToast("JSON 형식 오류: " + err.message, "error");
+        return;
+      }
+
+      const items = Array.isArray(parsed) ? parsed : [parsed];
+      const { workingData, selectedChapterFilter, selectedQuestionId } = this.state;
+      const qMap = new Map(workingData.questions.map((q) => [q.id, q]));
+
+      let updated = 0;
+      let inserted = 0;
+      let lastId = null;
+
+      for (const item of items) {
+        if (!item || typeof item !== "object") continue;
+        const targetId = item.id || selectedQuestionId;
+        if (!targetId) continue;
+
+        const normalizedOpts = Array.isArray(item.options)
+          ? item.options.map((opt, idx) => ({
+              origIdx: typeof opt.origIdx === "number" ? opt.origIdx : idx,
+              textHtml: typeof opt === "string" ? opt : (opt.textHtml || "")
+            }))
+          : [];
+
+        if (qMap.has(targetId)) {
+          const prev = qMap.get(targetId);
+          qMap.set(targetId, {
+            ...prev,
+            questionHtml: item.questionHtml ?? prev.questionHtml,
+            options: normalizedOpts.length > 0 ? normalizedOpts : prev.options,
+            answerIndex: typeof item.answerIndex === "number" ? item.answerIndex : prev.answerIndex,
+            explanationHtml: item.explanationHtml ?? prev.explanationHtml,
+            needsImage: typeof item.needsImage === "boolean" ? item.needsImage : prev.needsImage,
+            image: item.image || prev.image || null
+          });
+          updated++;
+        } else {
+          const fallbackChapter = item.chapterId || (selectedChapterFilter !== "ALL" ? selectedChapterFilter : (workingData.chapters[0]?.id || "ch01"));
+          qMap.set(targetId, {
+            id: targetId,
+            chapterId: fallbackChapter,
+            questionHtml: item.questionHtml || "",
+            image: item.image || null,
+            options: normalizedOpts,
+            answerIndex: typeof item.answerIndex === "number" ? item.answerIndex : null,
+            explanationHtml: item.explanationHtml || "",
+            sourcePage: item.sourcePage || null,
+            needsImage: Boolean(item.needsImage)
+          });
+          inserted++;
+        }
+        lastId = targetId;
+      }
+
+      workingData.questions = Array.from(qMap.values()).sort((a, b) => a.id.localeCompare(b.id));
+      if (lastId) {
+        this.state.selectedQuestionId = lastId;
+        if (this.state.onlyAbnormal) this.state.pinnedQuestionId = lastId;
+      }
+
+      await LocalIDB.setDataset(`cache_${this.state.targetSubject}`, workingData);
+      this.render();
+      App.showToast(`AI 파싱 적용 완료! (기존 교체 ${updated}개 / 신규 추가 ${inserted}개)`, "success");
+    },
+    
     render() {
       const { activeTab, workingData, parseMode, slotName } = this.state;
       const abnormalCount = workingData.questions.filter((q) => this.isAbnormalQuestion(q)).length;
