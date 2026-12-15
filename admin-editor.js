@@ -162,8 +162,44 @@
       const finalizeQuestion = () => {
         if (!curQ) return;
         const prefix = mode === "biology" ? "bio" : "chem";
-        chapterSeqMap[curQ.chapterId] = (chapterSeqMap[curQ.chapterId] || 0) + 1;
-        const seq = String(chapterSeqMap[curQ.chapterId]).padStart(4, "0");
+
+        // PDF 문제 번호가 감지된 경우 1:1 매핑 (누락된 번호는 빈 문항 슬롯으로 채움)
+        let targetSeq;
+        if (curQ.pdfNum && curQ.pdfNum > 0) {
+          const expectedSeq = startSeq + curQ.pdfNum;
+          const prevSeq = chapterSeqMap[curQ.chapterId] || startSeq;
+
+          // 이전 문항과 현재 문항 사이에 건너뛴 번호가 있으면 (예: 33 -> 35일 때 34번) 빈 플레이스홀더 삽입
+          if (expectedSeq > prevSeq + 1 && expectedSeq - prevSeq <= 30) {
+            for (let missingSeq = prevSeq + 1; missingSeq < expectedSeq; missingSeq++) {
+              const missingPdfNo = missingSeq - startSeq;
+              const padMissing = String(missingSeq).padStart(4, "0");
+              questions.push({
+                id: `${prefix}_${curQ.chapterId}_${padMissing}`,
+                chapterId: curQ.chapterId,
+                questionHtml: `<p><strong style="color:#dc2626;">[⚠️ 누락된 ${missingPdfNo}번 문항]</strong> PDF 원본(p.${curQ.sourcePage})에서 자동 인식되지 않아 비워둔 슬롯입니다. 수동으로 내용을 입력해 주세요.</p>`,
+                image: null,
+                options: [
+                  { origIdx: 0, textHtml: "" },
+                  { origIdx: 1, textHtml: "" },
+                  { origIdx: 2, textHtml: "" },
+                  { origIdx: 3, textHtml: "" }
+                ],
+                answerIndex: null,
+                explanationHtml: "",
+                sourcePage: curQ.sourcePage,
+                needsImage: true
+              });
+            }
+          }
+          targetSeq = expectedSeq;
+          chapterSeqMap[curQ.chapterId] = Math.max(prevSeq, targetSeq);
+        } else {
+          chapterSeqMap[curQ.chapterId] = (chapterSeqMap[curQ.chapterId] || startSeq) + 1;
+          targetSeq = chapterSeqMap[curQ.chapterId];
+        }
+
+        const seq = String(targetSeq).padStart(4, "0");
 
         const qHtml = TextNormalizer.normalize(curQ.rawStem, mode);
         const optLen = curQ.rawOptions.length;
@@ -256,10 +292,15 @@
               continue;
             }
 
-            const qStartMatch = trimmed.match(/^(?:\(?(\d{1,4})[).．、])\s+(.+)/);
+            const qStartMatch = trimmed.match(/^(?:\(?(\d{1,4})[).．、])\s*(.+)/);
             if (qStartMatch) {
+              const parsedNum = parseInt(qStartMatch[1], 10);
               const validOptCount = curQ ? curQ.rawOptions.filter((v) => v && v.trim()).length : 0;
-              const isNewQuestion = !curQ || curQ.answerIndex !== null || validOptCount >= 2;
+              const prevNum = curQ && curQ.pdfNum ? curQ.pdfNum : (chapterSeqMap[currentChapter.id] || startSeq) - startSeq;
+              // 번호가 직전 번호보다 크고 비정상적 점프(30초과)가 아니며, 기존 문항이 완료되었거나 번호가 순차 증가할 때 새 문항으로 확정
+              const isSequentialNext = parsedNum > prevNum && parsedNum <= prevNum + 30;
+              const isNewQuestion = !curQ || (isSequentialNext && (curQ.answerIndex !== null || validOptCount >= 2 || parsedNum === prevNum + 1));
+
               if (isNewQuestion) {
                 finalizeQuestion();
                 const hasShared = Boolean(pendingSharedStem.trim());
@@ -268,6 +309,7 @@
                   : qStartMatch[2];
                 curQ = {
                   chapterId: currentChapter.id,
+                  pdfNum: parsedNum,
                   rawStem: combinedStem,
                   rawOptions: [],
                   answerIndex: null,
