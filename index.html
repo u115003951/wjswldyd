@@ -2556,7 +2556,7 @@
       lucide.createIcons();
         ImageResolver.hydrateImages(root);
         this.attachExamSwipeHandlers();
-        NoteOverlay.mount("exam-swipe-card", q.id);
+        NoteOverlay.mount("app-root", q.id);
       },
 
       attachExamSwipeHandlers() {
@@ -3309,21 +3309,27 @@
       this.undoStack = [];
       container.style.position = "relative";
 
-      container.querySelector(".note-overlay-canvas")?.remove();
-      container.querySelector(".note-overlay-toolbar")?.remove();
+      document.querySelector(".note-overlay-canvas")?.remove();
+      document.querySelector(".note-overlay-toolbar")?.remove();
 
-      // 1) 工具列插在卡片最上方，避免遮擋章節標題
+      // 1) 툴바는 문제 카드 상단에 고정 (보기 좋게 배치)
+      const card =
+        document.getElementById("question-swipe-card") ||
+        document.getElementById("exam-swipe-card") ||
+        container;
+
       const toolbar = document.createElement("div");
       toolbar.className =
         "note-overlay-toolbar relative z-30 flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-zinc-200 dark:border-zinc-800 text-[11px] select-none";
-      container.insertBefore(toolbar, container.firstChild);
+      card.insertBefore(toolbar, card.firstChild);
 
-      // 2) 透明手寫畫布
+      // 2) 투명 캔버스는 전체 영역(container = app-root)에 깔기
       const canvas = document.createElement("canvas");
-      canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-20 rounded-2xl";
+      canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-20";
       canvas.style.pointerEvents = this.visible ? "auto" : "none";
       canvas.style.touchAction = this.allowTouchDraw ? "none" : "pan-y";
       container.appendChild(canvas);
+
       this.canvas = canvas;
       this.ctx = canvas.getContext("2d");
 
@@ -3333,7 +3339,6 @@
 
       await this.loadFromIDB(questionId);
     },
-
     resizeCanvas() {
       if (!this.canvas || !this.canvas.parentElement) return;
       const rect = this.canvas.parentElement.getBoundingClientRect();
