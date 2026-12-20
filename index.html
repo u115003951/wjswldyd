@@ -160,7 +160,7 @@
 
   <!-- 공통 모달 백드롭 -->
   <div id="modal-backdrop" class="fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-xs hidden items-center justify-center p-4">
-    <div id="modal-box" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-lg w-full max-h-[88vh] overflow-y-auto shadow-2xl p-5"></div>
+    <div id="modal-box" class="bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 rounded-2xl max-w-lg w-full max-h-[88vh] overflow-y-auto shadow-2xl p-5"></div>
   </div>
 
   <script>
@@ -517,7 +517,7 @@
           if (cachedUrl) {
             return `<img ${idAttr} src="${cachedUrl}" data-idb-src="${imageRef}" alt="題目附圖" class="max-h-72 rounded-lg object-contain" />`;
           }
-          return `<img ${idAttr} src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-idb-src="${imageRef}" alt="題目附圖載入中..." class="max-h-72 rounded-lg object-contain min-h-[120px] bg-slate-200/40 dark:bg-slate-800/40 animate-pulse" />`;
+          return `<img ${idAttr} src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-idb-src="${imageRef}" alt="題目附圖載入中..." class="max-h-72 rounded-lg object-contain min-h-[120px] bg-slate-200/40 dark:bg-zinc-900/40 animate-pulse" />`;
         }
         const memUrl = this.cache.get(imageRef);
         const finalSrc = memUrl || imageRef;
@@ -941,7 +941,7 @@
         const container = document.getElementById("toast-container");
         const toast = document.createElement("div");
         const colors = {
-          info: "bg-slate-900 text-white dark:bg-slate-800 border-slate-700",
+          info: "bg-slate-900 text-white dark:bg-zinc-900 border-slate-700",
           success: "bg-emerald-600 text-white border-emerald-500",
           warning: "bg-amber-600 text-white border-amber-500",
           error: "bg-rose-600 text-white border-rose-500"
@@ -987,9 +987,9 @@
               <button onclick="App.closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
             </div>
             <p class="text-sm text-slate-600 dark:text-slate-400">請輸入管理員 PIN 碼以進入題庫視覺化編輯器與 PDF 智慧解析後台。</p>
-            <input id="admin-pin-input" type="password" inputmode="numeric" maxlength="8" placeholder="請輸入 PIN 碼" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-center text-lg tracking-widest font-bold focus:outline-none focus:ring-2 focus:ring-blue-500" />
+            <input id="admin-pin-input" type="password" inputmode="numeric" maxlength="8" placeholder="請輸入 PIN 碼" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-zinc-900 text-center text-lg tracking-widest font-bold focus:outline-none focus:ring-2 focus:ring-blue-500" />
             <div class="flex justify-end gap-2">
-              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-sm font-medium bg-slate-100 dark:bg-slate-800">取消</button>
+              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-sm font-medium bg-slate-100 dark:bg-zinc-900">取消</button>
               <button onclick="App.verifyAdminPin()" class="px-5 py-2 rounded-xl text-sm font-semibold bg-blue-600 hover:bg-blue-500 text-white">進入後台</button>
             </div>
           </div>
@@ -1162,11 +1162,11 @@
         const slots = CustomSlotManager.getSlots();
         const activeId = CustomSlotManager.getActiveSlotId();
         return `
-          <div class="bg-white dark:bg-slate-900 border border-amber-200 dark:border-amber-800/60 rounded-2xl p-3.5 space-y-2.5">
+          <div class="bg-white dark:bg-[#121215] border border-amber-200 dark:border-amber-800/60 rounded-2xl p-3.5 space-y-2.5">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <div class="flex flex-wrap items-center gap-1.5">
                 ${slots.map((s) => `
-                  <button onclick="App.switchCustomSlot('${s.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition ${s.id === activeId ? "bg-amber-500 text-slate-950 shadow-xs" : "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200"}">
+                  <button onclick="App.switchCustomSlot('${s.id}')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition ${s.id === activeId ? "bg-amber-500 text-slate-950 shadow-xs" : "bg-slate-100 dark:bg-zinc-900 text-slate-600 dark:text-slate-300 hover:bg-slate-200"}">
                     ${s.name}
                   </button>
                 `).join("")}
@@ -1175,7 +1175,7 @@
                 </button>
               </div>
               <div class="flex items-center gap-1.5">
-                <button onclick="App.promptRenameCustomSlot()" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200">重新命名</button>
+                <button onclick="App.promptRenameCustomSlot()" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-slate-100 dark:bg-zinc-900 hover:bg-slate-200">重新命名</button>
                 ${slots.length > 1 ? `
                   <button onclick="App.confirmDeleteCustomSlot()" class="px-2.5 py-1 rounded-lg text-[11px] font-semibold text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40">刪除此分類</button>
                 ` : ""}
@@ -1194,9 +1194,9 @@
         this.openModal(`
           <div class="space-y-4">
             <h3 class="text-base font-bold">新增自訂題庫分類（無數量上限）</h3>
-            <input id="new-slot-name" type="text" maxlength="25" placeholder="例如：有機化學、生理學、期中考範圍..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm" />
+            <input id="new-slot-name" type="text" maxlength="25" placeholder="例如：有機化學、生理學、期中考範圍..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-zinc-900 text-sm" />
             <div class="flex justify-end gap-2">
-              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">取消</button>
+              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-zinc-900">取消</button>
               <button onclick="App.executeCreateCustomSlot()" class="px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 text-slate-950">建立並切換</button>
             </div>
           </div>
@@ -1229,9 +1229,9 @@
         this.openModal(`
           <div class="space-y-4">
             <h3 class="text-base font-bold">重新命名題庫分類</h3>
-            <input id="rename-slot-input" type="text" maxlength="25" value="${cur ? cur.name.replace(/"/g, "&quot;") : ""}" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm" />
+            <input id="rename-slot-input" type="text" maxlength="25" value="${cur ? cur.name.replace(/"/g, "&quot;") : ""}" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-zinc-900 text-sm" />
             <div class="flex justify-end gap-2">
-              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">取消</button>
+              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-zinc-900">取消</button>
               <button onclick="App.executeRenameCustomSlot()" class="px-4 py-2 rounded-xl text-xs font-bold bg-blue-600 text-white">儲存名稱</button>
             </div>
           </div>
@@ -1262,7 +1262,7 @@
             <h3 class="text-base font-bold text-rose-600">刪除自訂題庫插槽</h3>
             <p class="text-xs text-slate-600 dark:text-slate-300">確定要刪除此插槽及其所有匯入題目與本機作答紀錄嗎？此操作無法復原。</p>
             <div class="flex justify-end gap-2">
-              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">取消</button>
+              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-zinc-900">取消</button>
               <button onclick="App.executeDeleteCustomSlot()" class="px-4 py-2 rounded-xl text-xs font-bold bg-rose-600 text-white">確定刪除</button>
             </div>
           </div>
@@ -1373,7 +1373,7 @@
                   <button onclick="App.renderCustomEditorView()" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-1.5 shadow-xs">
                     <i data-lucide="notebook-pen" class="w-4 h-4"></i> 題庫編輯與圖片裁切
                   </button>
-                  <button onclick="App.exportCustomJsonBackup()" class="px-3 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-slate-900 border border-amber-300 dark:border-amber-700 text-amber-800 dark:text-amber-300">
+                  <button onclick="App.exportCustomJsonBackup()" class="px-3 py-2 rounded-xl text-xs font-semibold bg-white dark:bg-[#121215] border border-amber-300 dark:border-amber-700 text-amber-800 dark:text-amber-300">
                     匯出備份 (.json)
                   </button>
                   <button onclick="App.openCustomImportModal()" class="px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 hover:bg-amber-400 text-slate-950 flex items-center gap-1.5">
@@ -1524,7 +1524,7 @@
         root.innerHTML = `
           <div class="max-w-3xl mx-auto space-y-5">
             ${this.renderCustomSlotBarHtml()}
-            <div class="max-w-lg mx-auto py-10 text-center space-y-5 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-8">
+            <div class="max-w-lg mx-auto py-10 text-center space-y-5 bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 rounded-2xl p-8">
               <div class="w-16 h-16 rounded-2xl bg-amber-100 dark:bg-amber-950 text-amber-600 dark:text-amber-400 flex items-center justify-center mx-auto">
                 <i data-lucide="file-up" class="w-8 h-8"></i>
               </div>
@@ -1579,10 +1579,10 @@
 
             <div class="space-y-1.5">
               <label class="text-xs font-bold block">3. 本次匯入的章節名稱（上傳 PDF 時適用，預設帶入檔名）：</label>
-              <input id="custom-import-chapter-name" type="text" placeholder="例如：第1章 細胞結構與功能（留空則自動使用檔名）" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs" />
+              <input id="custom-import-chapter-name" type="text" placeholder="例如：第1章 細胞結構與功能（留空則自動使用檔名）" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-zinc-900 text-xs" />
             </div>
 
-            <div id="custom-pdf-progress-box" class="hidden space-y-1.5 bg-slate-50 dark:bg-slate-800 p-3 rounded-xl">
+            <div id="custom-pdf-progress-box" class="hidden space-y-1.5 bg-slate-50 dark:bg-zinc-900 p-3 rounded-xl">
               <div class="flex justify-between text-xs font-semibold">
                 <span id="custom-pdf-progress-text">準備解析...</span>
                 <span id="custom-pdf-progress-pct">0%</span>
@@ -1593,7 +1593,7 @@
             </div>
 
             <div class="flex justify-end gap-2 pt-2">
-              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">取消</button>
+              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-zinc-900">取消</button>
               <button id="btn-custom-import-exec" onclick="App.handleCustomFileUpload()" class="px-4 py-2 rounded-xl text-xs font-bold bg-amber-500 text-slate-950">開始匯入本章節</button>
             </div>
           </div>
@@ -1728,7 +1728,7 @@
             </h3>
             <p class="text-sm text-slate-600 dark:text-slate-300">確定要清除<strong>「${chapterTitle}」</strong>的作答、學習紀錄與閱讀位置嗎？（您的書籤收藏將會保留）</p>
             <div class="flex justify-end gap-2">
-              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">取消</button>
+              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-zinc-900">取消</button>
               <button onclick="App.executeResetChapter('${chapterId}')" class="px-4 py-2 rounded-xl text-xs font-bold bg-rose-600 text-white">確定重置</button>
             </div>
           </div>
@@ -1786,7 +1786,7 @@
                   系統記錄您上次在${modeName}進行到 <strong>第 ${resumeIdx + 1} 題</strong>（共 ${list.length} 題）。請問要從哪裡開始？
                 </p>
                 <div class="grid grid-cols-2 gap-2.5 pt-1">
-                  <button onclick="App.closeModal(); App.executeChapterLaunch('${chapterId}', '${mode}', 0);" class="py-2.5 px-4 rounded-xl text-xs font-bold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700">
+                  <button onclick="App.closeModal(); App.executeChapterLaunch('${chapterId}', '${mode}', 0);" class="py-2.5 px-4 rounded-xl text-xs font-bold bg-slate-100 dark:bg-zinc-900 hover:bg-slate-200 dark:hover:bg-slate-700">
                     從第 1 題重新開始
                   </button>
                   <button onclick="App.closeModal(); App.executeChapterLaunch('${chapterId}', '${mode}', ${resumeIdx});" class="py-2.5 px-4 rounded-xl text-xs font-bold bg-blue-600 hover:bg-blue-500 text-white">
@@ -1901,7 +1901,7 @@
         const root = document.getElementById("app-root");
         root.innerHTML = `
           <div class="max-w-3xl mx-auto space-y-4">
-            <div class="flex items-center justify-between gap-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl px-4 py-2.5">
+            <div class="flex items-center justify-between gap-2 bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 rounded-2xl px-4 py-2.5">
               <button onclick="App.renderDashboard()" class="text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-blue-600 flex items-center gap-1">
                 <i data-lucide="arrow-left" class="w-4 h-4"></i> 返回章節
               </button>
@@ -1927,12 +1927,12 @@
               </div>
             </div>
 
-            <div id="question-swipe-card" class="swipe-card bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-7 shadow-xs space-y-5">
+            <div id="question-swipe-card" class="swipe-card bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 rounded-2xl p-5 sm:p-7 shadow-xs space-y-5">
               <div class="flex items-center justify-between gap-2 text-xs text-slate-400">
                 <span class="font-medium text-slate-500 dark:text-slate-400">${chapterTitle}</span>
                 <div class="flex items-center gap-2">
                   ${isSkippedLocked ? `
-                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
+                    <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-100 text-slate-600 dark:bg-zinc-900 dark:text-slate-300 border border-slate-200 dark:border-slate-700">
                       已跳過 · 未作答（不列入紀錄）
                     </span>
                   ` : ""}
@@ -1945,7 +1945,7 @@
               </div>
 
               ${q.image ? `
-                <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-3 flex flex-col items-center">
+                <div class="rounded-xl border border-slate-200 dark:border-zinc-800 bg-slate-50 dark:bg-slate-950 p-3 flex flex-col items-center">
                   ${ImageResolver.renderImageTagHtml(q.image, "current-question-img")}
                 </div>
               ` : ""}
@@ -1953,8 +1953,8 @@
               <div class="space-y-2.5 pt-1">
                 ${q.options.map((opt, idx) => {
                   const letter = letters[idx];
-                  let btnStyle = "border-slate-200 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-600 bg-white dark:bg-slate-900";
-                  let badgeStyle = "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300";
+                  let btnStyle = "border-slate-200 dark:border-zinc-800 hover:border-blue-400 dark:hover:border-blue-600 bg-white dark:bg-[#121215]";
+                  let badgeStyle = "bg-slate-100 dark:bg-zinc-900 text-slate-700 dark:text-slate-300";
 
                   if (isAnswered) {
                     if (idx === q.answerIndex) {
@@ -1964,7 +1964,7 @@
                       btnStyle = "border-rose-500 bg-rose-50 dark:bg-rose-950/50 dark:border-rose-500";
                       badgeStyle = "bg-rose-600 text-white";
                     } else {
-                      btnStyle = "border-slate-200 dark:border-slate-800 opacity-60";
+                      btnStyle = "border-slate-200 dark:border-zinc-800 opacity-60";
                     }
                   }
 
@@ -1986,7 +1986,7 @@
               ` : ""}
 
               ${isAnswered ? `
-                <div class="mt-4 p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 space-y-3">
+                <div class="mt-4 p-4 rounded-2xl bg-slate-50 dark:bg-zinc-900/70 border border-slate-200 dark:border-slate-700 space-y-3">
                   <div class="flex items-center justify-between">
                     <span class="text-xs font-bold text-emerald-600 dark:text-emerald-400">
                       正確答案：(${letters[q.answerIndex]})
@@ -2026,11 +2026,11 @@
             </div>
 
             <div class="flex items-center justify-between gap-3 pt-1">
-              <button onclick="App.prevQuestion()" ${currentIndex === 0 ? "disabled" : ""} class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 disabled:opacity-40 text-xs font-bold flex items-center gap-1.5 shadow-xs">
+              <button onclick="App.prevQuestion()" ${currentIndex === 0 ? "disabled" : ""} class="px-4 py-2.5 rounded-xl bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 disabled:opacity-40 text-xs font-bold flex items-center gap-1.5 shadow-xs">
                 <i data-lucide="chevron-left" class="w-4 h-4"></i> 上一題
               </button>
               <span class="text-xs font-medium text-slate-400 select-none">← 滑動換題 →</span>
-              <button onclick="App.nextQuestion()" ${currentIndex === playlist.length - 1 ? "disabled" : ""} class="px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 disabled:opacity-40 text-xs font-bold flex items-center gap-1.5 shadow-xs">
+              <button onclick="App.nextQuestion()" ${currentIndex === playlist.length - 1 ? "disabled" : ""} class="px-4 py-2.5 rounded-xl bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 disabled:opacity-40 text-xs font-bold flex items-center gap-1.5 shadow-xs">
                 下一題 <i data-lucide="chevron-right" class="w-4 h-4"></i>
               </button>
             </div>
@@ -2202,7 +2202,7 @@
 
         const gridHtml = playlist.map((q, idx) => {
           const r = records[q.id];
-          let cls = "bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300";
+          let cls = "bg-slate-100 dark:bg-zinc-900 text-slate-600 dark:text-slate-300";
           if (r?.testStatus === "correct") cls = "bg-emerald-500 text-white";
           else if (r?.testStatus === "wrong") cls = "bg-rose-500 text-white";
           else if (r?.studyDone) cls = "bg-blue-500 text-white";
@@ -2332,9 +2332,9 @@
               <p class="text-xs text-slate-500 dark:text-slate-400">由管理員依課程進度發布的指定試卷，各回次設有獨立排行榜。</p>
               <div class="space-y-2.5">
                 ${sets.length === 0 ? `
-                  <p class="text-xs text-slate-400 py-6 text-center bg-slate-50 dark:bg-slate-800 rounded-xl">目前尚無已發布的官方模擬考回次</p>
+                  <p class="text-xs text-slate-400 py-6 text-center bg-slate-50 dark:bg-zinc-900 rounded-xl">目前尚無已發布的官方模擬考回次</p>
                 ` : sets.map((s) => `
-                  <div class="p-3.5 rounded-xl border border-slate-200 dark:border-slate-800 flex items-center justify-between gap-3">
+                  <div class="p-3.5 rounded-xl border border-slate-200 dark:border-zinc-800 flex items-center justify-between gap-3">
                     <div>
                       <div class="font-bold text-sm">${s.title}</div>
                       <div class="text-xs text-slate-500 mt-0.5">共 ${s.questionIds.length} 題 · 限時 ${s.durationMinutes} 分鐘</div>
@@ -2359,7 +2359,7 @@
             </div>
             <div class="space-y-2">
               <label class="text-xs font-bold text-slate-600 dark:text-slate-300">1. 選擇考試章節範圍：</label>
-              <div class="max-h-40 overflow-y-auto space-y-1.5 border border-slate-200 dark:border-slate-800 rounded-xl p-2.5">
+              <div class="max-h-40 overflow-y-auto space-y-1.5 border border-slate-200 dark:border-zinc-800 rounded-xl p-2.5">
                 ${dataset.chapters.map((ch) => `
                   <label class="flex items-center gap-2 text-xs cursor-pointer">
                     <input type="checkbox" name="free-exam-ch" value="${ch.id}" checked class="rounded text-blue-600" />
@@ -2370,10 +2370,10 @@
             </div>
             <div class="space-y-1.5">
               <label class="text-xs font-bold text-slate-600 dark:text-slate-300">2. 抽取題數（上限 ${maxQ} 題）：</label>
-              <input id="free-exam-count" type="number" min="1" max="${maxQ}" value="${Math.min(10, maxQ)}" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-bold" />
+              <input id="free-exam-count" type="number" min="1" max="${maxQ}" value="${Math.min(10, maxQ)}" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-zinc-900 text-sm font-bold" />
             </div>
             <div class="flex justify-end gap-2 pt-2">
-              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">取消</button>
+              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-zinc-900">取消</button>
               <button onclick="App.startFreeExam()" class="px-5 py-2 rounded-xl text-xs font-bold bg-blue-600 hover:bg-blue-500 text-white">開始自由練習</button>
             </div>
           </div>
@@ -2499,7 +2499,7 @@
         const root = document.getElementById("app-root");
         root.innerHTML = `
           <div class="max-w-3xl mx-auto space-y-4">
-            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl px-4 py-3 flex items-center justify-between gap-2">
+            <div class="bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 rounded-2xl px-4 py-3 flex items-center justify-between gap-2">
               <div>
                 <div class="text-xs font-bold text-indigo-600 dark:text-indigo-400">${examTitle}</div>
                 <div class="text-xs text-slate-500 mt-0.5">作答進度：${answeredCount} / ${examQuestions.length} 題</div>
@@ -2510,19 +2510,19 @@
                     <i data-lucide="clock" class="w-4 h-4"></i>
                     <span id="exam-timer-display">${this.formatSeconds(examTimerSeconds)}</span>
                   </div>
-                ` : `<span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-500">不限時練習</span>`}
+                ` : `<span class="text-xs px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-zinc-900 text-slate-500">不限時練習</span>`}
                 <button onclick="App.confirmSubmitExam()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-xs">交卷計分</button>
               </div>
             </div>
 
-            <div id="exam-swipe-card" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 sm:p-7 space-y-5">
+            <div id="exam-swipe-card" class="bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 rounded-2xl p-5 sm:p-7 space-y-5">
               <div class="flex items-center justify-between text-xs text-slate-400">
                 <span class="font-bold text-slate-700 dark:text-slate-200">第 ${examCurrentIdx + 1} 題（共 ${examQuestions.length} 題）</span>
                 <span>選項已隨機排列</span>
               </div>
               <div class="question-html text-base sm:text-lg font-medium leading-relaxed">${q.questionHtml}</div>
               ${q.image ? `
-                <div class="rounded-xl border border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-950 p-3 flex justify-center">
+                <div class="rounded-xl border border-slate-200 dark:border-zinc-800 bg-slate-50 dark:bg-slate-950 p-3 flex justify-center">
                   ${ImageResolver.renderImageTagHtml(q.image)}
                 </div>
               ` : ""}
@@ -2530,8 +2530,8 @@
                 ${q.shuffledOptions.map((opt, idx) => {
                   const isSelected = examAnswers[examCurrentIdx] === idx;
                   return `
-                    <button onclick="App.selectExamOption(${idx})" class="w-full text-left p-3.5 rounded-xl border-2 transition flex items-start gap-3 ${isSelected ? "border-indigo-600 bg-indigo-50 dark:bg-indigo-950/50" : "border-slate-200 dark:border-slate-800 hover:border-indigo-400"}">
-                      <span class="w-7 h-7 rounded-lg font-bold text-xs flex items-center justify-center shrink-0 mt-0.5 ${isSelected ? "bg-indigo-600 text-white" : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300"}">${letters[idx]}</span>
+                    <button onclick="App.selectExamOption(${idx})" class="w-full text-left p-3.5 rounded-xl border-2 transition flex items-start gap-3 ${isSelected ? "border-indigo-600 bg-indigo-50 dark:bg-indigo-950/50" : "border-slate-200 dark:border-zinc-800 hover:border-indigo-400"}">
+                      <span class="w-7 h-7 rounded-lg font-bold text-xs flex items-center justify-center shrink-0 mt-0.5 ${isSelected ? "bg-indigo-600 text-white" : "bg-slate-100 dark:bg-zinc-900 text-slate-700 dark:text-slate-300"}">${letters[idx]}</span>
                       <span class="chem-text text-sm sm:text-base pt-0.5">${opt.textHtml}</span>
                     </button>
                   `;
@@ -2540,15 +2540,15 @@
             </div>
 
             <div class="flex items-center justify-between gap-2">
-              <button onclick="App.navExamQuestion(-1)" ${examCurrentIdx === 0 ? "disabled" : ""} class="px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 disabled:opacity-40 text-xs font-bold">上一題</button>
+              <button onclick="App.navExamQuestion(-1)" ${examCurrentIdx === 0 ? "disabled" : ""} class="px-4 py-2 rounded-xl bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 disabled:opacity-40 text-xs font-bold">上一題</button>
               <div class="flex flex-wrap justify-center gap-1.5">
                 ${examQuestions.map((_, i) => {
                   const answered = examAnswers[i] !== undefined;
                   const active = i === examCurrentIdx;
-                  return `<button onclick="App.jumpExamQuestion(${i})" class="w-7 h-7 rounded-lg text-xs font-bold ${active ? "bg-indigo-600 text-white" : answered ? "bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300" : "bg-slate-100 dark:bg-slate-800 text-slate-500"}">${i + 1}</button>`;
+                  return `<button onclick="App.jumpExamQuestion(${i})" class="w-7 h-7 rounded-lg text-xs font-bold ${active ? "bg-indigo-600 text-white" : answered ? "bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300" : "bg-slate-100 dark:bg-zinc-900 text-slate-500"}">${i + 1}</button>`;
                 }).join("")}
               </div>
-              <button onclick="App.navExamQuestion(1)" ${examCurrentIdx === examQuestions.length - 1 ? "disabled" : ""} class="px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 disabled:opacity-40 text-xs font-bold">下一題</button>
+              <button onclick="App.navExamQuestion(1)" ${examCurrentIdx === examQuestions.length - 1 ? "disabled" : ""} class="px-4 py-2 rounded-xl bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 disabled:opacity-40 text-xs font-bold">下一題</button>
             </div>
           </div>
         `;
@@ -2625,7 +2625,7 @@
               </h3>
               <p class="text-sm text-slate-600 dark:text-slate-300">您還有 <strong>${unanswered} 題</strong>尚未作答，確定要現在交卷計分嗎？</p>
               <div class="flex justify-end gap-2">
-                <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">繼續作答</button>
+                <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-zinc-900">繼續作答</button>
                 <button onclick="App.closeModal(); App.gradeExam();" class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-600 text-white">確定交卷</button>
               </div>
             </div>
@@ -2673,7 +2673,7 @@
         const root = document.getElementById("app-root");
         root.innerHTML = `
           <div class="max-w-3xl mx-auto space-y-6">
-            <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 text-center space-y-4">
+            <div class="bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 rounded-2xl p-6 text-center space-y-4">
               <span class="text-xs font-bold px-3 py-1 rounded-full bg-indigo-100 text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300">${res.examTitle}</span>
               <div>
                 <div class="text-5xl font-extrabold text-slate-900 dark:text-white">${res.score} <span class="text-lg font-medium text-slate-400">分</span></div>
@@ -2689,10 +2689,10 @@
               ` : ""}
 
               ${res.examType !== "free" ? `
-                <div id="ranking-submit-box" class="mt-4 pt-4 border-t border-slate-200 dark:border-slate-800 max-w-md mx-auto space-y-3 text-left">
+                <div id="ranking-submit-box" class="mt-4 pt-4 border-t border-slate-200 dark:border-zinc-800 max-w-md mx-auto space-y-3 text-left">
                   <div class="text-xs font-bold text-slate-700 dark:text-slate-200">登錄至雲端即時排行榜（每回次僅採計首次成績）：</div>
                   <div class="flex gap-2">
-                    <input id="ranking-nickname" type="text" maxlength="16" value="${savedNick === "匿名考生" ? "" : savedNick}" placeholder="輸入暱稱（留空則顯示為「匿名考生」）" class="flex-1 px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs" />
+                    <input id="ranking-nickname" type="text" maxlength="16" value="${savedNick === "匿名考生" ? "" : savedNick}" placeholder="輸入暱稱（留空則顯示為「匿名考生」）" class="flex-1 px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-zinc-900 text-xs" />
                     <button onclick="App.submitExamRanking(true)" class="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-xs shrink-0">公開登榜</button>
                   </div>
                   <div class="flex justify-end">
@@ -2708,20 +2708,20 @@
                 const userAns = this.state.examAnswers[idx];
                 const isRight = userAns === q.shuffledAnswerIndex;
                 return `
-                  <div class="bg-white dark:bg-slate-900 border ${isRight ? "border-emerald-200 dark:border-emerald-900" : "border-rose-200 dark:border-rose-900"} rounded-2xl p-4 space-y-2">
+                  <div class="bg-white dark:bg-[#121215] border ${isRight ? "border-emerald-200 dark:border-emerald-900" : "border-rose-200 dark:border-rose-900"} rounded-2xl p-4 space-y-2">
                     <div class="flex items-center justify-between text-xs">
                       <span class="font-bold ${isRight ? "text-emerald-600" : "text-rose-600"}">第 ${idx + 1} 題 · ${isRight ? "答對" : "答錯"}</span>
                       <span class="text-slate-400">你的答案：${userAns !== undefined ? letters[userAns] : "未作答"} ｜ 正解：${letters[q.shuffledAnswerIndex]}</span>
                     </div>
                     <div class="question-html text-sm">${q.questionHtml}</div>
-                    ${q.explanationHtml ? `<div class="chem-text text-xs text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-slate-800/60 p-2.5 rounded-xl">解析：${q.explanationHtml}</div>` : ""}
+                    ${q.explanationHtml ? `<div class="chem-text text-xs text-slate-500 dark:text-slate-400 bg-slate-50 dark:bg-zinc-900/60 p-2.5 rounded-xl">解析：${q.explanationHtml}</div>` : ""}
                   </div>
                 `;
               }).join("")}
             </div>
 
             <div class="flex justify-center pb-6">
-              <button onclick="App.renderDashboard()" class="px-6 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-800 text-white font-bold text-xs">返回題庫首頁</button>
+              <button onclick="App.renderDashboard()" class="px-6 py-2.5 rounded-xl bg-slate-900 dark:bg-zinc-900 text-white font-bold text-xs">返回題庫首頁</button>
             </div>
           </div>
         `;
@@ -2806,11 +2806,11 @@
             </div>
 
             <!-- 대분류 탭 2개 -->
-            <div class="grid grid-cols-2 gap-2 bg-slate-200/70 dark:bg-slate-800 p-1 rounded-2xl">
-              <button onclick="App.renderRankingView('cumulative', 'totalSolved')" class="py-2.5 rounded-xl text-xs font-bold transition ${category === "cumulative" ? "bg-white dark:bg-slate-900 text-blue-600 dark:text-blue-400 shadow-xs" : "text-slate-600 dark:text-slate-400"}">
+            <div class="grid grid-cols-2 gap-2 bg-slate-200/70 dark:bg-zinc-900 p-1 rounded-2xl">
+              <button onclick="App.renderRankingView('cumulative', 'totalSolved')" class="py-2.5 rounded-xl text-xs font-bold transition ${category === "cumulative" ? "bg-white dark:bg-[#121215] text-blue-600 dark:text-blue-400 shadow-xs" : "text-slate-600 dark:text-slate-400"}">
                 累積刷題榜（生＋化）
               </button>
-              <button onclick="App.renderRankingView('exams', 'officialA')" class="py-2.5 rounded-xl text-xs font-bold transition ${category === "exams" ? "bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 shadow-xs" : "text-slate-600 dark:text-slate-400"}">
+              <button onclick="App.renderRankingView('exams', 'officialA')" class="py-2.5 rounded-xl text-xs font-bold transition ${category === "exams" ? "bg-white dark:bg-[#121215] text-indigo-600 dark:text-indigo-400 shadow-xs" : "text-slate-600 dark:text-slate-400"}">
                 官方模擬考榜
               </button>
             </div>
@@ -2819,13 +2819,13 @@
             ${category === "cumulative" ? `
               <div class="flex flex-wrap items-center justify-between gap-2">
                 <div class="flex flex-wrap gap-2">
-                  <button onclick="App.renderRankingView('cumulative', 'totalSolved')" class="px-3.5 py-2 rounded-xl text-xs font-bold ${subTab === "totalSolved" ? "bg-blue-600 text-white" : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"}">
+                  <button onclick="App.renderRankingView('cumulative', 'totalSolved')" class="px-3.5 py-2 rounded-xl text-xs font-bold ${subTab === "totalSolved" ? "bg-blue-600 text-white" : "bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800"}">
                     全科累積題數
                   </button>
-                  <button onclick="App.renderRankingView('cumulative', 'bioSolved')" class="px-3.5 py-2 rounded-xl text-xs font-bold ${subTab === "bioSolved" ? "bg-emerald-600 text-white" : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"}">
+                  <button onclick="App.renderRankingView('cumulative', 'bioSolved')" class="px-3.5 py-2 rounded-xl text-xs font-bold ${subTab === "bioSolved" ? "bg-emerald-600 text-white" : "bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800"}">
                     生物累積題數
                   </button>
-                  <button onclick="App.renderRankingView('cumulative', 'chemSolved')" class="px-3.5 py-2 rounded-xl text-xs font-bold ${subTab === "chemSolved" ? "bg-indigo-600 text-white" : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"}">
+                  <button onclick="App.renderRankingView('cumulative', 'chemSolved')" class="px-3.5 py-2 rounded-xl text-xs font-bold ${subTab === "chemSolved" ? "bg-indigo-600 text-white" : "bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800"}">
                     化學累積題數
                   </button>
                 </div>
@@ -2833,18 +2833,18 @@
               </div>
             ` : `
               <div class="flex flex-wrap gap-2">
-                <button onclick="App.renderRankingView('exams', 'officialA')" class="px-3.5 py-2 rounded-xl text-xs font-bold ${subTab === "officialA" ? "bg-indigo-600 text-white" : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"}">
+                <button onclick="App.renderRankingView('exams', 'officialA')" class="px-3.5 py-2 rounded-xl text-xs font-bold ${subTab === "officialA" ? "bg-indigo-600 text-white" : "bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800"}">
                   隨機模擬考（常態全範圍）
                 </button>
                 ${sets.map((s) => `
-                  <button onclick="App.renderRankingView('exams', '${s.setId}')" class="px-3.5 py-2 rounded-xl text-xs font-bold ${subTab === s.setId ? "bg-indigo-600 text-white" : "bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"}">
+                  <button onclick="App.renderRankingView('exams', '${s.setId}')" class="px-3.5 py-2 rounded-xl text-xs font-bold ${subTab === s.setId ? "bg-indigo-600 text-white" : "bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800"}">
                     ${s.title}
                   </button>
                 `).join("")}
               </div>
             `}
 
-            <div id="ranking-table-wrapper" class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl overflow-hidden">
+            <div id="ranking-table-wrapper" class="bg-white dark:bg-[#121215] border border-slate-200 dark:border-zinc-800 rounded-2xl overflow-hidden">
               <div class="p-10 text-center text-xs text-slate-400">正在載入即時排行榜資料...</div>
             </div>
 
@@ -2882,7 +2882,7 @@
         } else if (category === "cumulative") {
           wrapper.innerHTML = `
             <table class="w-full text-left text-xs">
-              <thead class="bg-slate-50 dark:bg-slate-800/70 border-b border-slate-200 dark:border-slate-800 text-slate-500">
+              <thead class="bg-slate-50 dark:bg-zinc-900/70 border-b border-slate-200 dark:border-zinc-800 text-slate-500">
                 <tr>
                   <th class="py-3 px-4">名次</th>
                   <th class="py-3 px-4">考生暱稱</th>
@@ -2907,7 +2907,7 @@
         } else {
           wrapper.innerHTML = `
             <table class="w-full text-left text-xs">
-              <thead class="bg-slate-50 dark:bg-slate-800/70 border-b border-slate-200 dark:border-slate-800 text-slate-500">
+              <thead class="bg-slate-50 dark:bg-zinc-900/70 border-b border-slate-200 dark:border-zinc-800 text-slate-500">
                 <tr>
                   <th class="py-3 px-4">名次</th>
                   <th class="py-3 px-4">考生暱稱</th>
@@ -2966,7 +2966,7 @@
             </div>
 
             <!-- 3줄 핵심 안내 카드 -->
-            <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 space-y-1.5 leading-relaxed">
+            <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-zinc-900/80 border border-slate-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 space-y-1.5 leading-relaxed">
               <div>🔑 <strong>自動雲端備份：</strong>點擊「產生全新代碼」取得 6 碼金鑰並綁定後，做題與錯題紀錄才會永久保存至雲端。</div>
               <div>📱 <strong>跨裝置接續學習：</strong>在手機、平板或電腦輸入同一組 6 碼代碼，即可自動合併所有學習進度（最多 3 台裝置）。</div>
               <div class="text-rose-600 dark:text-rose-400 font-semibold">⚠️ <strong>重要提醒：</strong>本系統免註冊帳號，若遺失 6 碼代碼將無法找回雲端紀錄，請務必複製保存！</div>
@@ -2974,14 +2974,14 @@
 
             <div class="space-y-2">
               <label class="text-xs font-bold block">考生顯示暱稱（排行榜用）：</label>
-              <input id="sync-nickname-input" type="text" maxlength="16" value="${currentNick === "匿名考生" ? "" : currentNick}" placeholder="留空則顯示為「匿名考生」" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs" />
+              <input id="sync-nickname-input" type="text" maxlength="16" value="${currentNick === "匿名考生" ? "" : currentNick}" placeholder="留空則顯示為「匿名考生」" class="w-full px-3.5 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-zinc-900 text-xs" />
             </div>
 
             <div class="space-y-2">
               <label class="text-xs font-bold block">6 碼跨裝置同步代碼（新用戶請按右側隨機產生，舊用戶可直接輸入）：</label>
               <div class="flex gap-2">
-                <input id="sync-code-input" type="text" maxlength="6" value="${currentCode}" placeholder="輸入已有代碼或按右側產生" class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 font-mono text-center text-base font-bold uppercase tracking-widest" />
-                <button onclick="App.copySyncCode()" class="px-3 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 text-xs font-bold shrink-0" title="複製代碼">複製代碼</button>
+                <input id="sync-code-input" type="text" maxlength="6" value="${currentCode}" placeholder="輸入已有代碼或按右側產生" class="flex-1 px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-zinc-900 font-mono text-center text-base font-bold uppercase tracking-widest" />
+                <button onclick="App.copySyncCode()" class="px-3 py-2.5 rounded-xl bg-slate-100 dark:bg-zinc-900 hover:bg-slate-200 text-xs font-bold shrink-0" title="複製代碼">複製代碼</button>
                 ${currentCode ? "" : `<button onclick="App.generateSyncCode()" class="px-3 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold shrink-0">產生全新代碼</button>`}
               </div>
             </div>
@@ -2992,7 +2992,7 @@
             </div>
 
             <div class="flex justify-end gap-2 pt-2">
-              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">關閉</button>
+              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-zinc-900">關閉</button>
               <button id="btn-bind-sync" onclick="App.saveSyncCode()" class="px-5 py-2 rounded-xl text-xs font-bold bg-blue-600 hover:bg-blue-500 text-white">綁定並合併進度</button>
             </div>
           </div>
@@ -3074,13 +3074,13 @@
               </h3>
               <button onclick="App.closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
             </div>
-            <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800 text-xs space-y-1">
+            <div class="p-3 rounded-xl bg-slate-50 dark:bg-zinc-900 text-xs space-y-1">
               <div><strong>科目章節：</strong>${subjectLabel} · ${chapterTitle}</div>
               <div><strong>題目編號：</strong><span class="font-mono">${questionId}</span></div>
             </div>
             <div class="space-y-1.5">
               <label class="text-xs font-bold">錯誤類型：</label>
-              <select id="report-type" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs">
+              <select id="report-type" class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-zinc-900 text-xs">
                 <option value="錯別字 / 化學式排版異常">錯別字 / 化學式排版異常</option>
                 <option value="正確答案標示有誤">正確答案標示有誤</option>
                 <option value="選項內容缺漏或重複">選項內容缺漏或重複</option>
@@ -3089,10 +3089,10 @@
             </div>
             <div class="space-y-1.5">
               <label class="text-xs font-bold">補充說明（選填）：</label>
-              <textarea id="report-memo" rows="3" placeholder="請簡述錯誤處，管理員點擊後台回報清單即可直接修正此題..." class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs"></textarea>
+              <textarea id="report-memo" rows="3" placeholder="請簡述錯誤處，管理員點擊後台回報清單即可直接修正此題..." class="w-full px-3 py-2 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-zinc-900 text-xs"></textarea>
             </div>
             <div class="flex justify-end gap-2">
-              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">取消</button>
+              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-zinc-900">取消</button>
               <button onclick="App.submitIssueReport('${questionId}', '${chapterTitle}')" class="px-5 py-2 rounded-xl text-xs font-bold bg-rose-600 text-white">送出回報</button>
             </div>
           </div>
@@ -3147,9 +3147,9 @@
               <button onclick="App.closeModal()" class="text-slate-400 hover:text-slate-600"><i data-lucide="x" class="w-5 h-5"></i></button>
             </div>
             <p class="text-xs text-slate-500 dark:text-slate-400">有任何想許願的功能、介面建議，或是覺得哪裡的中文翻譯怪怪的，都歡迎直接留言跟我說！</p>
-            <textarea id="feedback-content" rows="4" placeholder="請輸入您的建議或意見..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs"></textarea>
+            <textarea id="feedback-content" rows="4" placeholder="請輸入您的建議或意見..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-zinc-900 text-xs"></textarea>
             <div class="flex justify-end gap-2">
-              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800">取消</button>
+              <button onclick="App.closeModal()" class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-zinc-900">取消</button>
               <button onclick="App.submitFeedback()" class="px-5 py-2 rounded-xl text-xs font-bold bg-blue-600 text-white">送出意見</button>
             </div>
           </div>
@@ -3277,33 +3277,30 @@
     currentQid: null,
     isDrawing: false,
     tool: "pen", // pen | highlighter | eraser
-    penColor: "#2563eb", // 검정, 파랑, 빨강, 초록
-    hlColor: "rgba(250, 204, 21, 0.35)", // 노랑, 분홍, 하늘
+    penColor: "#3b82f6",
+    hlColor: "rgba(250, 204, 21, 0.35)",
     penSize: 2.5,
     hlSize: 16,
     eraserSize: 20,
-    allowTouchDraw: false, // false면 Apple Pencil/S펜 전용
+    allowTouchDraw: false, // false: 僅限觸控筆 (Apple Pencil / S-Pen)
     visible: true,
     saveTimer: null,
-    undoStack: [], // 캔버스 스냅샷 스택
+    undoStack: [],
     maxUndo: 20,
 
     penPalette: [
-      { label: "검정", value: "#0f172a" },
-      { label: "파랑", value: "#2563eb" },
-      { label: "빨강", value: "#dc2626" },
-      { label: "초록", value: "#16a34a" }
+      { label: "黑 / 白", value: "#0f172a", swatch: "#0f172a" },
+      { label: "藍", value: "#3b82f6", swatch: "#3b82f6" },
+      { label: "紅", value: "#ef4444", swatch: "#ef4444" },
+      { label: "綠", value: "#22c55e", swatch: "#22c55e" }
     ],
 
     hlPalette: [
-      { label: "노랑", value: "rgba(250, 204, 21, 0.35)", swatch: "#facc15" },
-      { label: "분홍", value: "rgba(244, 114, 182, 0.32)", swatch: "#f472b6" },
-      { label: "하늘", value: "rgba(56, 189, 248, 0.32)", swatch: "#38bdf8" }
+      { label: "黃", value: "rgba(250, 204, 21, 0.35)", swatch: "#facc15" },
+      { label: "粉", value: "rgba(244, 114, 182, 0.32)", swatch: "#f472b6" },
+      { label: "藍", value: "rgba(56, 189, 248, 0.32)", swatch: "#38bdf8" }
     ],
 
-    /**
-     * 문항이 렌더링된 직후 호출: NoteOverlay.mount("quiz-question-card", q.id)
-     */
     async mount(containerId, questionId) {
       const container = document.getElementById(containerId);
       if (!container) return;
@@ -3315,9 +3312,15 @@
       container.querySelector(".note-overlay-canvas")?.remove();
       container.querySelector(".note-overlay-toolbar")?.remove();
 
-      // 1) 투명 캔버스 생성
+      // 1) 工具列插在卡片最上方，避免遮擋章節標題
+      const toolbar = document.createElement("div");
+      toolbar.className =
+        "note-overlay-toolbar relative z-30 flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-zinc-200 dark:border-zinc-800 text-[11px] select-none";
+      container.insertBefore(toolbar, container.firstChild);
+
+      // 2) 透明手寫畫布
       const canvas = document.createElement("canvas");
-      canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-20";
+      canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-20 rounded-2xl";
       canvas.style.pointerEvents = this.visible ? "auto" : "none";
       canvas.style.touchAction = this.allowTouchDraw ? "none" : "pan-y";
       container.appendChild(canvas);
@@ -3326,15 +3329,8 @@
 
       this.resizeCanvas();
       this.bindEvents();
-
-      // 2) 플로팅 툴바 생성
-      const toolbar = document.createElement("div");
-      toolbar.className =
-        "note-overlay-toolbar absolute top-2 right-2 z-30 flex flex-wrap items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-white/95 dark:bg-slate-900/95 border border-slate-200 dark:border-slate-700 shadow-sm backdrop-blur text-[11px]";
-      container.appendChild(toolbar);
       this.renderToolbar();
 
-      // 3) 저장된 필기 복원
       await this.loadFromIDB(questionId);
     },
 
@@ -3366,9 +3362,7 @@
 
     pushUndoSnapshot() {
       if (!this.canvas) return;
-      if (this.undoStack.length >= this.maxUndo) {
-        this.undoStack.shift();
-      }
+      if (this.undoStack.length >= this.maxUndo) this.undoStack.shift();
       this.undoStack.push(this.canvas.toDataURL("image/png"));
     },
 
@@ -3398,8 +3392,6 @@
 
         e.preventDefault();
         canvas.setPointerCapture(e.pointerId);
-
-        // 한 획 그리기 직전 상태 저장 (Undo용)
         this.pushUndoSnapshot();
         this.isDrawing = true;
 
@@ -3419,7 +3411,8 @@
           ctx.lineWidth = this.hlSize;
         } else {
           ctx.globalCompositeOperation = "source-over";
-          ctx.strokeStyle = this.penColor;
+          const isDark = document.documentElement.classList.contains("dark");
+          ctx.strokeStyle = isDark && this.penColor === "#0f172a" ? "#f8fafc" : this.penColor;
           ctx.lineWidth =
             e.pressure > 0 ? Math.max(0.8, this.penSize * (0.6 + e.pressure)) : this.penSize;
         }
@@ -3450,56 +3443,95 @@
 
       const { min, max, step } = this.getSliderRange();
       const curSize = this.getCurrentSize();
+      const isDark = document.documentElement.classList.contains("dark");
 
       const paletteHtml =
         this.tool === "pen"
           ? this.penPalette
-              .map(
-                (c) => `
-              <button type="button" onclick="NoteOverlay.setColor('${c.value}')" title="${c.label}"
-                class="w-4 h-4 rounded-full border ${this.penColor === c.value ? "ring-2 ring-offset-1 ring-slate-400 scale-110" : "border-slate-300"}"
-                style="background:${c.value}"></button>`
-              )
+              .map((c) => {
+                const displayColor = isDark && c.value === "#0f172a" ? "#f8fafc" : c.swatch;
+                const active = this.penColor === c.value;
+                return `
+                  <button type="button" onclick="NoteOverlay.setColor('${c.value}')" title="${c.label}"
+                    class="w-4 h-4 rounded-full transition-transform border ${active ? "ring-2 ring-offset-2 ring-zinc-400 dark:ring-offset-[#121215] scale-110 border-white/80" : "border-zinc-300 dark:border-zinc-700 opacity-80 hover:opacity-100"}"
+                    style="background:${displayColor}"></button>`;
+              })
               .join("")
           : this.tool === "highlighter"
           ? this.hlPalette
-              .map(
-                (c) => `
-              <button type="button" onclick="NoteOverlay.setColor('${c.value}')" title="${c.label}"
-                class="w-4 h-4 rounded-full border ${this.hlColor === c.value ? "ring-2 ring-offset-1 ring-slate-400 scale-110" : "border-slate-300"}"
-                style="background:${c.swatch}"></button>`
-              )
+              .map((c) => {
+                const active = this.hlColor === c.value;
+                return `
+                  <button type="button" onclick="NoteOverlay.setColor('${c.value}')" title="${c.label}"
+                    class="w-4 h-4 rounded-full transition-transform border ${active ? "ring-2 ring-offset-2 ring-zinc-400 dark:ring-offset-[#121215] scale-110 border-white/80" : "border-zinc-300 dark:border-zinc-700 opacity-80 hover:opacity-100"}"
+                    style="background:${c.swatch}"></button>`;
+              })
               .join("")
           : "";
 
       tb.innerHTML = `
-        <button type="button" onclick="NoteOverlay.toggleVisible()" title="필기 보기/숨기기" class="px-1.5 py-0.5 rounded hover:bg-slate-100 dark:hover:bg-slate-800 font-bold">
-          ${this.visible ? "👁" : "🙈"}
-        </button>
+        <!-- 左側：顯示/隱藏筆記 + 工具切換 -->
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button type="button" onclick="NoteOverlay.toggleVisible()"
+            class="flex items-center gap-1 px-2.5 py-1 rounded-lg font-semibold border transition-colors ${
+              this.visible
+                ? "bg-zinc-900 text-white border-zinc-900 dark:bg-zinc-100 dark:text-zinc-950 dark:border-zinc-100"
+                : "bg-zinc-100 dark:bg-zinc-900 border-zinc-300 dark:border-zinc-700 text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200"
+            }">
+            <i data-lucide="${this.visible ? "eye" : "eye-off"}" class="w-3.5 h-3.5"></i>
+            <span>${this.visible ? "筆記中" : "已隱藏"}</span>
+          </button>
 
-        <div class="flex items-center gap-0.5 bg-slate-100 dark:bg-slate-800 p-0.5 rounded-lg">
-          <button type="button" onclick="NoteOverlay.setTool('pen')" class="px-1.5 py-0.5 rounded font-bold ${this.tool === "pen" ? "bg-blue-600 text-white" : "text-slate-600 dark:text-slate-300"}">펜</button>
-          <button type="button" onclick="NoteOverlay.setTool('highlighter')" class="px-1.5 py-0.5 rounded font-bold ${this.tool === "highlighter" ? "bg-amber-400 text-slate-950" : "text-slate-600 dark:text-slate-300"}">형광</button>
-          <button type="button" onclick="NoteOverlay.setTool('eraser')" class="px-1.5 py-0.5 rounded font-bold ${this.tool === "eraser" ? "bg-slate-700 text-white" : "text-slate-600 dark:text-slate-300"}">지우개</button>
+          <div class="flex items-center gap-0.5 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 p-0.5 rounded-lg">
+            <button type="button" onclick="NoteOverlay.setTool('pen')" title="畫筆"
+              class="p-1.5 rounded-md transition-colors ${this.tool === "pen" ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950 shadow-xs" : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200"}">
+              <i data-lucide="pen-tool" class="w-3.5 h-3.5"></i>
+            </button>
+            <button type="button" onclick="NoteOverlay.setTool('highlighter')" title="螢光筆"
+              class="p-1.5 rounded-md transition-colors ${this.tool === "highlighter" ? "bg-amber-400 text-zinc-950 shadow-xs" : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200"}">
+              <i data-lucide="highlighter" class="w-3.5 h-3.5"></i>
+            </button>
+            <button type="button" onclick="NoteOverlay.setTool('eraser')" title="橡皮擦"
+              class="p-1.5 rounded-md transition-colors ${this.tool === "eraser" ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950 shadow-xs" : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200"}">
+              <i data-lucide="eraser" class="w-3.5 h-3.5"></i>
+            </button>
+          </div>
+
+          ${paletteHtml ? `<div class="flex items-center gap-1.5 pl-1.5 ml-0.5 border-l border-zinc-200 dark:border-zinc-800">${paletteHtml}</div>` : ""}
+
+          <div class="flex items-center gap-1.5 pl-1.5 ml-0.5 border-l border-zinc-200 dark:border-zinc-800" title="粗細">
+            <input type="range" min="${min}" max="${max}" step="${step}" value="${curSize}"
+              oninput="NoteOverlay.setSize(this.value)"
+              class="w-16 h-1.5 accent-zinc-900 dark:accent-zinc-100 cursor-pointer" />
+            <span class="w-5 text-[10px] font-mono text-zinc-500 dark:text-zinc-400 text-right">${curSize}</span>
+          </div>
         </div>
 
-        ${paletteHtml ? `<div class="flex items-center gap-1 px-1 border-l border-slate-200 dark:border-slate-700">${paletteHtml}</div>` : ""}
+        <!-- 右側：復原 / 觸控模式 / 清空 -->
+        <div class="flex items-center gap-1">
+          <button type="button" onclick="NoteOverlay.undo()" title="復原"
+            class="p-1.5 rounded-lg border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors">
+            <i data-lucide="undo-2" class="w-3.5 h-3.5"></i>
+          </button>
 
-        <div class="flex items-center gap-1 px-1 border-l border-slate-200 dark:border-slate-700" title="굵기 조절">
-          <input type="range" min="${min}" max="${max}" step="${step}" value="${curSize}"
-            oninput="NoteOverlay.setSize(this.value)"
-            class="w-16 h-1.5 accent-blue-600 cursor-pointer" />
-          <span class="w-5 text-[10px] font-mono text-slate-500 text-right">${curSize}</span>
+          <button type="button" onclick="NoteOverlay.toggleTouchMode()" title="切換觸控筆 / 手指與滑鼠"
+            class="flex items-center gap-1 px-2 py-1 rounded-lg border font-medium transition-colors ${
+              this.allowTouchDraw
+                ? "bg-emerald-500/15 border-emerald-500/40 text-emerald-600 dark:text-emerald-400"
+                : "border-zinc-200 dark:border-zinc-800 text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900"
+            }">
+            <i data-lucide="${this.allowTouchDraw ? "hand" : "stylus"}" class="w-3.5 h-3.5"></i>
+            <span>${this.allowTouchDraw ? "觸控" : "筆專"}</span>
+          </button>
+
+          <button type="button" onclick="NoteOverlay.clear()" title="清空筆記"
+            class="p-1.5 rounded-lg border border-rose-500/20 text-rose-500 hover:bg-rose-500/10 transition-colors">
+            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+          </button>
         </div>
-
-        <button type="button" onclick="NoteOverlay.undo()" title="실행 취소 (한 획 되돌리기)" class="px-1.5 py-0.5 rounded hover:bg-slate-100 dark:hover:bg-slate-800 font-bold text-slate-700 dark:text-slate-200">↶</button>
-
-        <button type="button" onclick="NoteOverlay.toggleTouchMode()" title="PC 마우스/손가락으로도 그리기" class="px-1.5 py-0.5 rounded font-semibold ${this.allowTouchDraw ? "bg-emerald-600 text-white" : "text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"}">
-          ${this.allowTouchDraw ? "✋ON" : "✒️전용"}
-        </button>
-
-        <button type="button" onclick="NoteOverlay.clear()" class="px-1.5 py-0.5 rounded text-rose-600 font-bold hover:bg-rose-50 dark:hover:bg-rose-950/40">비우기</button>
       `;
+
+      if (window.lucide) lucide.createIcons();
     },
 
     setTool(tool) {
