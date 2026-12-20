@@ -3329,29 +3329,37 @@
         "note-overlay-toolbar relative z-30 flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-zinc-200 dark:border-zinc-800 text-[11px] select-none";
       card.insertBefore(toolbar, card.firstChild);
 
-      // 2) 透明畫布鋪滿整個 app-root (左右空白處都能畫！)
-      const canvas = document.createElement("canvas");
-      canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-20";
-      canvas.style.opacity = this.visible ? "1" : "0";
-      canvas.style.pointerEvents = this.visible ? "auto" : "none";
-      canvas.style.touchAction = this.allowTouchDraw ? "none" : "pan-y";
-      container.appendChild(canvas);
-
-      this.canvas = canvas;
-      this.ctx = canvas.getContext("2d");
-
-      this.resizeCanvas(false);
-      this.bindEvents();
-      this.renderToolbar();
-
-      // 內容高度變化(例如解析展開、圖片載入)時自動重算畫布解析度，確保游標與筆跡 100% 重合
-      this.resizeObserver = new ResizeObserver(() => {
-        this.resizeCanvas(true);
-      });
-      this.resizeObserver.observe(container);
-
-      await this.loadFromIDB(questionId);
-    },
+        // 2) 透明畫布鋪滿整個 app-root (左右空白處都能畫！)
+        const canvas = document.createElement("canvas");
+        canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-10";
+        canvas.style.opacity = this.visible ? "1" : "0";
+        canvas.style.pointerEvents = this.visible ? "auto" : "none";
+        canvas.style.touchAction = this.allowTouchDraw ? "none" : "pan-y";
+        container.appendChild(canvas);
+  
+        // 버튼, 링크, 입력창, 툴바는 항상 캔버스보다 위에 두어 필기 모드 ON에서도 클릭 가능하게 처리
+  container.querySelectorAll("button, a, input, select, .note-overlay-toolbar").forEach((el) => {
+    if (!el.closest(".note-overlay-toolbar")) {
+      el.style.position = el.style.position || "relative";
+      el.style.zIndex = "30";
+    }
+  });
+  
+        this.canvas = canvas;
+        this.ctx = canvas.getContext("2d");
+  
+        this.resizeCanvas(false);
+        this.bindEvents();
+        this.renderToolbar();
+  
+        // 內容高度變化(例如解析展開、圖片載入)時自動重算畫布解析度，確保游標與筆跡 100% 重合
+        this.resizeObserver = new ResizeObserver(() => {
+          this.resizeCanvas(true);
+        });
+        this.resizeObserver.observe(container);
+  
+        await this.loadFromIDB(questionId);
+      },
 
     resizeCanvas(preserveContent = true) {
       if (!this.canvas || !this.canvas.parentElement) return;
