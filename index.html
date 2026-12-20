@@ -3609,7 +3609,8 @@
     }
   };
 
-
+    window.addEventListener("resize", () => NoteOverlay.resizeCanvas());
+    
     window.App = App;
     window.addEventListener("DOMContentLoaded", () => App.init());
   </script>
