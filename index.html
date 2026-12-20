@@ -3283,7 +3283,7 @@
     hlSize: 16,
     eraserSize: 20,
     allowTouchDraw: false, // false: 僅限觸控筆 (Apple Pencil / S-Pen)
-    visible: true,
+    visible: false,
     saveTimer: null,
     undoStack: [],
     maxUndo: 20,
@@ -3326,6 +3326,7 @@
       // 2) 투명 캔버스는 전체 영역(container = app-root)에 깔기
       const canvas = document.createElement("canvas");
       canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-20";
+      canvas.style.opacity = this.visible ? "1" : "0";
       canvas.style.pointerEvents = this.visible ? "auto" : "none";
       canvas.style.touchAction = this.allowTouchDraw ? "none" : "pan-y";
       container.appendChild(canvas);
@@ -3477,16 +3478,28 @@
       tb.innerHTML = `
         <!-- 左側：顯示/隱藏筆記 + 工具切換 -->
         <div class="flex flex-wrap items-center gap-1.5">
-          <button type="button" onclick="NoteOverlay.toggleVisible()"
-            class="flex items-center gap-1 px-2.5 py-1 rounded-lg font-semibold border transition-colors ${
-              this.visible
-                ? "bg-zinc-900 text-white border-zinc-900 dark:bg-zinc-100 dark:text-zinc-950 dark:border-zinc-100"
-                : "bg-zinc-100 dark:bg-zinc-900 border-zinc-300 dark:border-zinc-700 text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200"
-            }">
-            <i data-lucide="${this.visible ? "eye" : "eye-off"}" class="w-3.5 h-3.5"></i>
-            <span>${this.visible ? "筆記中" : "已隱藏"}</span>
-          </button>
+          <!-- 👇 이 스위치(OFF/ON)로 기존 토글 버튼 하나만 교체 -->
+          <div class="flex items-center p-0.5 rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800" title="筆記模式 (ON / OFF)">
+            <button type="button" onclick="NoteOverlay.setVisible(false)"
+              class="px-2 py-1 rounded-md text-[10px] font-bold transition-colors ${
+                !this.visible
+                  ? "bg-white dark:bg-zinc-700 text-zinc-900 dark:text-zinc-50 shadow-xs"
+                  : "text-zinc-400 dark:text-zinc-500 hover:text-zinc-700 dark:hover:text-zinc-300"
+              }">
+              OFF
+            </button>
+            <button type="button" onclick="NoteOverlay.setVisible(true)"
+              class="flex items-center gap-1 px-2 py-1 rounded-md text-[10px] font-bold transition-colors ${
+                this.visible
+                  ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950 shadow-xs"
+                  : "text-zinc-400 dark:text-zinc-500 hover:text-zinc-700 dark:hover:text-zinc-300"
+              }">
+              <i data-lucide="pen-line" class="w-3 h-3"></i>
+              <span>ON</span>
+            </button>
+          </div>
 
+          <!-- 👇 여기부터 아래(펜/형광펜/지우개)는 그대로 유지! -->
           <div class="flex items-center gap-0.5 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 p-0.5 rounded-lg">
             <button type="button" onclick="NoteOverlay.setTool('pen')" title="畫筆"
               class="p-1.5 rounded-md transition-colors ${this.tool === "pen" ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950 shadow-xs" : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200"}">
@@ -3568,8 +3581,8 @@
       this.renderToolbar();
     },
 
-    toggleVisible() {
-      this.visible = !this.visible;
+    setVisible(state) {
+      this.visible = state;
       if (this.canvas) {
         this.canvas.style.opacity = this.visible ? "1" : "0";
         this.canvas.style.pointerEvents = this.visible ? "auto" : "none";
