@@ -2040,7 +2040,7 @@
         lucide.createIcons();
         ImageResolver.hydrateImages(root);
         this.attachSwipeHandlers();
-        NoteOverlay.mount("question-swipe-card", q.id);
+        NoteOverlay.mount("app-root", q.id);
       },
 
       revealStudyAnswer() {
@@ -3282,11 +3282,12 @@
     penSize: 2.5,
     hlSize: 16,
     eraserSize: 20,
-    allowTouchDraw: false, // false: 僅限觸控筆 (Apple Pencil / S-Pen)
-    visible: false,
+    allowTouchDraw: true, // true: 筆+手指/滑鼠皆可畫 (預設開啟，筆電更好用)
+    visible: false, // 預設：筆記模式 OFF
     saveTimer: null,
     undoStack: [],
     maxUndo: 20,
+    resizeObserver: null,
 
     penPalette: [
       { label: "黑 / 白", value: "#0f172a", swatch: "#0f172a" },
@@ -3309,10 +3310,15 @@
       this.undoStack = [];
       container.style.position = "relative";
 
-      document.querySelector(".note-overlay-canvas")?.remove();
-      document.querySelector(".note-overlay-toolbar")?.remove();
+      // 舊的畫布與工具列徹底清除 (避免殘留上一題的線條)
+      document.querySelectorAll(".note-overlay-canvas").forEach((el) => el.remove());
+      document.querySelectorAll(".note-overlay-toolbar").forEach((el) => el.remove());
+      if (this.resizeObserver) {
+        this.resizeObserver.disconnect();
+        this.resizeObserver = null;
+      }
 
-      // 1) 툴바는 문제 카드 상단에 고정 (보기 좋게 배치)
+      // 1) 工具列放在題目卡片最上方
       const card =
         document.getElementById("question-swipe-card") ||
         document.getElementById("exam-swipe-card") ||
@@ -3323,7 +3329,7 @@
         "note-overlay-toolbar relative z-30 flex flex-wrap items-center justify-between gap-2 pb-3 mb-3 border-b border-zinc-200 dark:border-zinc-800 text-[11px] select-none";
       card.insertBefore(toolbar, card.firstChild);
 
-      // 2) 투명 캔버스는 전체 영역(container = app-root)에 깔기
+      // 2) 透明畫布鋪滿整個 app-root (左右空白處都能畫！)
       const canvas = document.createElement("canvas");
       canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-20";
       canvas.style.opacity = this.visible ? "1" : "0";
@@ -3334,24 +3340,60 @@
       this.canvas = canvas;
       this.ctx = canvas.getContext("2d");
 
-      this.resizeCanvas();
+      this.resizeCanvas(false);
       this.bindEvents();
       this.renderToolbar();
 
+      // 內容高度變化(例如解析展開、圖片載入)時自動重算畫布解析度，確保游標與筆跡 100% 重合
+      this.resizeObserver = new ResizeObserver(() => {
+        this.resizeCanvas(true);
+      });
+      this.resizeObserver.observe(container);
+
       await this.loadFromIDB(questionId);
     },
-    resizeCanvas() {
+
+    resizeCanvas(preserveContent = true) {
       if (!this.canvas || !this.canvas.parentElement) return;
       const rect = this.canvas.parentElement.getBoundingClientRect();
+      const targetW = Math.max(1, Math.round(rect.width));
+      const targetH = Math.max(1, Math.round(rect.height));
       const dpr = window.devicePixelRatio || 1;
-      this.canvas.width = Math.max(1, Math.floor(rect.width * dpr));
-      this.canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+      const pixelW = Math.round(targetW * dpr);
+      const pixelH = Math.round(targetH * dpr);
+
+      if (this.canvas.width === pixelW && this.canvas.height === pixelH) return;
+
+      let snapshot = null;
+      if (preserveContent && this.canvas.width > 0 && this.canvas.height > 0) {
+        snapshot = this.canvas.toDataURL("image/png");
+      }
+
+      this.canvas.width = pixelW;
+      this.canvas.height = pixelH;
+      this.canvas.style.width = `${targetW}px`;
+      this.canvas.style.height = `${targetH}px`;
       this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      if (snapshot) {
+        const img = new Image();
+        img.onload = () => {
+          this.ctx.globalCompositeOperation = "source-over";
+          this.ctx.drawImage(img, 0, 0, targetW, targetH);
+        };
+        img.src = snapshot;
+      }
     },
 
     getPoint(e) {
       const rect = this.canvas.getBoundingClientRect();
-      return { x: e.clientX - rect.left, y: e.clientY - rect.top };
+      // 精準比例換算，徹底解決滑鼠游標與筆跡偏移問題
+      const scaleX = rect.width ? (this.canvas.width / (window.devicePixelRatio || 1)) / rect.width : 1;
+      const scaleY = rect.height ? (this.canvas.height / (window.devicePixelRatio || 1)) / rect.height : 1;
+      return {
+        x: (e.clientX - rect.left) * scaleX,
+        y: (e.clientY - rect.top) * scaleY
+      };
     },
 
     getCurrentSize() {
@@ -3375,16 +3417,27 @@
     async undo() {
       if (!this.ctx || !this.canvas || this.undoStack.length === 0) return;
       const prevDataUrl = this.undoStack.pop();
-      const rect = this.canvas.getBoundingClientRect();
-      this.ctx.globalCompositeOperation = "source-over";
-      this.ctx.clearRect(0, 0, rect.width, rect.height);
+      this.clearRawCanvas();
 
+      const rect = this.canvas.getBoundingClientRect();
       const img = new Image();
       img.onload = () => {
+        this.ctx.globalCompositeOperation = "source-over";
         this.ctx.drawImage(img, 0, 0, rect.width, rect.height);
         this.scheduleSave();
       };
       img.src = prevDataUrl;
+    },
+
+    clearRawCanvas() {
+      if (!this.ctx || !this.canvas) return;
+      const dpr = window.devicePixelRatio || 1;
+      this.ctx.save();
+      this.ctx.setTransform(1, 0, 0, 1, 0, 0);
+      this.ctx.globalCompositeOperation = "source-over";
+      this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
+      this.ctx.restore();
+      this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     },
 
     bindEvents() {
@@ -3444,7 +3497,7 @@
     },
 
     renderToolbar() {
-      const tb = this.canvas?.parentElement?.querySelector(".note-overlay-toolbar");
+      const tb = document.querySelector(".note-overlay-toolbar");
       if (!tb) return;
 
       const { min, max, step } = this.getSliderRange();
@@ -3476,9 +3529,8 @@
           : "";
 
       tb.innerHTML = `
-        <!-- 左側：顯示/隱藏筆記 + 工具切換 -->
+        <!-- 左側：筆記開關 (OFF / ON) + 工具切換 -->
         <div class="flex flex-wrap items-center gap-1.5">
-          <!-- 👇 이 스위치(OFF/ON)로 기존 토글 버튼 하나만 교체 -->
           <div class="flex items-center p-0.5 rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800" title="筆記模式 (ON / OFF)">
             <button type="button" onclick="NoteOverlay.setVisible(false)"
               class="px-2 py-1 rounded-md text-[10px] font-bold transition-colors ${
@@ -3499,7 +3551,6 @@
             </button>
           </div>
 
-          <!-- 👇 여기부터 아래(펜/형광펜/지우개)는 그대로 유지! -->
           <div class="flex items-center gap-0.5 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 p-0.5 rounded-lg">
             <button type="button" onclick="NoteOverlay.setTool('pen')" title="畫筆"
               class="p-1.5 rounded-md transition-colors ${this.tool === "pen" ? "bg-zinc-900 text-white dark:bg-zinc-100 dark:text-zinc-950 shadow-xs" : "text-zinc-500 dark:text-zinc-400 hover:text-zinc-800 dark:hover:text-zinc-200"}">
@@ -3525,22 +3576,34 @@
           </div>
         </div>
 
-        <!-- 右側：復原 / 觸控模式 / 清空 -->
-        <div class="flex items-center gap-1">
+        <!-- 右側：復原 / 僅筆 vs 手指滑鼠開關 / 清空 -->
+        <div class="flex items-center gap-1.5">
           <button type="button" onclick="NoteOverlay.undo()" title="復原"
             class="p-1.5 rounded-lg border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-900 transition-colors">
             <i data-lucide="undo-2" class="w-3.5 h-3.5"></i>
           </button>
 
-          <button type="button" onclick="NoteOverlay.toggleTouchMode()" title="切換觸控筆 / 手指與滑鼠"
-            class="flex items-center gap-1 px-2 py-1 rounded-lg border font-medium transition-colors ${
-              this.allowTouchDraw
-                ? "bg-emerald-500/15 border-emerald-500/40 text-emerald-600 dark:text-emerald-400"
-                : "border-zinc-200 dark:border-zinc-800 text-zinc-500 dark:text-zinc-400 hover:bg-zinc-100 dark:hover:bg-zinc-900"
-            }">
-            <i data-lucide="${this.allowTouchDraw ? "hand" : "stylus"}" class="w-3.5 h-3.5"></i>
-            <span>${this.allowTouchDraw ? "觸控" : "筆專"}</span>
-          </button>
+          <!-- 直覺雙向開關：僅筆 (防止手掌誤觸) vs 手/鼠 (手指與滑鼠皆可畫) -->
+          <div class="flex items-center p-0.5 rounded-lg bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800" title="輸入模式：僅限觸控筆 / 手指與滑鼠皆可">
+            <button type="button" onclick="NoteOverlay.setTouchMode(false)"
+              class="flex items-center gap-1 px-2 py-1 rounded-md text-[10px] font-bold transition-colors ${
+                !this.allowTouchDraw
+                  ? "bg-white dark:bg-zinc-700 text-zinc-900 dark:text-zinc-50 shadow-xs"
+                  : "text-zinc-400 dark:text-zinc-500 hover:text-zinc-700 dark:hover:text-zinc-300"
+              }">
+              <i data-lucide="stylus" class="w-3 h-3"></i>
+              <span>僅筆</span>
+            </button>
+            <button type="button" onclick="NoteOverlay.setTouchMode(true)"
+              class="flex items-center gap-1 px-2 py-1 rounded-md text-[10px] font-bold transition-colors ${
+                this.allowTouchDraw
+                  ? "bg-emerald-600 text-white shadow-xs"
+                  : "text-zinc-400 dark:text-zinc-500 hover:text-zinc-700 dark:hover:text-zinc-300"
+              }">
+              <i data-lucide="hand" class="w-3 h-3"></i>
+              <span>手/鼠</span>
+            </button>
+          </div>
 
           <button type="button" onclick="NoteOverlay.clear()" title="清空筆記"
             class="p-1.5 rounded-lg border border-rose-500/20 text-rose-500 hover:bg-rose-500/10 transition-colors">
@@ -3569,12 +3632,12 @@
       else if (this.tool === "eraser") this.eraserSize = num;
       else this.penSize = num;
 
-      const label = this.canvas?.parentElement?.querySelector(".note-overlay-toolbar span.font-mono");
+      const label = document.querySelector(".note-overlay-toolbar span.font-mono");
       if (label) label.textContent = num;
     },
 
-    toggleTouchMode() {
-      this.allowTouchDraw = !this.allowTouchDraw;
+    setTouchMode(allow) {
+      this.allowTouchDraw = allow;
       if (this.canvas) {
         this.canvas.style.touchAction = this.allowTouchDraw ? "none" : "pan-y";
       }
@@ -3616,8 +3679,7 @@
     async clear() {
       if (!this.ctx || !this.canvas || !this.currentQid) return;
       this.pushUndoSnapshot();
-      const rect = this.canvas.getBoundingClientRect();
-      this.ctx.clearRect(0, 0, rect.width, rect.height);
+      this.clearRawCanvas();
       await LocalIDB.setDataset(`note_${this.currentQid}`, null);
     }
   };
