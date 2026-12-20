@@ -1086,7 +1086,7 @@
         document.getElementById("subject-badge").classList.add("hidden");
         this.renderHome();
       },
-
+      
       /**
        * =====================================================================
        * 화면 1: 첫 화면 3분할 선택 (生物 / 化學 / 自訂題庫)
@@ -2040,6 +2040,7 @@
         lucide.createIcons();
         ImageResolver.hydrateImages(root);
         this.attachSwipeHandlers();
+        NoteOverlay.mount("question-swipe-card", q.id);
       },
 
       revealStudyAnswer() {
@@ -2555,6 +2556,7 @@
       lucide.createIcons();
         ImageResolver.hydrateImages(root);
         this.attachExamSwipeHandlers();
+        NoteOverlay.mount("exam-swipe-card", q.id);
       },
 
       attachExamSwipeHandlers() {
@@ -3265,6 +3267,311 @@
         backdrop.classList.remove("flex");
       }
     };
+      /**
+   * 학생 풀이 화면용 투명 캔버스 필기 레이어 (업그레이드 버전)
+   * - 펜 4색 / 형광펜 3색 / 굵기 슬라이더 / Undo(실행취소) / LocalIDB 자동 저장 / 펜 전용 팜 리젝션
+   */
+  const NoteOverlay = {
+    canvas: null,
+    ctx: null,
+    currentQid: null,
+    isDrawing: false,
+    tool: "pen", // pen | highlighter | eraser
+    penColor: "#2563eb", // 검정, 파랑, 빨강, 초록
+    hlColor: "rgba(250, 204, 21, 0.35)", // 노랑, 분홍, 하늘
+    penSize: 2.5,
+    hlSize: 16,
+    eraserSize: 20,
+    allowTouchDraw: false, // false면 Apple Pencil/S펜 전용
+    visible: true,
+    saveTimer: null,
+    undoStack: [], // 캔버스 스냅샷 스택
+    maxUndo: 20,
+
+    penPalette: [
+      { label: "검정", value: "#0f172a" },
+      { label: "파랑", value: "#2563eb" },
+      { label: "빨강", value: "#dc2626" },
+      { label: "초록", value: "#16a34a" }
+    ],
+
+    hlPalette: [
+      { label: "노랑", value: "rgba(250, 204, 21, 0.35)", swatch: "#facc15" },
+      { label: "분홍", value: "rgba(244, 114, 182, 0.32)", swatch: "#f472b6" },
+      { label: "하늘", value: "rgba(56, 189, 248, 0.32)", swatch: "#38bdf8" }
+    ],
+
+    /**
+     * 문항이 렌더링된 직후 호출: NoteOverlay.mount("quiz-question-card", q.id)
+     */
+    async mount(containerId, questionId) {
+      const container = document.getElementById(containerId);
+      if (!container) return;
+
+      this.currentQid = questionId;
+      this.undoStack = [];
+      container.style.position = "relative";
+
+      container.querySelector(".note-overlay-canvas")?.remove();
+      container.querySelector(".note-overlay-toolbar")?.remove();
+
+      // 1) 투명 캔버스 생성
+      const canvas = document.createElement("canvas");
+      canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-20";
+      canvas.style.pointerEvents = this.visible ? "auto" : "none";
+      canvas.style.touchAction = this.allowTouchDraw ? "none" : "pan-y";
+      container.appendChild(canvas);
+      this.canvas = canvas;
+      this.ctx = canvas.getContext("2d");
+
+      this.resizeCanvas();
+      this.bindEvents();
+
+      // 2) 플로팅 툴바 생성
+      const toolbar = document.createElement("div");
+      toolbar.className =
+        "note-overlay-toolbar absolute top-2 right-2 z-30 flex flex-wrap items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-white/95 dark:bg-slate-900/95 border border-slate-200 dark:border-slate-700 shadow-sm backdrop-blur text-[11px]";
+      container.appendChild(toolbar);
+      this.renderToolbar();
+
+      // 3) 저장된 필기 복원
+      await this.loadFromIDB(questionId);
+    },
+
+    resizeCanvas() {
+      if (!this.canvas || !this.canvas.parentElement) return;
+      const rect = this.canvas.parentElement.getBoundingClientRect();
+      const dpr = window.devicePixelRatio || 1;
+      this.canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+      this.canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+      this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    },
+
+    getPoint(e) {
+      const rect = this.canvas.getBoundingClientRect();
+      return { x: e.clientX - rect.left, y: e.clientY - rect.top };
+    },
+
+    getCurrentSize() {
+      if (this.tool === "highlighter") return this.hlSize;
+      if (this.tool === "eraser") return this.eraserSize;
+      return this.penSize;
+    },
+
+    getSliderRange() {
+      if (this.tool === "highlighter") return { min: 8, max: 36, step: 2 };
+      if (this.tool === "eraser") return { min: 10, max: 50, step: 2 };
+      return { min: 1, max: 10, step: 0.5 };
+    },
+
+    pushUndoSnapshot() {
+      if (!this.canvas) return;
+      if (this.undoStack.length >= this.maxUndo) {
+        this.undoStack.shift();
+      }
+      this.undoStack.push(this.canvas.toDataURL("image/png"));
+    },
+
+    async undo() {
+      if (!this.ctx || !this.canvas || this.undoStack.length === 0) return;
+      const prevDataUrl = this.undoStack.pop();
+      const rect = this.canvas.getBoundingClientRect();
+      this.ctx.globalCompositeOperation = "source-over";
+      this.ctx.clearRect(0, 0, rect.width, rect.height);
+
+      const img = new Image();
+      img.onload = () => {
+        this.ctx.drawImage(img, 0, 0, rect.width, rect.height);
+        this.scheduleSave();
+      };
+      img.src = prevDataUrl;
+    },
+
+    bindEvents() {
+      const canvas = this.canvas;
+      if (!canvas) return;
+
+      canvas.onpointerdown = (e) => {
+        if (!this.visible) return;
+        const isPen = e.pointerType === "pen";
+        if (!isPen && !this.allowTouchDraw) return;
+
+        e.preventDefault();
+        canvas.setPointerCapture(e.pointerId);
+
+        // 한 획 그리기 직전 상태 저장 (Undo용)
+        this.pushUndoSnapshot();
+        this.isDrawing = true;
+
+        const { x, y } = this.getPoint(e);
+        const ctx = this.ctx;
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.lineCap = "round";
+        ctx.lineJoin = "round";
+
+        if (this.tool === "eraser") {
+          ctx.globalCompositeOperation = "destination-out";
+          ctx.lineWidth = this.eraserSize;
+        } else if (this.tool === "highlighter") {
+          ctx.globalCompositeOperation = "source-over";
+          ctx.strokeStyle = this.hlColor;
+          ctx.lineWidth = this.hlSize;
+        } else {
+          ctx.globalCompositeOperation = "source-over";
+          ctx.strokeStyle = this.penColor;
+          ctx.lineWidth =
+            e.pressure > 0 ? Math.max(0.8, this.penSize * (0.6 + e.pressure)) : this.penSize;
+        }
+      };
+
+      canvas.onpointermove = (e) => {
+        if (!this.isDrawing) return;
+        e.preventDefault();
+        const { x, y } = this.getPoint(e);
+        this.ctx.lineTo(x, y);
+        this.ctx.stroke();
+      };
+
+      const finishStroke = () => {
+        if (!this.isDrawing) return;
+        this.isDrawing = false;
+        this.ctx.closePath();
+        this.scheduleSave();
+      };
+
+      canvas.onpointerup = finishStroke;
+      canvas.onpointercancel = finishStroke;
+    },
+
+    renderToolbar() {
+      const tb = this.canvas?.parentElement?.querySelector(".note-overlay-toolbar");
+      if (!tb) return;
+
+      const { min, max, step } = this.getSliderRange();
+      const curSize = this.getCurrentSize();
+
+      const paletteHtml =
+        this.tool === "pen"
+          ? this.penPalette
+              .map(
+                (c) => `
+              <button type="button" onclick="NoteOverlay.setColor('${c.value}')" title="${c.label}"
+                class="w-4 h-4 rounded-full border ${this.penColor === c.value ? "ring-2 ring-offset-1 ring-slate-400 scale-110" : "border-slate-300"}"
+                style="background:${c.value}"></button>`
+              )
+              .join("")
+          : this.tool === "highlighter"
+          ? this.hlPalette
+              .map(
+                (c) => `
+              <button type="button" onclick="NoteOverlay.setColor('${c.value}')" title="${c.label}"
+                class="w-4 h-4 rounded-full border ${this.hlColor === c.value ? "ring-2 ring-offset-1 ring-slate-400 scale-110" : "border-slate-300"}"
+                style="background:${c.swatch}"></button>`
+              )
+              .join("")
+          : "";
+
+      tb.innerHTML = `
+        <button type="button" onclick="NoteOverlay.toggleVisible()" title="필기 보기/숨기기" class="px-1.5 py-0.5 rounded hover:bg-slate-100 dark:hover:bg-slate-800 font-bold">
+          ${this.visible ? "👁" : "🙈"}
+        </button>
+
+        <div class="flex items-center gap-0.5 bg-slate-100 dark:bg-slate-800 p-0.5 rounded-lg">
+          <button type="button" onclick="NoteOverlay.setTool('pen')" class="px-1.5 py-0.5 rounded font-bold ${this.tool === "pen" ? "bg-blue-600 text-white" : "text-slate-600 dark:text-slate-300"}">펜</button>
+          <button type="button" onclick="NoteOverlay.setTool('highlighter')" class="px-1.5 py-0.5 rounded font-bold ${this.tool === "highlighter" ? "bg-amber-400 text-slate-950" : "text-slate-600 dark:text-slate-300"}">형광</button>
+          <button type="button" onclick="NoteOverlay.setTool('eraser')" class="px-1.5 py-0.5 rounded font-bold ${this.tool === "eraser" ? "bg-slate-700 text-white" : "text-slate-600 dark:text-slate-300"}">지우개</button>
+        </div>
+
+        ${paletteHtml ? `<div class="flex items-center gap-1 px-1 border-l border-slate-200 dark:border-slate-700">${paletteHtml}</div>` : ""}
+
+        <div class="flex items-center gap-1 px-1 border-l border-slate-200 dark:border-slate-700" title="굵기 조절">
+          <input type="range" min="${min}" max="${max}" step="${step}" value="${curSize}"
+            oninput="NoteOverlay.setSize(this.value)"
+            class="w-16 h-1.5 accent-blue-600 cursor-pointer" />
+          <span class="w-5 text-[10px] font-mono text-slate-500 text-right">${curSize}</span>
+        </div>
+
+        <button type="button" onclick="NoteOverlay.undo()" title="실행 취소 (한 획 되돌리기)" class="px-1.5 py-0.5 rounded hover:bg-slate-100 dark:hover:bg-slate-800 font-bold text-slate-700 dark:text-slate-200">↶</button>
+
+        <button type="button" onclick="NoteOverlay.toggleTouchMode()" title="PC 마우스/손가락으로도 그리기" class="px-1.5 py-0.5 rounded font-semibold ${this.allowTouchDraw ? "bg-emerald-600 text-white" : "text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"}">
+          ${this.allowTouchDraw ? "✋ON" : "✒️전용"}
+        </button>
+
+        <button type="button" onclick="NoteOverlay.clear()" class="px-1.5 py-0.5 rounded text-rose-600 font-bold hover:bg-rose-50 dark:hover:bg-rose-950/40">비우기</button>
+      `;
+    },
+
+    setTool(tool) {
+      this.tool = tool;
+      this.renderToolbar();
+    },
+
+    setColor(colorVal) {
+      if (this.tool === "pen") this.penColor = colorVal;
+      else if (this.tool === "highlighter") this.hlColor = colorVal;
+      this.renderToolbar();
+    },
+
+    setSize(val) {
+      const num = parseFloat(val);
+      if (this.tool === "highlighter") this.hlSize = num;
+      else if (this.tool === "eraser") this.eraserSize = num;
+      else this.penSize = num;
+
+      const label = this.canvas?.parentElement?.querySelector(".note-overlay-toolbar span.font-mono");
+      if (label) label.textContent = num;
+    },
+
+    toggleTouchMode() {
+      this.allowTouchDraw = !this.allowTouchDraw;
+      if (this.canvas) {
+        this.canvas.style.touchAction = this.allowTouchDraw ? "none" : "pan-y";
+      }
+      this.renderToolbar();
+    },
+
+    toggleVisible() {
+      this.visible = !this.visible;
+      if (this.canvas) {
+        this.canvas.style.opacity = this.visible ? "1" : "0";
+        this.canvas.style.pointerEvents = this.visible ? "auto" : "none";
+      }
+      this.renderToolbar();
+    },
+
+    scheduleSave() {
+      clearTimeout(this.saveTimer);
+      this.saveTimer = setTimeout(() => this.saveToIDB(), 400);
+    },
+
+    async saveToIDB() {
+      if (!this.canvas || !this.currentQid) return;
+      const dataUrl = this.canvas.toDataURL("image/webp", 0.8);
+      await LocalIDB.setDataset(`note_${this.currentQid}`, dataUrl);
+    },
+
+    async loadFromIDB(questionId) {
+      const dataUrl = await LocalIDB.getDataset(`note_${questionId}`);
+      if (!dataUrl || !this.ctx || !this.canvas) return;
+      const img = new Image();
+      img.onload = () => {
+        const rect = this.canvas.getBoundingClientRect();
+        this.ctx.globalCompositeOperation = "source-over";
+        this.ctx.drawImage(img, 0, 0, rect.width, rect.height);
+      };
+      img.src = dataUrl;
+    },
+
+    async clear() {
+      if (!this.ctx || !this.canvas || !this.currentQid) return;
+      this.pushUndoSnapshot();
+      const rect = this.canvas.getBoundingClientRect();
+      this.ctx.clearRect(0, 0, rect.width, rect.height);
+      await LocalIDB.setDataset(`note_${this.currentQid}`, null);
+    }
+  };
+
 
     window.App = App;
     window.addEventListener("DOMContentLoaded", () => App.init());
