@@ -1,0 +1,7046 @@
+{
+  "subject": "chemistry",
+  "subjectName": "化學題庫",
+  "updatedAt": "2026-12-21T17:31:03.223Z",
+  "chapters": [
+    {
+      "id": "ch01",
+      "title": "C12 Intermolecular Forces and Liquids and Solids",
+      "order": 1
+    },
+    {
+      "id": "ch02",
+      "title": "C13 Physical Properties of Solutions",
+      "order": 2
+    },
+    {
+      "id": "ch03",
+      "title": "C14 Chemical Kinetics",
+      "order": 3
+    }
+  ],
+  "officialExamConfig": {
+    "questionCount": 4,
+    "durationMinutes": 10
+  },
+  "officialExamSets": [
+    {
+      "setId": "chem_set_01",
+      "title": "第1回 普通化學綜合測驗（第1~2章）",
+      "durationMinutes": 10,
+      "published": true,
+      "questionIds": [
+        "chem_ch01_0001",
+        "chem_ch01_0002",
+        "chem_ch02_0001",
+        "chem_ch02_0002"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "chem_ch01_0001",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances is expected to have the highest boiling point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "F<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "I<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0002",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances is expected to have the lowest melting point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "BrI"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CsI"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "LiI"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "NaI"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "RbI"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0003",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances is expected to have the highest boiling point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "HBr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "HCl"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "HF"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "HI"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0004",
+      "chapterId": "ch01",
+      "questionHtml": "Helium atoms do not combine to form He 2 molecules, yet He atoms do attract one another weakly through",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "dipole - dipole forces."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "ion - dipole forces."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "dispersion forces."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "dipole - induced dipole forces."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "hydrogen bonding."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0005",
+      "chapterId": "ch01",
+      "questionHtml": "The molecular property related to the ease with which the electron density in a neutral atom or molecule can be distorted is called",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "a dipole moment."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "po larizability."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "a dispersion force."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "surface tension."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "a van der Waals force."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0006",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances will have both dispersion forces and dipole - dipole forces?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "HCl"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "BCl<sub>3</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "H<sub>2</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CO<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0007",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances should exhibit hydrogen bonding in the liquid state?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "PH<sub>3</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "H<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "H<sub>2</sub> S"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "NH<sub>3</sub> Page 204"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0008",
+      "chapterId": "ch01",
+      "questionHtml": "Which two properties are more typical of molecular compounds than of ionic compounds? 1. They are gases or liquids at room temperature. 2. They have high melting points. 3. Solids do not conduct electricity, but liquids do. 4. Atoms share electrons.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1 and 4"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1 and 3"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2 and 3"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2 and 4"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "3 and 4"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0009",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following substances should have the highest boiling point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Kr"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>3</sub> Cl"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "N<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0010",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following substances should have the lowest boiling point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CBr<sub>4</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CBr<sub>3</sub> F"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "CBr<sub>2</sub> F<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CBrF<sub>3</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CF<sub>4</sub>"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0011",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following liquids would have the highest viscosity at 25°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CH<sub>3</sub> OCH<sub>3</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CH<sub>2</sub> Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "C<sub>2</sub> H<sub>5</sub> OH"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>3</sub> Br"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "HOCH<sub>2</sub> CH<sub>2</sub> OH"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0012",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following liquids would have the lowest viscosity at 25°C?",
+      "image": "images/chem_ch01_0012.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "A"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "B"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "D"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "E"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0013",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following characteristics indicates the presence of weak intermolecular forces in a liquid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "a low hea t of vaporization"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "a high critical temperature"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "a low vapor pressure Page 205"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "a high boiling point"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0014",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following properties indicates the presence of weak intermolecular forces in a liquid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "a high heat of vaporization"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "a high critical temperature"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "a high vapor pressure"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "a high boiling point"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0015",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following properties indicates the presence of strong intermolecular forces in a liquid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "a low heat of vaporization"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "a low critical temperature"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "a low vapor pressure"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "a low boiling point"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0016",
+      "chapterId": "ch01",
+      "questionHtml": "For which of the following species are the intermolecular interactions entirely due to dispersion forces?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "C<sub>2</sub> H<sub>6</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CH<sub>3</sub> OCH<sub>3</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "NO<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "H<sub>2</sub>S"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CaNo<sub>3</sub>"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0017",
+      "chapterId": "ch01",
+      "questionHtml": "For which of the following species are the dispersion forces strongest?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "C<sub>4</sub> H<sub>10</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "C<sub>5</sub> H<sub>12</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "C<sub>6</sub> H<sub>14</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "C<sub>7</sub>H<sub>16</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "C<sub>8</sub>H<sub>18</sub>"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0018",
+      "chapterId": "ch01",
+      "questionHtml": "Each of the following substances is a liquid at −50°C. Place these liquids in order of <i>increasing</i> vapor pressure: dimethyl ether (CH<sub>3</sub>OCH<sub>3</sub>), propane (C<sub>3</sub>H<sub>8</sub>), and ethanol (CH<sub>3</sub>CH<sub>2</sub>OH).",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "ethanol < propane < dimethyl ether"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "ethanol < dimethyl ether < propane"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "propane < dimethyl ether < ethanol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "dimethyl ether < ethanol < propane"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "propane < ethanol < dimethyl ether"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0019",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following would be expected to have the highest vapor pressure at room temperature?",
+      "image": "images/chem_ch01_0019.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "ethanol, bp = 78°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "methanol, bp = 65°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "water, bp = 100°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "acetone, bp = 56°C"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0020",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following would be expected to have the lowest vapor pressure at room temperature?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "ethanol, bp = 78°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "methanol, bp = 65°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "water, bp = 100°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "acetone, bp = 56°C"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0021",
+      "chapterId": "ch01",
+      "questionHtml": "Given the following liquids and their boiling points, which has the at its normal boiling point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "ethanol, bp = 78°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "me thanol, bp = 65°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "water, bp = 100°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "benzene, bp = 80°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "The vapor pressure of each of the liquids at its normal boiling point would be the same."
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0022",
+      "chapterId": "ch01",
+      "questionHtml": "Choose the response that lists the member of each of the following pairs that has the higher boiling point. (I) H<sub>2</sub> O or KI (II) HF or HI (III) Cl<sub>2</sub> or Br<sub>2</sub>",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "H<sub>2</sub> O, HF, and Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "KI, HF, and Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "KI, HI , and Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "H<sub>2</sub>O, HI, and Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "KI, HI, and Br<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0023",
+      "chapterId": "ch01",
+      "questionHtml": "Arrange the following in order of increasing boiling point: RbCl, CH<sub>3</sub>Cl, CH<sub>3</sub>OH, CH<sub>4</sub>.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CH<sub>3</sub> OH < CH<sub>3</sub> Cl < RbCl < CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CH<sub>3</sub> OH < CH 4 < CH<sub>3</sub> Cl < RbCl"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "RbCl < CH<sub>3</sub> Cl < CH<sub>3</sub> OH < CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>4</sub> < CH<sub>3</sub> OH < CH<sub>3</sub>Cl < RbCl"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CH<sub>4</sub> < CH<sub>3</sub>Cl < CH<sub>3</sub>OH < RbCl"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0024",
+      "chapterId": "ch01",
+      "questionHtml": "Krypton has a higher melting point than argon because of its",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "hydrogen bonding."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "stronger dispersion forces."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "permanent dipole moment."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "ionic bonds."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "greater ionization energy."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0025",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances should exhibit hydrogen bonding in the liquid state?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "PH<sub>3</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "He"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "H<sub>2</sub> S"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CH<sub>3</sub>OH"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0026",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances should exhibit hydrogen bonding in the liquid state?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "SiH<sub>4</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "H<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "H<sub>2</sub>S"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CH<sub>3</sub>NH<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0027",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the responses includes all of the following that can form hydrogen bonds with water molecules?<br>(1) Na<sup>+</sup> &nbsp; (2) CH<sub>3</sub>COOH &nbsp; (3) C<sub>2</sub>H<sub>6</sub> &nbsp; (4) CH<sub>3</sub>NH<sub>2</sub>",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "(1) and (2)"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "(1) and (3)"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "(2) and (3)"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "(2) and (4)"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "(3) and (4)"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0028",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following atoms does not participate in hydrogen bonding?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "S"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "O"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "F"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "N"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0029",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following substances would ha ve the highest critical temperature?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CH<sub>3</sub> Cl"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "C<sub>2</sub> H<sub>6</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "F<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "H<sub>2</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CO<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0030",
+      "chapterId": "ch01",
+      "questionHtml": "Each of the following substances is a gas at 25°C and 1 atmosphere pressure. Which one will liquefy most easily when compressed at a constant temperature?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "F<sub>2</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "H<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "HF"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "SiH<sub>4</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Ar"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0031",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following is not true with regard to water?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Water has a high heat capacity."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Water has an unusually high boiling point."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Water can form hydrogen bonds."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "Ice is more dense than liquid water."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Water is a polar molecule."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0032",
+      "chapterId": "ch01",
+      "questionHtml": "Which property of water allows a razor blade to float on it without sinking?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "viscosity"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "surface tension"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "density"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "specific heat"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "triple point"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0033",
+      "chapterId": "ch01",
+      "questionHtml": "An example of a covalent network solid is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "diamond."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "potassium."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "iodine."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "sodium chlorid e."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of these."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0034",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following is an example of a covalent network solid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "SiO<sub>2</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "K"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "I<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CaCl<sub>2</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of these."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0035",
+      "chapterId": "ch01",
+      "questionHtml": "The structural form of the element Ge closely resembles the structure of",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "C (diamond)."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "N (diatomic)."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "As (tetrahedral)."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "S (S 8 ring)."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Kr (monatomic)."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0036",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances crystallizes as a molecular solid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "KI"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "SiO<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Sn"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CH<sub>3</sub> OH"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Al<sub>2</sub> (SO<sub>4</sub>)3 Page 208"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0037",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following substances crystallizes as a covalent crystal?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CaO"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "SiO<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "CO<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "Pb"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "KMnO<sub>4</sub>"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0038",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following crystallizes in a metallic lattice?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "NaMnO<sub>4</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "K"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "LiClO<sub>4</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "K<sub>2</sub> Cr<sub>2</sub> O<sub>7</sub>"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0039",
+      "chapterId": "ch01",
+      "questionHtml": "The number of atoms in a body - centered cubic unit cell is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "4."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "8."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0040",
+      "chapterId": "ch01",
+      "questionHtml": "The number of atoms in a face - cente red cubic unit cell is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "4."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "8."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0041",
+      "chapterId": "ch01",
+      "questionHtml": "Silver metal crystallizes in a face-centered cubic lattice with L as the length of one edge of the unit cube. The center-to-center distance between nearest silver atoms is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "L/2"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2<sup>1/2</sup>L."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2L."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "L/2<sup>1/2</sup>."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0042",
+      "chapterId": "ch01",
+      "questionHtml": "The numb er of nearest neighbors (atoms that make contact) around each atom in a face - centered cubic lattice of a metal is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "6."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "8."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "12."
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0043",
+      "chapterId": "ch01",
+      "questionHtml": "Potassium crystallizes in a body - ce ntered cubic lattice. How many atoms are there per unit cell?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "4"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "6"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "8 3"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0044",
+      "chapterId": "ch01",
+      "questionHtml": "Palladium crystallizes in a face - centered cubic unit cell. Its density is 12.0 g/cm at 27°C . Calculate the atomic radius of Pd.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "138 pm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.95 × 10 nm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.95 × 10 cm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "154 pm – 8"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "0.109 nm – 8"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0045",
+      "chapterId": "ch01",
+      "questionHtml": "Vanadium crystallizes in a body - centered cubic lattice, and the length of the edge of a unit cell is 305 pm. What is the density of V? 3 – 30 3",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "5.96 g/cm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2.98 g/cm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.98 × 10 g/cm Page 209"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "5.96 × 10 g/cm 3 3"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "11.9 g/cm – 6 3"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0046",
+      "chapterId": "ch01",
+      "questionHtml": "Potassium bromide, KBr, crystallizes like NaCl in a face - centered lattice. The ionic radii + – – of K and Br ions are 133 pm and 195 pm, respectively. Assuming that all Br ions are + positioned in the face and corners of the unit cell, wh ile the K ions are positioned along the edge alternating between anions, calculate the length of a unit cell edge.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "230 pm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "328 pm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "523 pm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "656 pm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "780 pm 3"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0047",
+      "chapterId": "ch01",
+      "questionHtml": "Platinum ha s a face - centered cubic crystal structure and a density of 21.5 g/cm . What is the radius of the platinum atom?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "69 pm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "98 pm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "139 pm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "196 pm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "277 pm"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0048",
+      "chapterId": "ch01",
+      "questionHtml": "The zincblende s tructure of ZnS has the relatively large sulfide ions arranged at the lattice points of a face - centered cubic structure. The edge length of this cubic unit cell is 540.9 pm. Determine the density of zincblende. 3 3",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.081 g/cm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.023 g/c m"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "4.091 g/cm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.046 g/cm 3 3"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.032 g/cm 3"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0049",
+      "chapterId": "ch01",
+      "questionHtml": "The mineral manganosite, manganese(II) oxide, crystallizes in the rock salt structure (the 3 face - centered structure adopted by NaCl) with a density of 5.365 g/cm . Find the unit cell edge length of manganosite.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "444.5 pm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "352.8 pm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "280.0 pm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "368.2 pm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "417.9 pm"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0050",
+      "chapterId": "ch01",
+      "questionHtml": "MgO has the same crystal structure as NaCl, face - centered cubic. H ow many oxide ions 2+ surround each Mg ion as nearest neighbors?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "4"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "6"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "8"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "10"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "12"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0051",
+      "chapterId": "ch01",
+      "questionHtml": "The triple point of iodine is at 0.12 atm and 115°C. Thus, liquid I<sub>2</sub>",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "is more dense t han I<sub>2</sub> (s)."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "cannot exist above 115°C."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "is liquid at room temperature."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "cannot have a vapor pressure less than 91 torr."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0052",
+      "chapterId": "ch01",
+      "questionHtml": "A liquid boils when its",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "vapor pressure is exactly 1 atmosphere."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "vapor pressure is equal to, or greater than, the external pressure pushing on it."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "temperature is equal to 273 K (standard temperature)."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "temperature is greater than room temperature. Page 210"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0053",
+      "chapterId": "ch01",
+      "questionHtml": "The heat capacity of liquid water is 4.18 J/g·°C and the heat of vaporization is 40.7 kJ/mol. How many kilojoules of heat must be provided to convert 1.00 g of liquid water at 67°C into 1.00 g of steam at 100°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "22.7 kJ"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "40.8 kJ"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.2 kJ"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2,400 J"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "40.8 J"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0054",
+      "chapterId": "ch01",
+      "questionHtml": "The specific heat of liquid ethanol, C<sub>2</sub>H<sub>5</sub>OH(l), is 2.46 J/g·°C and the heat of vaporization is 39.3 kJ/mol. The boiling point of ethanol is 78.3°C. What amount of enthalpy is required to heat 50.0 g of liquid ethanol from 23.0°C to ethanol vapor at 78.3°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "42.7 kJ"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "49.5 kJ"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "179 kJ"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1970 kJ"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "6840 kJ"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0055",
+      "chapterId": "ch01",
+      "questionHtml": "Use the graph of vapor pressure to d etermine the normal boiling point of CHCl",
+      "image": "images/chem_ch01_0055.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "19°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "52°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "60°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "64°C"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0056",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following is not an endothermic process?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "melting of a solid"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "vaporization"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "raising the temperature of a gas Page · °C and the heat of vaporization is 40.7"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "condensation of water vapor"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "sublimation of dry ice 12.6 211"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0057",
+      "chapterId": "ch01",
+      "questionHtml": "Acetic acid has a heat of fusion of 10.8 kJ/mol and a heat of vaporization of 24.3 kJ/mol. What is the expected value for the heat of sublimation of acetic acid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "35.1 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "– 13.5 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "+13.5 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "– 35.1 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Not enough information is given to answer the question."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0058",
+      "chapterId": "ch01",
+      "questionHtml": "Use the graph of vapor pressure to determine the normal boiling point of O<sub>2</sub> .",
+      "image": "images/chem_ch01_0058.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "92 K"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "90 K"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "88 K"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "84 K"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "O 2 doesn't boil because it is always a gas."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0059",
+      "chapterId": "ch01",
+      "questionHtml": "Calculate the amount of h eat that must be absorbed by 10.0 g of ice at – 20°C to convert it to liquid water at 60.0°C. Given: specific heat (ice) = 2.1 J/g · °C; specific heat (water) = 4.18 J/g · °C; ∆ H fus = 6.0 kJ/mol.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "420 J"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2,900 J"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "6,300 J"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "63 kJ"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "7. 5 J"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0060",
+      "chapterId": "ch01",
+      "questionHtml": "Calculate the amount of heat needed to melt 2.00 kg of iron at its melting point (1,809 K), given that ∆ H fus = 13.80 kJ/mol.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "494 kJ"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "27,600 kJ"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "27.6 kJ"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "27,600 J"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "25 ,000 kJ Page 212"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0061",
+      "chapterId": "ch01",
+      "questionHtml": "What mass of water would need to evaporate from your skin in order to dissipate 1.7 × 5 10 J of heat from your body? H<sub>2</sub> O(l) → H<sub>2</sub> O(g) ∆ H vap = 40.7 kJ/mol 4 6",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "7.52 × 10 g"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "418 g"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "75.2 g"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "58.4 g"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "6.92 × 10 g"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0062",
+      "chapterId": "ch01",
+      "questionHtml": "How much energy (heat) is required to convert 52.0 g of ice at – 10.0°C to steam at 100°C? specific heat of ice: 2.09 J/g · °C ∆ H fus = 6.0 2 kJ/mol specific heat of water: 4.18 J/g · °C ∆ H vap = 40.7 kJ/mol specific heat of steam: 1.84 J/g · °C",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2,570 kJ"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1,086 kJ"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "157.8 kJ"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "40.2 kJ"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "22,957 kJ"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0063",
+      "chapterId": "ch01",
+      "questionHtml": "The v apor pressure of a liquid in a closed container depends upon",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "the amount of liquid."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "the surface area of the liquid."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "the volume of the container."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "the temperature."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0064",
+      "chapterId": "ch01",
+      "questionHtml": "The vapor pressure of ethanol is 400 mmHg at 63.5°C. Its molar heat of vaporization is 39.3 kJ/mol. What is vapor pressure of ethanol, in mmHg, at 34.9°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1,510 mmHg"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "100 mmHg"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "200 mmHg"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.0099 mmHg"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "4.61 mmHg"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0065",
+      "chapterId": "ch01",
+      "questionHtml": "Solid iodine has a vapor pressure of 1.0 mmHg at 39°C. How many moles of iodine will sublime into a 500. mL flask at this temperature? If the volume of the flask is doubled at constant temperature, what will hap pen to the equilibrium vapor pressure of I 2 ? (Assume some solid I 2 is always present in the container.) – 4",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2.1 × 10 mol; vapor pressure increases – 2"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2.0 × 10 mol; vapor pressure increases – 5"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.6 × 10 mol; no change in vapor pressure – 4"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.1 × 10 mol; no change in vapor pressure – 5"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.6 × 10 mol; vapor pressure decreases"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0066",
+      "chapterId": "ch01",
+      "questionHtml": "3.59 g of water was introduced into an evacuated 1.50 L flask at 30°C. What mass of water will evaporate? (Vapor pres sure of water at 30°C is 31.82 mmHg.) – 3",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.0455 g"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.455 g"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.04187 g"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.52 × 10 g"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "0.4187 g Page 213"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0067",
+      "chapterId": "ch01",
+      "questionHtml": "Which one of the following elements would have the lowest melting point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Kr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Br<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "S<sub>8</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "Ca"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "K"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0068",
+      "chapterId": "ch01",
+      "questionHtml": "Which of the following gases would have the highest critical temperature?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "CH<sub>4</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "O<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "CO<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "NH<sub>3</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Ne"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0069",
+      "chapterId": "ch01",
+      "questionHtml": "The molar heats of sublimation and fusion of iodine are 62.3 kJ/mol and15.3 kJ/mol, respectively. Calculate the molar heat of vaporization of liquid iodine.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "77.6 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "47.0 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "– 47.0 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "– 77.6 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "4.07 kJ/mol"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0070",
+      "chapterId": "ch01",
+      "questionHtml": "Octane is a liquid component of gasoline. Given the following vapor pressures of octane at various temperatures, estimate the boiling point of octane in Leadville, Colorad o, where the atmospheric pressure is 496 mmHg. 400 mmHg @ 104°C, 500 mmHg @ 111°C, 600 mmHg @ 117°C, 700 mmHg @ 122°C, 760 mmHg @ 125°C",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "125°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "120°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "115°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "110°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "105°C"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0071",
+      "chapterId": "ch01",
+      "questionHtml": "Use the following data to determine the molar heat of vaporization of chlorine.",
+      "image": "images/chem_ch01_0071.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "34,700 J"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "21,900 J"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "317 J"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "712 J"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "9.99 kJ"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0072",
+      "chapterId": "ch01",
+      "questionHtml": "The molar enthalpy of vaporization of hexane (C<sub>6</sub> H<sub>14</sub>) is 28.9 kJ/mol, and its normal boiling point is 68.73°C. What is the vapor pressure of hexane at 25°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "171 torr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4.44 torr"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "117 torr"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "3370 torr"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "759 torr"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0073",
+      "chapterId": "ch01",
+      "questionHtml": "The molar enthalpy of vaporization of boron tribromide is 30.5 kJ/mol, and its normal boiling point is 91°C. What is the vapor pressure of BBr 3 at 20°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "11.5 torr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "311 torr"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "5.31 torr"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "143 torr"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "66.1 torr"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0074",
+      "chapterId": "ch01",
+      "questionHtml": "The molar enthalpy of vaporization of carbon disulfide is 26.74 kJ/mol, and its normal boiling point is 46°C. What is the vapor pressure of CS 2 at 0°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "447 torr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4160 torr"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "313 torr"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "139 torr"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "5.47 torr Page 214"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0075",
+      "chapterId": "ch01",
+      "questionHtml": "The normal boiling point of methanol (CH<sub>3</sub> OH) is 64.6°C. Given that the vapor pressure of methanol is 75.0 torr at 15.2°C, calculate the molar enthalpy of vaporization of methanol.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.383 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "3.00 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "38.0 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "27.5 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "74.7 kJ/mol"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0076",
+      "chapterId": "ch01",
+      "questionHtml": "The normal boiling point of bromine is 58.8°C. Given that the vapor pressure of bromine is 75.0 torr at 2.5°C, calculate the molar enthalpy of vaporization of bromine.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.76 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "31.3 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.90 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "3.57 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "29.7 kJ/mol"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0077",
+      "chapterId": "ch01",
+      "questionHtml": "Find the temperature at which water boils on a day in the mountains when the barometric pressure is 593 mmHg. (Given: the heat of vaporization of water is 40.79 kJ/mol.)",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "93.1°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "117°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "41.5°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "97.0°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "68.1°C"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0078",
+      "chapterId": "ch01",
+      "questionHtml": "Find the temperature at which ethanol boils on a day in the mountains when the barometric pressure is 547 mmHg. (Given: The heat of vaporization of ethanol is 39.3 kJ/mol ; the normal boiling point of ethanol is 78.3°C.)",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "76.5°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "69.9°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "10.0°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "77.9°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "74.6°C Page 215"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch01_0079",
+      "chapterId": "ch01",
+      "questionHtml": "Based on the phase diagram shown below, how will the melting point of the substa nce change if the pressure is increased above 1 atm?",
+      "image": "images/chem_ch01_0079.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "The melting point will decrease."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "The melting point will remain the same."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "The melting point will increase."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "The substance will not melt at pressures of 1 atm and above; instead, the soli d sublimes to form the gas phase."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0001",
+      "chapterId": "ch02",
+      "questionHtml": "A saturated solution",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "contains more solute than solvent."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "contains more solvent than solute."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "contains equal moles of solute and solvent."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "contains the maximum amount of solute that will dissolve in that solvent at that temperature."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "contains a solvent with only sigma bonds and no pi bonds (i.e. only sin gle bonds, with no double or triple bonds)."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0002",
+      "chapterId": "ch02",
+      "questionHtml": "Which one of the following would be immiscible with water?",
+      "image": "images/chem_ch02_0002.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "A"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "B"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "D"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "E"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0003",
+      "chapterId": "ch02",
+      "questionHtml": "Heat of solution",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "is never positive ( ∆ H° soln ≤ 0), because the solute - solvent attraction is never weaker than the combination of the solute - solute attraction and solvent - solvent attraction."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "is always positive ( ∆ H° soln > 0), because the solute - so lvent attraction is always weaker than the combination of the solute - solute attraction and solvent - solvent attraction."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "is always zero ( ∆ H° soln = 0), because the solute - solvent attraction is defined as the average of the solute - solute attraction and sol vent - solvent attraction."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "is always negative ( ∆ H° soln < 0), because the solute - solvent attraction is always stronger than the combination of the solute - solute attraction and solvent - solvent attraction."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "may be positive, zero, or negative, depending o n the relative strength of the solute - solvent, solute - solute, and solvent - solvent attractive forces. Page 226"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0004",
+      "chapterId": "ch02",
+      "questionHtml": "Which response lists all the following pairs that are miscible liquids. Pair #1: octane (C<sub>8</sub> H<sub>18</sub>) and water Pair #2: acetic acid (CH<sub>3</sub> COOH) and water Pair #3: octane (C<sub>8</sub> H<sub>18</sub>) and carbon tetrachloride (CCl",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1, 3"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1, 2"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2, 3"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0005",
+      "chapterId": "ch02",
+      "questionHtml": "In which of the following solvents would you expect KBr to be most soluble?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "C<sub>6</sub>H<sub>14</sub> (hexane)"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "CH<sub>3</sub>CH<sub>2</sub>OH (ethanol)"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "C<sub>6</sub>H<sub>6</sub> (benzene)"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "CCl<sub>4</sub> (carbon tetrachloride)"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "C<sub>6</sub>H<sub>12</sub> (cyclohexane)"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0006",
+      "chapterId": "ch02",
+      "questionHtml": "Which of the following liquids would make a good solvent for iodine, I<sub>2</sub>?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "HCl"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "H<sub>2</sub>O"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "CH<sub>3</sub>OH"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "NH<sub>3</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "CS<sub>2</sub>"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0007",
+      "chapterId": "ch02",
+      "questionHtml": "Which of the following compounds should be soluble in CCl<sub>4</sub>?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "NaCl"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "H<sub>2</sub>O"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "NaOH"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "C<sub>8</sub>H<sub>18</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of these"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0008",
+      "chapterId": "ch02",
+      "questionHtml": "A 9.50% by mass solution of acetone (C<sub>3</sub>H<sub>6</sub>O) in water has a density of 0.9849 g/mL at 20°C. What is the molarity of this solution?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.621 M"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.61 M"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.66 M"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.71 M"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "16.9 M"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0009",
+      "chapterId": "ch02",
+      "questionHtml": "A 15.00% by mass solution of lactose (C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>, 342.30 g/mol) in water has a density of 1.0602 g/mL at 20°C. What is the molarity of this solution?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.03097 M"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.4133 M"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.4646 M"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.590 M"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "3.097 M"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0010",
+      "chapterId": "ch02",
+      "questionHtml": "A 20.0% by mass solution of phosphoric acid (H<sub>3</sub>PO<sub>4</sub>) in water has a density of 1.114 g/mL at 20°C. What is the molarity of this solution?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.0114 M"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.0568 M"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.114 M"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.27 M"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "11.4 M"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0011",
+      "chapterId": "ch02",
+      "questionHtml": "Which of the following gives the molarity of a 17.0% by mass solution of sodium acetate, CH<sub>3</sub>COONa (molar mass = 82.0 g/mol) in water? The density of the solution is 1.09 g/mL.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2.26 × 10<sup>−6</sup> M"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.207 M"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.07 M"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.26 M"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.72 M"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0012",
+      "chapterId": "ch02",
+      "questionHtml": "What is the molarity of a solution of 10% by mass cadmium sulfate, CdSO<sub>4</sub> (molar mass = 208.46 g/mol) by mass? The density of the solution is 1.10 g/mL.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.528 M"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.436 M"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.479 M"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.048 M"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "22.9 M"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0013",
+      "chapterId": "ch02",
+      "questionHtml": "What is the molarity of a solution that is 7.00% by mass magnesium sulfate and has a density of 1.071 g/mL?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.0890 M"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.496 M"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.543 M"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.623 M"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1.32 M"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0014",
+      "chapterId": "ch02",
+      "questionHtml": "What is the percent CdSO<sub>4</sub> by mass in a 1.0 molal aqueous CdSO<sub>4</sub> solution?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.00 × 10<sup>−3</sup>%"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.100%"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "17.2%"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "20.8%"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "24.4%"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0015",
+      "chapterId": "ch02",
+      "questionHtml": "Determine the mass percent HCl in a 1.2 M solution of hydrochloric acid with of 1.019 g/mL?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.0 %"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4.3 %"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "8.6 %"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "13%"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0016",
+      "chapterId": "ch02",
+      "questionHtml": "What is the percent CsCl by mass in a 0.711 M CsCl solution that has a density of 1.091 g/mL?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.87 × 10<sup>−4</sup>%"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "3.87 × 10<sup>−1</sup>%"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "11.0%"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.10%"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "6.50 × 10<sup>−2</sup>%"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0017",
+      "chapterId": "ch02",
+      "questionHtml": "Calculate the percent by mass of potassium nitrate in a solution made from 45.0 g KNO<sub>3</sub> and 295 mL of water. The density of water is 0.997 g/mL.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.51%"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "7.57%"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "13.3%"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "15.2%"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of these"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0018",
+      "chapterId": "ch02",
+      "questionHtml": "How many grams of water are needed to dissolve 27.8 g of ammonium nitrate N in order to prepare a 0.452 m solution?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "769 g"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "36.2 g"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "100. g"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.157 g"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0019",
+      "chapterId": "ch02",
+      "questionHtml": "In how many grams of water should 25.31 g of potassium nitrate (KNO prepare a 0.1982 m solution?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "250.0 g"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "792.0 g"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1,000. g Page % by mass cadmium sulfate, CdSO<sub>4</sub> (molar mass"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1,263 g"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "7,917 g 13.3 228"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0020",
+      "chapterId": "ch02",
+      "questionHtml": "Calculate the molality of a solution containing 14.3 g of NaCl in 42.2 g of water. – 4",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2.45 × 10 m"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "5.80 × 10 m"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.45 × 10 m"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "103 m – 4"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "5.80 m – 1"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0021",
+      "chapterId": "ch02",
+      "questionHtml": "What is the molality of a solution that is 3.68 % by mass calcium chloride?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.0332 m"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.332 m"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.344 m"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.464 m"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "0.506 m"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0022",
+      "chapterId": "ch02",
+      "questionHtml": "What is the mass percent CH<sub>3</sub> OH of a 0.256 m CH<sub>3</sub> OH(aq) solution?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.814 %"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.992 %"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.23 %"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.29 %"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1.51 %"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0023",
+      "chapterId": "ch02",
+      "questionHtml": "Calculate the molality of a 20.0% by mass ammonium sulfate (NH<sub>4</sub>)2 SO 4 solution. The density of the solution is 1.117 g/mL.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.150 m"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.51 m"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.70 m"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.89 m"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.10 m"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0024",
+      "chapterId": "ch02",
+      "questionHtml": "Calculate the molality of 6.0 M H<sub>2</sub> SO 4 solution. The density of the solution is 1.34 g/mL.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "4.48 m"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "7.98 m"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "8.10 m"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "8.43 m"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "10.2 m"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0025",
+      "chapterId": "ch02",
+      "questionHtml": "The density of a 20.3 M CH<sub>3</sub> OH (methanol) solution is 0.858 g/mL. What is the molality of this solution? H<sub>2</sub> O is the solvent.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "17.4 m"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "20.8 m"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "23.7 m"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "70.0 m"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "97.6 m"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0026",
+      "chapterId": "ch02",
+      "questionHtml": "Calculate the molality of a 15.0% by mass solution of MgCl 2 in H<sub>2</sub> O. The density of this solution is 1.127 g/mL.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.157 m"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "11.8 m"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.86 m"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.0134 m"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1.58 m"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0027",
+      "chapterId": "ch02",
+      "questionHtml": "Which of the following has the greater molal concentration (molality)?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.0 <i>m</i> KNO<sub>3</sub>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.0 <i>M</i> KNO<sub>3</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Both have same molality."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0028",
+      "chapterId": "ch02",
+      "questionHtml": "The solubility of gases in water usually decreases with",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "increasing pressure."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "increasing temperature."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "decreasing temperature."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0029",
+      "chapterId": "ch02",
+      "questionHtml": "Oxygen gas makes up 21% of the atmosphere by volume. What is the solubility of O<sub>2</sub>(g) in water at 25°C if the atmospheric pressure is 741 mmHg? The Henry's law constant for oxygen gas at 25°C is 1.3 × 10<sup>−3</sup> mol/L·atm.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2.7 × 10<sup>−4</sup> M"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.3 × 10<sup>−3</sup> M"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "6.2 × 10<sup>−3</sup> M"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "9.6 × 10<sup>−3</sup> M"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "0.96 M"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0030",
+      "chapterId": "ch02",
+      "questionHtml": "The solubility of nitrogen gas at 25°C and a nitrogen pressure of 522 mmHg is 4.7 × 10<sup>−4</sup> mol/L. What is the value of the Henry's Law constant in mol/L·atm?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "6.8 × 10<sup>−4</sup> mol/L·atm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4.7 × 10<sup>−4</sup> mol/L·atm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3.2 × 10<sup>−4</sup> mol/L·atm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "9.0 × 10<sup>−7</sup> mol/L·atm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1.5 × 10<sup>3</sup> mol/L·atm"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0031",
+      "chapterId": "ch02",
+      "questionHtml": "The solubility of oxygen in lakes high in the Rocky Mountains is affected by the altitude. If the solubility of O<sub>2</sub> from the air is 2.67 × 10<sup>−4</sup> M at sea level and 25°C, what is the solubility of O<sub>2</sub> at an elevation of 12,000 ft where the atmospheric pressure is 0.657 atm? Assume the temperature is 25°C, and that the mole fraction of O<sub>2</sub> in air is 0.209 at both 12,000 ft and at sea level.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.75 × 10<sup>−4</sup> M"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2.67 × 10<sup>−4</sup> M"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3.66 × 10<sup>−5</sup> M"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "4.06 × 10<sup>−4</sup> M"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of the above."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0032",
+      "chapterId": "ch02",
+      "questionHtml": "The solubility of CO 2 gas in water",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "increases with increasing temperature."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "decreases with decreasing temperature."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "decreases with increasing temperature."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "is not dependent on temperature."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0033",
+      "chapterId": "ch02",
+      "questionHtml": "The solubility of CO 2 gas in water",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "increases with increasing gas pressure."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "increases with decreasing gas pressure."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "decreases with increasing gas pressure."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "is not dependent on pressure."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0034",
+      "chapterId": "ch02",
+      "questionHtml": "At 10°C one volume of water dissolves 3.10 volumes of chlorine gas at 1.00 atm pressure. What is the Henry's Law constant in mol/L·atm?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.8"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.043"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "36."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "3.1"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "0.13"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0035",
+      "chapterId": "ch02",
+      "questionHtml": "According to Raoult's law, which statement is false?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "The vapor pressure of a solvent over a solution decreases as its mole fraction increases."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "The vapor pressure of a solvent over a solution is less than that of pure solvent."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "The greater the pressure of a gas over a solution the greater its solubility."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "The solubility of a gas increases as the temperature decreases."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Ionic solutes dissociate in solution causing an enhancement of all colligative properties."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0036",
+      "chapterId": "ch02",
+      "questionHtml": "Consider a solution made from a nonvolatile solute and a volatile solvent. Which statement is true?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "The vapor pressure of the solution is always greater than the vapor pressure of the pure solvent."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "The boiling point of the solution is always greater than the boiling point of the pure solvent."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "The freezing point of the solution is always greater than the freezing point of the pure solvent."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0037",
+      "chapterId": "ch02",
+      "questionHtml": "The vapor pressure of water at 20°C is 17.5 mmHg. What is the vapor pressure of water over a solution prepared from 2.00 × 10<sup>2</sup> g of sucrose (C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>) and 3.50 × 10<sup>2</sup> g water?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.51 mmHg"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "16.0 mmHg"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "17.0 mmHg"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "18.0 mmHg"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "19.4 mmHg"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0038",
+      "chapterId": "ch02",
+      "questionHtml": "A solution is 40.0% by volume benzene (C<sub>6</sub>H<sub>6</sub>) in carbon tetrachloride at 20°C. The vapor pressure of pure benzene at this temperature is 74.61 mmHg and its density is 0.87865 g/cm<sup>3</sup>; the vapor pressure of pure carbon tetrachloride is 91.32 mmHg and its density is 1.5940 g/cm<sup>3</sup>. If this solution is ideal, its total vapor pressure at 20°C is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "84.64 mmHg."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "84.30 mmHg."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "82.96 mmHg."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "81.63 mmHg."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "165.93 mmHg."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0039",
+      "chapterId": "ch02",
+      "questionHtml": "A solution of carbon tetrachloride in benzene, C<sub>6</sub>H<sub>6</sub>, at 20°C has a total vapor pressure of 78.50 mmHg. (Assume that this solution is ideal.) The vapor pressure of pure benzene at this temperature is 74.61 mmHg and its density is 0.87865 g/cm<sup>3</sup>; the vapor pressure of pure carbon tetrachloride is 91.32 mmHg and its density is 1.5940 g/cm<sup>3</sup>. What percentage of the volume of this solution is due to carbon tetrachloride? (Hint: assume that you have 1.000 L of solution.)",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "75.2%"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "76.7%"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "14.3%"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "24.8%"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "23.3%"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0040",
+      "chapterId": "ch02",
+      "questionHtml": "A solution of chloroform, CHCl<sub>3</sub>, and acetone, (CH<sub>3</sub>)<sub>2</sub>CO, exhibits a negative deviation from Raoult's law. This result implies that",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "chloroform-chloroform interactions are stronger than chloroform-acetone interactions."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "chloroform-chloroform interactions are weaker than chloroform-acetone interactions."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "acetone-acetone interactions are stronger than chloroform-acetone interactions."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "acetone-acetone interactions are weaker than chloroform-acetone interactions."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Both B and D."
+        },
+        {
+          "origIdx": 5,
+          "textHtml": "Both A and C."
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0041",
+      "chapterId": "ch02",
+      "questionHtml": "Dissolving a solute such as KOH in a solvent such as water results in",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "an increase in the melting point of the liquid."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "a decrease in the boiling point of the liqu id."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "a decrease in the vapor pressure of the liquid."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "no change in the boiling point of the liquid."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0042",
+      "chapterId": "ch02",
+      "questionHtml": "What is the freezing point of a solution that contains 10.0 g of glucose (C<sub>6</sub> H<sub>12</sub> O<sub>6</sub>) in 100. g of H<sub>2</sub> O? K f for water is 1.86°C/m.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "– 0.186°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "+0.186°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "– 0.10°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "+0.10°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "– 1.03°C"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0043",
+      "chapterId": "ch02",
+      "questionHtml": "Which of the following aqueous solutions has the highest boiling point? K b for water is 0.52°C/m.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.2 m KCl"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.2 m Na<sub>2</sub> SO<sub>4</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.2 m Ca(NO<sub>3</sub>)<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "A and B."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "B and C."
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0044",
+      "chapterId": "ch02",
+      "questionHtml": "Which of the following aqueous solutions has the highest osmotic pressure at 25°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.2 M KBr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.2 M ethanol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.2 M Na<sub>2</sub> SO<sub>4</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.2 M KCl"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0045",
+      "chapterId": "ch02",
+      "questionHtml": "During osmosis",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "pure solvent diffuses through a membrane but solutes do not."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "pure solutes diffuse through a membrane but solvent does not."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "pure solvent and a solution both diffuse at the same time through a membrane."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "gases diffuse through a membrane into a solution and build up pressure. Page 232"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0046",
+      "chapterId": "ch02",
+      "questionHtml": "Calculate the freezing point of a so lution made from 22.0 g of octane (C<sub>8</sub> H<sub>18</sub>) dissolved in 148.0 g of benzene. Benzene freezes at 5.50°C and its K f value is 5.12°C/m.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "– 1.16°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.98°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "6.66°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "12.2°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "5.49°C"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0047",
+      "chapterId": "ch02",
+      "questionHtml": "What is the freezing point of a solution prepared from 50.0 g ethylene glycol (C<sub>2</sub> H<sub>6</sub> O<sub>2</sub>) and 85.0 g H<sub>2</sub> O? K f of water is 1.86°C/m.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "17.6°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "– 176°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "– 1.50°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.50°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "– 17.6°C"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0048",
+      "chapterId": "ch02",
+      "questionHtml": "A solution that contains 55.0 g of ascorbic acid (Vitamin C) in 250. g of water freezes at – 2.34°C. Calculate the molar mass (in units of g/mol) of the solute. K f of water is 1.86°C/m.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.26"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "10.9"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "43.6"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "175"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "277"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0049",
+      "chapterId": "ch02",
+      "questionHtml": "What is the molar mass of toluene if 0.85 g of toluene depresses the freezing point of 100. g of benzene by 0.47°C? K f of benzene is 5.12°C/m.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "92.6 g/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "78.0 g/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "10.7 g/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "81 .8 g/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "927 g/mol"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0050",
+      "chapterId": "ch02",
+      "questionHtml": "What mass of ethanol, C<sub>2</sub> H<sub>5</sub> OH a nonelectrolyte, must be added to 10.0 L of water to give a solution that freezes at – 10.0°C? Assume the density of water is 1.0 g/mL. K f of water is 1.86°C/m.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "85.7 kg"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "24.8 kg"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "5.38 kg"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.48 kg"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1.17 kg"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0051",
+      "chapterId": "ch02",
+      "questionHtml": "When 24.0 g of glucose (a nonelectrolyte) are dissolved in 500. g of water, the solution has a freezing po int of – 0.47°C. What is the molar mass of glucose? K f of water is 1.86°C/m.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "41.9 g"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "47.5 g"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "54.9 g"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "178 g"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "190. g"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0052",
+      "chapterId": "ch02",
+      "questionHtml": "What is the osmotic pressure of a solution that conta ins 13.7 g of propyl alcohol (C<sub>3</sub> H<sub>7</sub> OH) dissolved in enough water to make 500. mL of solution at 27°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.014 atm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.037 atm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.456 atm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.01 atm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "11.2 atm"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0053",
+      "chapterId": "ch02",
+      "questionHtml": "What is the freezing point of an aqueous solution of a nonvolatile solute that has a boiling point of 102.5°C? For water K f = 1.86°C/m and K b = 0.52°C/m.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "– 8.94°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "– 366°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "– 0.99°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.99°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "8.94°C Page 233"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0054",
+      "chapterId": "ch02",
+      "questionHtml": "What volume of ethanol (density = 0.7893 g/cm<sup>3</sup>) should be added to 450. mL of water in order to have a solution that freezes at −15.0°C? (For water, K<sub>f</sub> = 1.86°C/m.)",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "371 mL"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "470 mL"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "212 mL"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "132 mL"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "167 mL"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0055",
+      "chapterId": "ch02",
+      "questionHtml": "What volume of water should be added to 600. mL of ethanol in order to have a solution that boils at 95.0°C? (For ethanol, K<sub>b</sub> = 1.22°C/m, density = 0.789 g/cm<sup>3</sup>, boiling point = 78.4°C)",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "186 mL"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "245 mL"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "518 mL"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "116 mL"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "322 mL"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0056",
+      "chapterId": "ch02",
+      "questionHtml": "Pure benzene, C<sub>6</sub>H<sub>6</sub>, freezes at 5.5°C and boils at 80.1°C. What is the boiling point of a solution consisting of cyclohexane (C<sub>6</sub>H<sub>12</sub>) dissolved in benzene if the freezing point of this solution is 0.0°C? (For benzene, K<sub>f</sub> = 5.12°C/m, K<sub>b</sub> = 2.53°C/m; for cyclohexane, K<sub>f</sub> = 20.0°C/m, K<sub>b</sub> = 2.79°C/m)",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "82.8°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "91.2°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "80.9°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "77.4°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "83.1°C"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0057",
+      "chapterId": "ch02",
+      "questionHtml": "When 12.1 g of the sugar sucrose (a nonelectrolyte) are dissolved in exactly 800 g of water, the solution has a freezing point of −0.082°C. What is the molar mass of sucrose? K<sub>f</sub> of water is 1.86°C/m.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "426 g"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "99.2 g"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "178 g"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "266 g"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "343 g"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0058",
+      "chapterId": "ch02",
+      "questionHtml": "What is the osmotic pressure of a 0.25 M solution of sucrose at 37°C? (R = 0.0821 L·atm/K·mol)",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "6.6 × 10<sup>−5</sup> atm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.76 atm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "6.4 atm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "100 atm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "940 atm"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0059",
+      "chapterId": "ch02",
+      "questionHtml": "How many grams of sucrose (C<sub>12</sub>H<sub>22</sub>O<sub>11</sub>, 342.3 g/mol) would be needed to make 2.5 L of a solution with an osmotic pressure of 14 atm at 25°C? (R = 0.0821 L·atm/K·mol)",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.57 g"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "6.8 g"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.0 × 10<sup>2</sup> g"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "4.9 × 10<sup>2</sup> g"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "5.8 × 10<sup>3</sup> g"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0060",
+      "chapterId": "ch02",
+      "questionHtml": "What is the boiling point of an aqueous solution of a nonelectrolyte that has an osmotic pressure of 10.50 atm at 25°C? K<sub>b</sub> of water is 0.52°C/m. Assume the density of the solution is the same as that of pure water.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.22°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.429°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "100.43°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "99.78°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "100.22°C"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0061",
+      "chapterId": "ch02",
+      "questionHtml": "0.102 g of an unknown compound dissolved in 100. mL of water has an osmotic pressure of 28.1 mmHg at 20°C. Calculate the molar mass of the compound.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "663 g/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.872 g/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.15 g/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "727 g/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1.10 × 10<sup>2</sup> g/mol"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0062",
+      "chapterId": "ch02",
+      "questionHtml": "An aqueous dextrose solution having a density of 1.04 g/cm<sup>3</sup> freezes at −1.15°C. Find the osmotic pressure of this solution at 25°C. K<sub>f</sub> of water is 1.86°C/m; molecular mass of dextrose = 180.16 g/mol.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "13.8 atm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "14.1 atm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "15.1 atm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "12.9 atm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "120 atm"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0063",
+      "chapterId": "ch02",
+      "questionHtml": "An aqueous fructose solution having a density of 1.049 g/cm<sup>3</sup> is found to have an osmotic pressure of 17.0 atm at 25°C. Find the temperature at which this solution freezes. [Given: for water K<sub>f</sub> = 1.86°C/m; molecular mass of fructose = 180.16 g/mol]",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "−1.52°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "−1.30°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "−1.57°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "−1.69°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "−1.41°C"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0064",
+      "chapterId": "ch02",
+      "questionHtml": "Consider a 0.90 M Al(NO<sub>3</sub>)<sub>3</sub> solution. This solution has a nitrate ion concentration of",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.30 M."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.90 M."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.0 M."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "8.1 M."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.7 M."
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0065",
+      "chapterId": "ch02",
+      "questionHtml": "What is the approximate Na<sup>+</sup> ion concentration in a 0.75 M Na<sub>2</sub>CO<sub>3</sub> solution?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.375 M"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.75 M"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.25 M"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.50 M"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.25 M"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0066",
+      "chapterId": "ch02",
+      "questionHtml": "Calculate the approximate freezing point of a solution made from 21.0 g NaCl and 1.00 × 10<sup>2</sup> g of H<sub>2</sub>O. [K<sub>f</sub> of water is 1.86°C/m.]",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.59°C"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "6.68°C"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "−13.4°C"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "−6.68°C"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "−3.59°C"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0067",
+      "chapterId": "ch02",
+      "questionHtml": "What is the osmotic pressure of a solution prepared from 13.7 g of the electrolyte HCl and enough water to make 0.500 L of solution at 18°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.55 atm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.10 atm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "8.95 atm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "17.9 atm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "35.9 atm"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0068",
+      "chapterId": "ch02",
+      "questionHtml": "Which of the following aqueous solutions has the lowest freezing point?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.18 m KCl"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.15 m Na<sub>2</sub> SO<sub>4</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.12 m Ca(NO<sub>3</sub>)<sub>2</sub> Page"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "pure water"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "0.20 m C<sub>2</sub> H<sub>6</sub> O<sub>2</sub> (ethylene glycol)13.6 235"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0069",
+      "chapterId": "ch02",
+      "questionHtml": "Arrange the following aqueous solutions in order of increasing boiling points: 0.050 m Mg(NO<sub>3</sub>)<sub>2</sub> ; 0.100 m ethanol; 0.090 m NaCl.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Mg(NO<sub>3</sub>) 2 < NaCl < ethanol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "ethanol < Mg(NO<sub>3</sub>) 2 < NaCl"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "ethanol < NaCl < Mg(NO<sub>3</sub>)<sub>2</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "NaCl < ethanol < Mg(NO<sub>3</sub>)<sub>2</sub>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Mg(NO<sub>3</sub>) 2 < ethanol < NaCl"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch02_0070",
+      "chapterId": "ch02",
+      "questionHtml": "The osmotic pressure of a 0.010 M MgSO 4 solution at 25°C is 0.318 atm. Calculate i , the van't Hoff factor, for this MgSO 4 solution.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.013"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.3"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.5"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.0"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "76.8"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0001",
+      "chapterId": "ch03",
+      "questionHtml": "Which one of the following units would not be an acceptable way to express reaction rate?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "M/s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "M·min<sup>−1</sup>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "L·mol<sup>−1</sup>·s<sup>−1</sup>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "mol L<sup>−1</sup>·s<sup>−1</sup>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "mmHg/min"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0002",
+      "chapterId": "ch03",
+      "questionHtml": "Under a certain set of conditions, the initial rate of disappearance of chlorine dioxide was determined to be 2.30 × 10<sup>−1</sup> M/s. What is the initial rate of appearance of chlorite ion under those same conditions?",
+      "image": "images/chem_ch03_0002.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "5.75 × 10<sup>−2</sup> M/s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.15 × 10<sup>−1</sup> M/s"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.30 × 10<sup>−1</sup> M/s"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "4.60 × 10<sup>−1</sup> M/s"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "9.20 × 10<sup>−1</sup> M/s"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0003",
+      "chapterId": "ch03",
+      "questionHtml": "For the reaction BrO<sub>3</sub><sup>−</sup> + 5Br<sup>−</sup> + 6H<sup>+</sup> → 3Br<sub>2</sub> + 3H<sub>2</sub>O at a particular time, −Δ[BrO<sub>3</sub><sup>−</sup>]/Δt = 1.5 × 10<sup>−2</sup> M/s. What is −Δ[Br<sup>−</sup>]/Δt at the same instant?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "13 M/s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "7.5 × 10<sup>−2</sup> M/s"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.5 × 10<sup>−2</sup> M/s"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "3.0 × 10<sup>−3</sup> M/s"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "330 M/s"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0004",
+      "chapterId": "ch03",
+      "questionHtml": "For the following reaction, ΔP(C<sub>6</sub>H<sub>14</sub>)/Δt was found to be −6.2 × 10<sup>−3</sup> atm/s.",
+      "image": "images/chem_ch03_0004.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "6.2 × 10<sup>−3</sup> atm/s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.6 × 10<sup>−3</sup> atm/s"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.5 × 10<sup>−2</sup> atm/s"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "−1.6 × 10<sup>−3</sup> atm/s"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "−2.5 × 10<sup>−2</sup> atm/s"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0005",
+      "chapterId": "ch03",
+      "questionHtml": "For the reaction C<sub>6</sub>H<sub>14</sub>(g) → C<sub>6</sub>H<sub>6</sub>(g) + 4H<sub>2</sub>(g), ΔP(H<sub>2</sub>)/Δt was found to be 2.5 × 10<sup>-2</sup> atm/s, where ΔP(H<sub>2</sub>) is the change in pressure of hydrogen. Determine ΔP(C<sub>6</sub>H<sub>14</sub>)/Δt for this reaction at the same time.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2.5 × 10<sup>-2</sup> atm/s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "-6.2 × 10<sup>-3</sup> atm/s"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "-2.5 × 10<sup>-2</sup> atm/s"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.10 atm/s"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "6.2 × 10<sup>-3</sup> atm/s"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0006",
+      "chapterId": "ch03",
+      "questionHtml": "For the hypothetical reaction A + 3B → 2C, the rate of appearance of C given by (Δ[C]/Δt) may also be expressed as",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Δ[C]/Δt = Δ[A]/Δt."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Δ[C]/Δt = −(3/2)Δ[B]/Δt."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Δ[C]/Δt = −(2/3)Δ[B]/Δt."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "Δ[C]/Δt = −(1/2)Δ[A]/Δt."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0007",
+      "chapterId": "ch03",
+      "questionHtml": "For the overall chemical reaction shown below, which one of the following statements can be rightly assumed?",
+      "image": "images/chem_ch03_0007.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "The reaction is third-order overall."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "The reaction is second-order overall."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "The rate law is, rate = k[H<sub>2</sub>S]<sup>2</sup>[O<sub>2</sub>]."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "The rate law is, rate = k[H<sub>2</sub>S][O<sub>2</sub>]."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "The rate law cannot be determined from the information given."
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0008",
+      "chapterId": "ch03",
+      "questionHtml": "The reaction A + 2B → products has been found to have the rate law, rate = k[A][B]<sup>2</sup>. While holding the concentration of A constant, the concentration of B is increased from x to 3x. Predict by what factor the rate of reaction increases.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "6"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "9"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "27"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "30"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0009",
+      "chapterId": "ch03",
+      "questionHtml": "For the hypothetical reaction A + 3B → 2C, the rate should be expressed as",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "rate = Δ[A]/Δt."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "rate = −Δ[C]/Δt."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "rate = −3 Δ[B]/Δt."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "rate = (1/2)Δ[C]/Δt."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "rate = (1/3)Δ[B]/Δt."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0010",
+      "chapterId": "ch03",
+      "questionHtml": "The reaction A + 2B → products has the rate law, rate = k[A][B]<sup>3</sup>. If the concentration of B is doubled while that of A is unchanged, by what factor will the rate of reaction increase?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "6"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "8"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "9"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0011",
+      "chapterId": "ch03",
+      "questionHtml": "The reaction A + 2B → products was found to have the rate law, rate = k[A][B]<sup>2</sup>. Predict by what factor the rate of reaction will increase when the concentration of A is doubled and the concentration of B is also doubled.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "6"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "8"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "9"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0012",
+      "chapterId": "ch03",
+      "questionHtml": "The reaction A + 2B → products was found to follow the rate law: rate = k[A]<sup>2</sup>[B]. Predict by what factor the rate of reaction will increase when the concentration of A is doubled, the concentration of B is tripled, and the temperature remains constant.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "5"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "6"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "12"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "18"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "None of these."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0013",
+      "chapterId": "ch03",
+      "questionHtml": "Appropriate units for a first-order rate constant are",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "M/s."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1/M·s."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1/s."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1/M<sup>2</sup>·s."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0014",
+      "chapterId": "ch03",
+      "questionHtml": "A rate constant with the units L<sup>2</sup>·mol<sup>−2</sup>·s<sup>−1</sup> is consistent with a",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "zero-order reaction."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "first-order reaction."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "second-order reaction."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "third-order reaction."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "fourth-order reaction."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0015",
+      "chapterId": "ch03",
+      "questionHtml": "A rate constant will have the units mol L<sup>−1</sup>·s<sup>−1</sup> when the reaction is overall",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "zero order."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "first order."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "second order."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "third order."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "fourth order."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0016",
+      "chapterId": "ch03",
+      "questionHtml": "It takes 42.0 min for the concentration of a reactant in a first-order reaction to drop from 0.45 M to 0.32 M at 25°C. How long will it take for the reaction to be 90% complete?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "13.0 min"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "86.0 min"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "137 min"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "222 min"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "284 min"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0017",
+      "chapterId": "ch03",
+      "questionHtml": "Chlorine dioxide reacts in basic water to form chlorite and chlorate according to the following chemical equation:<br>2ClO<sub>2</sub>(aq) + 2OH<sup>-</sup>(aq) → ClO<sub>2</sub><sup>-</sup>(aq) + ClO<sub>3</sub><sup>-</sup>(aq) + H<sub>2</sub>O(l)<br>A kinetic study of this reaction under a certain set of conditions yielded the data below.<br><table border='1' style='border-collapse:collapse;margin:8px 0;text-align:center;'><tr><th>Exp</th><th>[ClO<sub>2</sub>] (M)</th><th>[OH<sup>-</sup>] (M)</th><th>-Δ[ClO<sub>2</sub>]/Δt (M/s)</th></tr><tr><td>1</td><td>0.0500</td><td>0.100</td><td>5.75 × 10<sup>-2</sup></td></tr><tr><td>2</td><td>0.100</td><td>0.100</td><td>2.30 × 10<sup>-1</sup></td></tr><tr><td>3</td><td>0.100</td><td>0.0500</td><td>1.15 × 10<sup>-1</sup></td></tr></table>",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "rate = k[ClO<sub>2</sub>][OH<sup>-</sup>]"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "rate = k[ClO<sub>2</sub>]<sup>2</sup>[OH<sup>-</sup>]"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "rate = k[ClO<sub>2</sub>][OH<sup>-</sup>]<sup>2</sup>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "rate = k[ClO<sub>2</sub>]<sup>2</sup>[OH<sup>-</sup>]<sup>2</sup>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "rate = k[ClO<sub>2</sub>]<sup>4</sup>[OH<sup>-</sup>]"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0018",
+      "chapterId": "ch03",
+      "questionHtml": "Nitric oxide gas (NO) reacts with chlorine gas according to the chemical equation given below.",
+      "image": "images/chem_ch03_0018.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "rate = k[NO]"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "rate = k[NO][Cl<sub>2</sub>]<sup>1/2</sup>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "rate = k[NO][Cl<sub>2</sub>]"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "rate = k[NO]<sup>2</sup>[Cl<sub>2</sub>]"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "rate = k[NO]<sup>2</sup>[Cl<sub>2</sub>]<sup>2</sup>"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0019",
+      "chapterId": "ch03",
+      "questionHtml": "Use the following data to determine the rate law for the reaction shown below.",
+      "image": "images/chem_ch03_0019.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "rate = k[NO]"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "rate = k[NO]<sup>2</sup>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "rate = k[NO][H<sub>2</sub>]"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "rate = k[NO]<sup>2</sup>[H<sub>2</sub>]"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "rate = k[NO]<sup>2</sup>[H<sub>2</sub>]<sup>2</sup>"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0020",
+      "chapterId": "ch03",
+      "questionHtml": "The data below were determined for the reaction shown below.",
+      "image": "images/chem_ch03_0020.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "rate = k[S<sub>2</sub>O<sub>8</sub><sup>2−</sup>][I<sup>−</sup>]<sup>3</sup>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "rate = k[S<sub>2</sub>O<sub>8</sub><sup>2−</sup>]"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "rate = k[S<sub>2</sub>O<sub>8</sub><sup>2−</sup>]<sup>2</sup>[I<sup>−</sup>]<sup>2</sup>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "rate = k[I<sup>−</sup>]"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "rate = k[S<sub>2</sub>O<sub>8</sub><sup>2−</sup>][I<sup>−</sup>]"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0021",
+      "chapterId": "ch03",
+      "questionHtml": "At 25°C the rate constant for the first-order decomposition of a pesticide solution is 6.40 × 10<sup>−3</sup> min<sup>−1</sup>. If the starting concentration of pesticide is 0.0314 M, what concentration will remain after 62.0 min at 25°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.14 × 10<sup>−1</sup> M"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "47.4 M"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "−8.720 M"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.11 × 10<sup>−2</sup> M"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.68 × 10<sup>−2</sup> M"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0022",
+      "chapterId": "ch03",
+      "questionHtml": "A certain first-order reaction A → B is 25% complete in 42 min at 25°C. What is the half-life of the reaction?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "21 min"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "42 min"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "84 min"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "20 min"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "101 min"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0023",
+      "chapterId": "ch03",
+      "questionHtml": "The following initial rate data apply to the reaction below.",
+      "image": "images/chem_ch03_0023.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "rate = k[F<sub>2</sub>]<sup>2</sup>[ClO<sub>2</sub>]<sup>4</sup>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "rate = k[F<sub>2</sub>]<sup>2</sup>[ClO<sub>2</sub>]"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "rate = k[F<sub>2</sub>][ClO<sub>2</sub>]"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "rate = k[F<sub>2</sub>][ClO<sub>2</sub>]<sup>2</sup>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "rate = k[F<sub>2</sub>]<sup>2</sup>[ClO<sub>2</sub>]<sup>2</sup>"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0024",
+      "chapterId": "ch03",
+      "questionHtml": "Nitric oxide reacts with chlorine to form nitrosyl chloride, NOCl. Use the following data to determine the rate equation for the reaction.",
+      "image": "images/chem_ch03_0024.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "rate = k[NO]"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "rate = k[NO][Cl<sub>2</sub>]<sup>1/2</sup>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "rate = k[NO][Cl<sub>2</sub>]"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "rate = k[NO]<sup>2</sup>[Cl<sub>2</sub>]"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "rate = k[NO]<sup>2</sup>[Cl<sub>2</sub>]<sup>2</sup>"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0025",
+      "chapterId": "ch03",
+      "questionHtml": "A first-order reaction has a rate constant of 3.00 × 10<sup>-3</sup> s<sup>-1</sup>. The time required for the reaction to be 75.0% complete is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "95.8 s."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "462 s."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "231 s."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "201 s."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "41.7 s."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0026",
+      "chapterId": "ch03",
+      "questionHtml": "A certain first-order reaction A → B is 25% complete in 42 min at 25°C. What is its rate constant?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "6.8 × 10<sup>−3</sup> min<sup>−1</sup>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "8.3 × 10<sup>−3</sup> min<sup>−1</sup>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3.3 × 10<sup>−2</sup> min<sup>−1</sup>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "−3.3 × 10<sup>−2</sup> min<sup>−1</sup>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "11 min<sup>−1</sup>"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0027",
+      "chapterId": "ch03",
+      "questionHtml": "Ammonium ion (NH<sub>4</sub><sup>+</sup>) reacts with nitrite ion (NO<sub>2</sub><sup>−</sup>) to yield nitrogen gas and liquid water.",
+      "image": "images/chem_ch03_0027.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "rate = k[NH<sub>4</sub><sup>+</sup>][NO<sub>2</sub><sup>−</sup>]<sup>4</sup>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "rate = k[NH<sub>4</sub><sup>+</sup>][NO<sub>2</sub><sup>−</sup>]<sup>2</sup>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "rate = k[NH<sub>4</sub><sup>+</sup>][NO<sub>2</sub><sup>−</sup>]"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "rate = k[NH<sub>4</sub><sup>+</sup>]<sup>2</sup>[NO<sub>2</sub><sup>−</sup>]"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "rate = k[NH<sub>4</sub><sup>+</sup>]<sup>1/2</sup>[NO<sub>2</sub><sup>−</sup>]<sup>1/4</sup>"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0028",
+      "chapterId": "ch03",
+      "questionHtml": "Appropriate units for a second - order rate constant are",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "M/s."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1/M · s."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1/s."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1/M"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0029",
+      "chapterId": "ch03",
+      "questionHtml": "The isomerization of cyclopropane to form propene is a first-order reaction.<br>At 760 K, 15% of a sample of cyclopropane changes to propene in 6.8 min. What is the half-life of cyclopropane at 760 K?",
+      "image": "images/chem_ch03_0029.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.4 × 10<sup>−2</sup> min"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2.5 min"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "23 min"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "29 min"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "230 min"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0030",
+      "chapterId": "ch03",
+      "questionHtml": "The isomerization of cyclopropane to form propene is a first-order reaction.<br>At 760 K, 85% of a sample of cyclopropane changes to propene in 79.0 min. Determine the rate constant for this reaction at 760 K.",
+      "image": "images/chem_ch03_0030.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.66 × 10<sup>−2</sup> min<sup>−1</sup>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.04 × 10<sup>−2</sup> min<sup>−1</sup>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.42 min<sup>−1</sup>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.06 × 10<sup>−3</sup> min<sup>−1</sup>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.40 × 10<sup>−2</sup> min<sup>−1</sup>"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0031",
+      "chapterId": "ch03",
+      "questionHtml": "The isomerization of cyclopropane to propene follows first-order kinetics.<br>At 700 K, the rate constant for this reaction is 6.2 × 10<sup>−4</sup> min<sup>−1</sup>. How many minutes are required for 10.0% of a sample of cyclopropane to isomerize to propene?",
+      "image": "images/chem_ch03_0031.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "16,100 min"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "170 min"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3,710 min"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.43 × 10<sup>−3</sup> min"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1,120 min"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0032",
+      "chapterId": "ch03",
+      "questionHtml": "At 700 K, the rate constant for the following reaction is 6.2 × 10<sup>−4</sup> min<sup>−1</sup>.<br>How many minutes are required for 20% of a sample of cyclopropane to isomerize to propene?",
+      "image": "images/chem_ch03_0032.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1,120 min"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "360 min"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3710 min"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.4 × 10<sup>−4</sup> min"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "280 min"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0033",
+      "chapterId": "ch03",
+      "questionHtml": "A city's water supply is contaminated with a toxin at a concentration of 0.63 mg/L. Fortunately, this toxin decomposes to a safe mixture of products by first-order kinetics with a rate constant of 0.27 day<sup>−1</sup>. How long will it take for half of the toxin to decompose?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.17 days"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.27 days"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.38 days"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.3 days"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.6 days"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0034",
+      "chapterId": "ch03",
+      "questionHtml": "A city's water supply is contaminated with a toxin at a concentration of 0.63 mg/L. For the water to be safe for drinking, the concentration of this toxin must be below 1.5 × 10<sup>−3</sup> mg/L. Fortunately, this toxin decomposes to a safe mixture of products by first-order kinetics with a rate constant of 0.27 day<sup>−1</sup>. How long will it take for the water to be safe to drink?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2.2 days"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2.6 days"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "20. days"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "22 days"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "27 days"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0035",
+      "chapterId": "ch03",
+      "questionHtml": "A first-order reaction has a rate constant of 7.5 × 10<sup>−3</sup> /s. The time required for the reaction to be 60% complete is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "3.8 × 10<sup>−3</sup> s."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "6.9 × 10<sup>−3</sup> s."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "68 s."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "120 s."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "130 s."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0036",
+      "chapterId": "ch03",
+      "questionHtml": "The first-order reaction SO<sub>2</sub>Cl<sub>2</sub> → SO<sub>2</sub> + Cl<sub>2</sub> is 10% complete in 80. min. How long would it take for the reaction to be 95% complete?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.8 min"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "104 min"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "530 min"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2300 min"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "990 min"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0037",
+      "chapterId": "ch03",
+      "questionHtml": "Benzoyl chloride, C<sub>6</sub> H<sub>5</sub> COCl, reacts with water to form benzoic acid, C hydrochloric acid. This first - order reaction is 25% complete after 26 s. How much longer would one have to wait in order to obtain 99% conversion of benzoyl chloride to benzoic acid?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "393 s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "419 s"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "183 s"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "293 s"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0038",
+      "chapterId": "ch03",
+      "questionHtml": "A certain reaction A → products is second after 20. s, how long would it take for the reaction to be 90.% complete?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "180 s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1600 s"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "440 s"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "18,000 s"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0039",
+      "chapterId": "ch03",
+      "questionHtml": "A certain reaction A → products is second order in A. If this reaction is 85% complete in 12 minutes, how long would it take for the reaction to be 15% complete?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "110 s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "27 s"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "62 s"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "130 s"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "22 s"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0040",
+      "chapterId": "ch03",
+      "questionHtml": "At 25°C, the second-order reaction NOCl(g) → NO(g) + ½Cl<sub>2</sub>(g) is 50% complete after 5.82 hours when the initial concentration of NOCl is 4.46 mol/L. How long will it take for the reaction to be 75% complete?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "8.22 hr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "11.6 hr"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "15.5 hr"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "17.5 hr"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "23.0 hr"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0041",
+      "chapterId": "ch03",
+      "questionHtml": "For the reaction X + Y → Z, the reaction rate is found to depend only upon the concentration of X. A plot of 1/[X] versus time gives a straight line. What is the rate law for this reaction?",
+      "image": "images/chem_ch03_0041.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "rate = k[X]"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "rate = k[X]<sup>2</sup>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "rate = k[X][Y]"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "rate = k[X]<sup>2</sup>[Y]"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0042",
+      "chapterId": "ch03",
+      "questionHtml": "The reaction 2NO<sub>2</sub>(g) → 2NO(g) + O<sub>2</sub>(g) is suspected to be second order in NO<sub>2</sub>. Which of the following kinetic plots would be the most useful to confirm whether or not the reaction is second order?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "a plot of [NO<sub>2</sub>]<sup>−1</sup> vs. t"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "a plot of ln [NO<sub>2</sub>] vs. t"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "a plot of [NO<sub>2</sub>] vs. t"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "a plot of ln [NO<sub>2</sub>]<sup>−1</sup> vs. t"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "a plot of [NO<sub>2</sub>]<sup>2</sup> vs. t"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0043",
+      "chapterId": "ch03",
+      "questionHtml": "The thermal decomposition of acetaldehyde, CH<sub>3</sub>CHO → CH<sub>4</sub> + CO, is a second-order reaction. The following data were obtained at 518°C.<br><table border='1' style='border-collapse:collapse;margin:8px 0;text-align:center;'><tr><th>time, s</th><th>Pressure CH<sub>3</sub>CHO, mmHg</th></tr><tr><td>0</td><td>364</td></tr><tr><td>42</td><td>330</td></tr><tr><td>105</td><td>290</td></tr><tr><td>720</td><td>132</td></tr></table>Calculate the rate constant for the decomposition of acetaldehyde from the above data.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2.2 × 10<sup>-3</sup> /s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.70 mmHg/s"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.2 × 10<sup>-3</sup> /mmHg·s"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "6.7 × 10<sup>-6</sup> /mmHg·s"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "5.2 × 10<sup>-5</sup> /mmHg·s"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0044",
+      "chapterId": "ch03",
+      "questionHtml": "The thermal decomposition of acetaldehyde, CH<sub>3</sub> CHO → CH<sub>4</sub><sup>+</sup> CO, is a second - order reaction.",
+      "image": "images/chem_ch03_0044.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.5 × 10 s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "410 s"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "5.4 × 10 s"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "520 s"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "305 s"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0045",
+      "chapterId": "ch03",
+      "questionHtml": "For the chemical reaction A → B<sup>+</sup> C, a plot of [A] t versus time is found to give a straight line with a negative slope. What is the order of reaction with respect to A?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "zeroth"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "first"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "second"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "third"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "Such a plot cannot reveal the order of the reaction."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0046",
+      "chapterId": "ch03",
+      "questionHtml": "For the chemical reaction A → C, a plot of 1/[A] t versus time was found to give a straight line with a positive slope. What is the order of reaction?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "zeroth"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "first"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "second"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "Such a plot cannot reveal the ord er of the reaction."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0047",
+      "chapterId": "ch03",
+      "questionHtml": "The graphs below all refer to the same reaction. What is the order of this reaction?",
+      "image": "images/chem_ch03_0047.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "zeroth order"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "first order"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "second order"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "unable to predi ct"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0048",
+      "chapterId": "ch03",
+      "questionHtml": "For what order reaction does the half - life get longer as the initial concentration increases?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "zeroth order"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "first order"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "second order"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "none of them because half - life is always independent of the initial concentration Page 251"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0049",
+      "chapterId": "ch03",
+      "questionHtml": "For a second order reaction, the half - life is equal to",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "t 1/2 = 0.693/k."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "t 1/2 = k/0.693."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "t 1/2 = 1/k[A] o ."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "t 1/2 = k."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "t 1/2 = [A] o /2k."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0050",
+      "chapterId": "ch03",
+      "questionHtml": "Which one of the following changes would alter the rate constant (k) for the reaction 2A + B → products?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "increasing the concentration of A"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "increasing the con centration of B"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "increasing the temperature"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "measuring k again after the reaction has run for a while – Ea/RT"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0051",
+      "chapterId": "ch03",
+      "questionHtml": "The Arrhenius equation is k = Ae . The slope of a plot of ln k vs. 1/T is equal to",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "– k."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "k."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "E a ."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "– E a /R."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "A."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0052",
+      "chapterId": "ch03",
+      "questionHtml": "What is the slope of an Arrhenius plot for the following reaction? ",
+      "image": "images/chem_ch03_0052.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "8.18 × 10 K – 2"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "5.06 × 10 K<sub>4</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "– 1.22 × 10 K<sub>4</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "– 1.96 × 10 K"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "not enough information to calculate the slope"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0053",
+      "chapterId": "ch03",
+      "questionHtml": "The activation energy for the reaction CH<sub>3</sub> CO → CH<sub>3</sub><sup>+</sup> CO is 71 kJ/mol. How many times greater is the rate constant for this reaction at 170°C than at 150°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.40"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.1"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.5"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "4.0"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "5.0"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0054",
+      "chapterId": "ch03",
+      "questionHtml": "If E a for a certain biological rea ction is 50. kJ/mol, by what factor (how many times) will the rate of this reaction increase when body temperature increases from 37°C (normal) to 40°C (fever)? 5",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.15"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.20"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.0 × 10"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.0002"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.0 Page 252"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0055",
+      "chapterId": "ch03",
+      "questionHtml": "At 25°C, by what factor is the reaction rate increased by a catalyst that reduces the activation energy of the reaction by 1.00 kJ/mol?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.63"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "123"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.04"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.50"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "2.53"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0056",
+      "chapterId": "ch03",
+      "questionHtml": "At 30°C, by how much is a reaction's activation energy decreased by the addition of a catalyst if the catalyst triples the reaction rate?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2.77 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "274 J/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "2.70 J/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "119 J/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1.20 kJ/mol"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0057",
+      "chapterId": "ch03",
+      "questionHtml": "The activation energy for the following reaction is 60. kJ/mol. 2+ 3+ 4+ 2+ Sn<sup>+</sup> 2Co → Sn<sup>+</sup> 2Co By what factor (how many times) will the rate constant increase when the temperature is raised from 10° C to 28°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1.002"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "4.6"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "5.6"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.8"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "696"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0058",
+      "chapterId": "ch03",
+      "questionHtml": "The isomerization of cyclopropane follows first order kinetics. The rate constant at 700 – 4 – 1 K is 6.20 × 10 min , and the half - life at 760 K is 29.0 min. Calculate the activation energy for this reaction.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "5.07 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "27.0 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "50.7 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "60. kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "270. kJ/mol"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0059",
+      "chapterId": "ch03",
+      "questionHtml": "The isomerization of methyl isocyanide, CH<sub>3</sub> NC → CH<sub>3</sub> CN, follows first - order kinetics. The half - lives were found to be 161 min at 199°C and 12.5 min at 230°C. Calculate the activation energy for this reaction. – 3",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "6.17 × 10 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "31.4 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "78.2 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "124 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "163 kJ/mol"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0060",
+      "chapterId": "ch03",
+      "questionHtml": "Calculate the activation energy, in kJ/mol, for the redox reaction ",
+      "image": "images/chem_ch03_0060.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "59.2"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.477"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "5.37"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "163 kJ"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "48.1 kJ Page 253"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0061",
+      "chapterId": "ch03",
+      "questionHtml": "The reaction C<sub>4</sub>H<sub>10</sub> → C<sub>2</sub>H<sub>6</sub> + C<sub>2</sub>H<sub>4</sub> has an activation energy (E<sub>a</sub>) of 350 kJ/mol, and the E<sub>a</sub> of the reverse reaction is 260 kJ/mol. Estimate ΔH, in kJ/mol, for the reaction as written above.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "−90 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "+90 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "350 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "−610 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "+610 kJ/mol"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0062",
+      "chapterId": "ch03",
+      "questionHtml": "The activation energy for the following first-order reaction is 102 kJ/mol.<br>N<sub>2</sub>O<sub>5</sub>(g) → 2NO<sub>2</sub>(g) + ½O<sub>2</sub>(g)<br>The value of the rate constant (k) is 1.35 × 10<sup>−4</sup> s<sup>−1</sup> at 35°C. What is the value of k at 0°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "8.2 × 10<sup>−7</sup> s<sup>−1</sup>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.9 × 10<sup>−5</sup> s<sup>−1</sup>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "4.2 × 10<sup>−5</sup> s<sup>−1</sup>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.2 × 10<sup>−2</sup> s<sup>−1</sup>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "none of these"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0063",
+      "chapterId": "ch03",
+      "questionHtml": "Given that E<sub>a</sub> for a certain biological reaction is 48 kJ/mol and that the rate constant is 2.5 × 10<sup>−2</sup> s<sup>−1</sup> at 15°C, what is the rate constant at 37°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "2.7 × 10<sup>−2</sup> s<sup>−1</sup>"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "2.5 × 10<sup>−1</sup> s<sup>−1</sup>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1.0 × 10<sup>−1</sup> s<sup>−1</sup>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "6.0 × 10<sup>−3</sup> s<sup>−1</sup>"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1.1 s<sup>−1</sup>"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0064",
+      "chapterId": "ch03",
+      "questionHtml": "The activation energy for the reaction O + O<sub>3</sub> → 2O<sub>2</sub> is 25 kJ/mol, and the enthalpy change is ΔH = -388 kJ/mol. What is the activation energy for the decomposition of O<sub>2</sub> by the reverse reaction?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "413 kJ"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "388 kJ"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "363 kJ"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "50 kJ"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "25 kJ"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0065",
+      "chapterId": "ch03",
+      "questionHtml": "For the chemical reaction system described by the diagram below, which statement is true?",
+      "image": "images/chem_ch03_0065.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "The forward reaction is endothermic."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "The activation energy for the forward reaction is greater than the activation energy for the reverse reaction."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "At equilibrium, the activation energy for the forward reaction is equal to the activation energy for the reverse reaction."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "The activation energy for the reverse reaction is greater than the activation energy for the forward reaction."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "The reverse reaction is exothermic."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0066",
+      "chapterId": "ch03",
+      "questionHtml": "An increase in the temperature of the reactants causes an increase in the rate of reaction. The best explanation for this behavior is that as the temperature increases,",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "the concentration of reactants increases."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "the activation energy decreases."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "the collision frequency increases."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "the fra ction of collisions with total kinetic energy greater than E a increases."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "the activation energy increases. Page 255"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0067",
+      "chapterId": "ch03",
+      "questionHtml": "For the chemical reaction system described by the diagram below, which statement is true? If the E<sub>a</sub> for the forward reaction is 25 kJ/mol and the enthalpy of reaction is −95 kJ/mol, what is E<sub>a</sub> for the reverse reaction?",
+      "image": "images/chem_ch03_0067.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "120 kJ/mol"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "70 kJ/mol"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "95 kJ/mol"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "25 kJ/mol"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "−70 kJ/mol"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0068",
+      "chapterId": "ch03",
+      "questionHtml": "According to the collision theory, all collisions do not lead to reaction. Which choice gives both reasons why not all collisions between reactant molecules lead to reaction? 1. The total energy of two colliding molecules is less than some minimum amount of energy. 2. Molecules cannot react with each other unless a catalyst is present. 3. Molecules that are improperly oriented during collision will not react. 4. Solids cannot react with gases.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1 and 2"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1 and 3"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1 and 4"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2 and 3"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "3 and 4"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0069",
+      "chapterId": "ch03",
+      "questionHtml": "When the concentrations of reactant molecules are increased, the rate of reaction increases. The best explanation for this phenomenon is that as t he reactant concentration increases,",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "the average kinetic energy of molecules increases."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "the frequency of molecular collisions increases."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "the rate constant increases."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "the activation energy increases."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "the order of reaction increases. Page 256"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0070",
+      "chapterId": "ch03",
+      "questionHtml": "A reaction mechanism usually is",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "the same as the balanced chemical equation."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "restricted to only one possible explanation."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "obvious if the reaction order is known."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "difficult, if not impossib le, to prove."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "obvious if the activation energy is known. + – –"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0071",
+      "chapterId": "ch03",
+      "questionHtml": "The rate law for the reaction H<sub>2</sub> O<sub>2</sub><sup>+</sup> 2H + 2I → I<sub>2</sub><sup>+</sup> 2H2 O is rate = k[H<sub>2</sub> O<sub>2</sub> ][I ]. The following mechanism has been suggested. – – H<sub>2</sub> O<sub>2</sub><sup>+</sup> I → HOI<sup>+</sup> OH slow – + OH<sup>+</sup> H → H<sub>2</sub> O fast + – HOI<sup>+</sup> H<sup>+</sup> I → I<sub>2</sub><sup>+</sup> H<sub>2</sub> O fast Identify all intermediates included in this mechanism. + – +",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "H and I"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "H and HOI"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "HOI and OH –"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "H only + –"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "H<sub>2</sub> O and OH –"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0072",
+      "chapterId": "ch03",
+      "questionHtml": "The following reaction in aqueous solution was found to be first order in [OH ], first order in – [C<sub>2</sub> H<sub>5</sub> Br], and inverse first order in Br . – – C<sub>2</sub> H<sub>5</sub> Br<sup>+</sup> OH → C<sub>2</sub> H<sub>5</sub> OH<sup>+</sup> Br Which one of the following mechanism s is consistent with the observed reaction order? + – -",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "C<sub>2</sub> H<sub>5</sub> Br → C<sub>2</sub> H<sub>5</sub><sup>+</sup> Br fast + – C<sub>2</sub> H<sub>5</sub><sup>+</sup> OH → C<sub>2</sub> H<sub>5</sub> OH slow + –"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "C<sub>2</sub> H<sub>5</sub> Br +H<sub>2</sub> O → C<sub>2</sub> H<sub>5</sub> OH<sup>+</sup> H<sup>+</sup> Br slow + – H<sup>+</sup> OH → H<sub>2</sub> O fast + –"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "C<sub>2</sub> H<sub>5</sub> Br → C<sub>2</sub> H<sub>5</sub><sup>+</sup> Br slow + – C<sub>2</sub> H<sub>5</sub><sup>+</sup> OH → C<sub>2</sub> H<sub>5</sub> OH fast + –"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "C<sub>2</sub> H<sub>5</sub> Br → C<sub>2</sub> H<sub>5</sub><sup>+</sup> Br slow – – OH<sup>+</sup> Br → HOBr fast + – HOBr<sup>+</sup> C<sub>2</sub> H 5 → C<sub>2</sub> H<sub>5</sub> OH<sup>+</sup> Br fast Page 257"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0073",
+      "chapterId": "ch03",
+      "questionHtml": "The rate law for the reaction 2NO2 + O 3 → N<sub>2</sub> O<sub>5</sub><sup>+</sup> O 2 is rate = k[NO<sub>2</sub> ][O<sub>3</sub> ]. Which one of the following mechanisms is consistent with this rate law?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "NO<sub>2</sub><sup>+</sup> NO 2 → N<sub>2</sub> O<sub>4</sub> ( fast) N<sub>2</sub> O<sub>4</sub><sup>+</sup> O 3 → N<sub>2</sub> O<sub>5</sub><sup>+</sup> O<sub>2</sub> ( slow)"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "NO<sub>2</sub><sup>+</sup> O 3 → NO<sub>5</sub> ( fast)5 NO<sub>5</sub><sup>+</sup> NO 5 → N<sub>2</sub> O<sub>5</sub><sup>+</sup> / 2 O<sub>2</sub> ( slow)"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "NO<sub>2</sub><sup>+</sup> O 3 → NO<sub>3</sub><sup>+</sup> O<sub>2</sub> ( slow) NO<sub>3</sub><sup>+</sup> NO 2 → N<sub>2</sub> O<sub>5</sub> ( fast)"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "NO<sub>2</sub><sup>+</sup> NO 2 → N<sub>2</sub> O<sub>2</sub><sup>+</sup> O<sub>2</sub> ( slow) N<sub>2</sub> O<sub>2</sub><sup>+</sup> O 3 → N<sub>2</sub> O<sub>5</sub> ( fast)"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0074",
+      "chapterId": "ch03",
+      "questionHtml": "For the reaction X<sub>2</sub><sup>+</sup> Y<sup>+</sup> Z → XY<sup>+</sup> XZ, it is found that the rate equation is rate = k [X<sub>2</sub> ][Y]. Why does the concentration of Z have no effect on the rate?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "The concentration of Z is very small and the others are very large."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Z must react in a step after the rate determining step."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Z is an intermediate."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "The fraction of molecules of Z that have very high energies is zero."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "The activation energy for Z to react is very high."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0075",
+      "chapterId": "ch03",
+      "questionHtml": "The gas phase reaction of nitrogen dioxide and carbon monoxide was found by experiment to be second - order with respect to NO<sub>2</sub> , and zeroth - order with respect to CO below 25°C. NO<sub>2</sub><sup>+</sup> CO → NO<sup>+</sup> CO<sub>2</sub> Which one of the following mechani sms is consistent with the observed reaction order?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "NO<sub>2</sub><sup>+</sup> 2CO → N<sup>+</sup> 2CO 2 fast N<sup>+</sup> NO 2 → 2NO slow"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "NO<sub>2</sub><sup>+</sup> 2CO → N<sup>+</sup> 2CO 2 slow N<sup>+</sup> NO 2 → 2NO fast"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "NO<sub>2</sub><sup>+</sup> NO 2 → NO<sub>3</sub><sup>+</sup> NO fast NO<sub>3</sub><sup>+</sup> CO → NO<sub>2</sub><sup>+</sup> CO 2 slow"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "NO<sub>2</sub><sup>+</sup> NO 2 → NO<sub>3</sub><sup>+</sup> NO slow NO<sub>3</sub><sup>+</sup> CO → NO<sub>2</sub><sup>+</sup> CO 2 fast"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0076",
+      "chapterId": "ch03",
+      "questionHtml": "Which of the following statements is false?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "A catalyst increases the rate of the forward reaction, but does not alter the reverse rate."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "A catalyst alters the mechanism of reaction."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "A catalyst alters the activation energy."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "A catalyst may be altered in the reaction, but is always regenerated."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "A catalyst increases the rate of reaction, but is not consumed."
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0077",
+      "chapterId": "ch03",
+      "questionHtml": "Complete the following statement: A catalyst",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "increases the activation energy."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "alters the reaction mechanism."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "increases the average kinetic energy of the reactants."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "increases the concentration of reactants."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "increases the collision frequency of reactant molecules."
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0078",
+      "chapterId": "ch03",
+      "questionHtml": "With respect to the figure below, which choice correctly identifies all the numbered positions?",
+      "image": "images/chem_ch03_0078.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "1: catalyst, 2: intermediate, 3: activated complex, 4: product"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1: reactants, 2: activated complex, 3: intermediate, 4: product"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1: reactants, 2: activated complex, 3: catalyst, 4: product"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1: reactants, 2: intermediate, 3: activated complex, 4: product"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1: reactants, 2: intermediate, 3: activated complex, 4: catalyst"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0079",
+      "chapterId": "ch03",
+      "questionHtml": "The activation energy of a certain uncatalyzed reaction is 64 kJ/mol . In the presence of a catalyst, the E a is 55 kJ/mol. How many times faster is the catalyzed than the uncatalyzed reaction at 400°C? Assume that the frequency factor remains the same.",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "5.0 times"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.16 times"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "15 times"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "2.0 times"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "0.2 times"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0080",
+      "chapterId": "ch03",
+      "questionHtml": "Nitrous oxide (N<sub>2</sub>O) decomposes at 600°C according to the balanced equation<br>2N<sub>2</sub>O(g) → 2N<sub>2</sub>(g) + O<sub>2</sub>(g)<br>A reaction mechanism involving three steps is shown below. ",
+      "image": "images/chem_ch03_0080.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Cl"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Cl<sub>2</sub>"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "ClO"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "N<sub>2</sub>O"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "ClO and Cl"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0081",
+      "chapterId": "ch03",
+      "questionHtml": "Peroxodisulfate ion can oxidize iodide ions to iodine according to the balanced equation ",
+      "image": "images/chem_ch03_0081.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Fe"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "I"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "S<sub>2</sub> O<sub>8</sub>"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "Fe"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "SO<sub>4</sub>"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0082",
+      "chapterId": "ch03",
+      "questionHtml": "In which of the forms listed below would 0.5 g aluminum reac t the fastest with gaseous chlorine at 25°C?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.5 g aluminum in one piece"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.5 g aluminum divided into 10 pieces"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.5 g aluminum divided into 100 pieces"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "0.5 g aluminum divided into 1,000 pieces"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "All the choices will react at the same rate s ince the temperature is the same."
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0083",
+      "chapterId": "ch03",
+      "questionHtml": "For the reaction whose rate law is rate = k[X], a plot of which of the following is a straight line?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "[X] versus time"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "ln [X] versus time"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "1/[X] versus time Page 260"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "[X] versus 1/time"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "ln [X] versus 1/time"
+        }
+      ],
+      "answerIndex": 1,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0084",
+      "chapterId": "ch03",
+      "questionHtml": "For the reaction represented below, the experimental rate law is given by rate = k ",
+      "image": "images/chem_ch03_0084.webp",
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "Both the reaction rate and k would increase."
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "Bo th the reaction rate and k would decrease."
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "Both the reaction rate and k would remain the same."
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "The reaction rate would increase but k would remain the same."
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "The reaction rate would decrease but k would remain the same."
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0085",
+      "chapterId": "ch03",
+      "questionHtml": "At a particular temperature the first-order gas-phase reaction 2N<sub>2</sub>O<sub>5</sub> → 2N<sub>2</sub>O<sub>4</sub> + O<sub>2</sub> has a half-life for the disappearance of dinitrogen pentoxide of 3240 s. If 1.00 atm of N<sub>2</sub>O<sub>5</sub> is introduced into an evacuated 5.00 L flask, what will be the total pressure of the gases in the flask after 1.50 hours?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.685 atm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "1.00 atm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.315 atm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.68 atm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "1.34 atm"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0086",
+      "chapterId": "ch03",
+      "questionHtml": "At a particular temperature the first-order gas-phase reaction N<sub>2</sub>O<sub>5</sub> → 2NO<sub>2</sub> + ½O<sub>2</sub> has a half-life for the disappearance of dinitrogen pentoxide of 5130 s. Suppose 0.450 atm of N<sub>2</sub>O<sub>5</sub> is introduced into an evacuated 2.00 L flask. What will be the total gas pressure inside the flask after 3.00 hours?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "0.969 atm"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "0.105 atm"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "0.795 atm"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "1.14 atm"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "0.864 atm"
+        }
+      ],
+      "answerIndex": 0,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0087",
+      "chapterId": "ch03",
+      "questionHtml": "When acetaldehyde at a pressure of 364 mmHg is introduced into an evacuated 500. mL flask at 518°C, the half-life for the second-order decomposition process, CH<sub>3</sub>CHO → CH<sub>4</sub> + CO is 410. s. What will the total pressure in the flask be after 1.00 hour?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "327 mmHg"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "654 mmHg"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "37 mmHg"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "691 mmHg"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "728 mmHg"
+        }
+      ],
+      "answerIndex": 3,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0088",
+      "chapterId": "ch03",
+      "questionHtml": "The first-order decomposition of SO<sub>2</sub>Cl<sub>2</sub> to sulfur dioxide gas and chlorine gas at 320°C has a half-life of 8.75 hr. If one begins with 600. mmHg of pure SO<sub>2</sub>Cl<sub>2</sub> in a 5.00-L flask at 320°C, how long does it take for the total pressure in the flask to rise to 1.000 atm?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "6.45 hr"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "11.1 hr"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "3.91 hr"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "20.3 hr"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "6.91 hr"
+        }
+      ],
+      "answerIndex": 2,
+      "explanationHtml": ""
+    },
+    {
+      "id": "chem_ch03_0089",
+      "chapterId": "ch03",
+      "questionHtml": "The first-order decomposition of phosphene to phosphorus and hydrogen 4PH<sub>3</sub>(g) → P<sub>4</sub>(g) + 6H<sub>2</sub>(g) has a half-life of 35.0 s at 680°C. Starting with 520 mmHg of pure phosphene in an 8.00-L flask at 680°C, how long will it take for the total pressure in the flask to rise to 1.000 atm?",
+      "image": null,
+      "options": [
+        {
+          "origIdx": 0,
+          "textHtml": "628 s"
+        },
+        {
+          "origIdx": 1,
+          "textHtml": "33.4 s"
+        },
+        {
+          "origIdx": 2,
+          "textHtml": "51.2 s"
+        },
+        {
+          "origIdx": 3,
+          "textHtml": "111 s"
+        },
+        {
+          "origIdx": 4,
+          "textHtml": "48.3 s"
+        }
+      ],
+      "answerIndex": 4,
+      "explanationHtml": ""
+    }
+  ]
+}
