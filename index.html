@@ -3467,6 +3467,8 @@
         container.setPointerCapture(e.pointerId);
         this.pushUndoSnapshot();
         this.isDrawing = true;
+        // 👇 형광펜용: 그리기 직전 캔버스 화면을 임시 저장
+        this._strokeBase = this.ctx.getImageData(0, 0, this.canvas.width, this.canvas.height);
 
         const { x, y } = this.getPoint(e);
         const ctx = this.ctx;
@@ -3495,13 +3497,22 @@
         if (!this.isDrawing) return;
         e.preventDefault();
         const { x, y } = this.getPoint(e);
-        this.ctx.lineTo(x, y);
-        this.ctx.stroke();
-      };
 
+        if (this.tool === "highlighter" && this._strokeBase) {
+          // 겹침 방지: 직전 깨끗한 화면으로 되돌린 뒤, 선 전체를 딱 1번만 그리기
+          this.ctx.putImageData(this._strokeBase, 0, 0);
+          this.ctx.lineTo(x, y);
+          this.ctx.stroke();
+        } else {
+          this.ctx.lineTo(x, y);
+          this.ctx.stroke();
+        }
+      };
+          
       const finishStroke = () => {
         if (!this.isDrawing) return;
         this.isDrawing = false;
+        this._strokeBase = null; // 👈 이 줄 추가
         this.ctx.closePath();
         this.scheduleSave();
       };
