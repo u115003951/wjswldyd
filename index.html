@@ -3331,9 +3331,9 @@
 
         // 2) 透明畫布鋪滿整個 app-root (左右空白處都能畫！)
         const canvas = document.createElement("canvas");
-        canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-10";
+        canvas.className = "note-overlay-canvas absolute inset-0 w-full h-full z-20 pointer-events-none"; // ① z-10 → z-20 pointer-events-none 추가
         canvas.style.opacity = this.visible ? "1" : "0";
-        canvas.style.pointerEvents = this.visible ? "auto" : "none";
+        canvas.style.pointerEvents = "none"; // ② 항상 "none"으로 고정!
         canvas.style.touchAction = this.allowTouchDraw ? "none" : "pan-y";
         container.appendChild(canvas);
   
@@ -3448,17 +3448,23 @@
       this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     },
 
-    bindEvents() {
-      const canvas = this.canvas;
-      if (!canvas) return;
+        bindEvents() {
+      const container = this.canvas?.parentElement;
+      if (!container) return;
 
-      canvas.onpointerdown = (e) => {
+      container.onpointerdown = (e) => {
         if (!this.visible) return;
+
+        // 버튼, 링크, 입력창, 필기 툴바 위를 누른 거면 그리지 않고 정상 클릭되게 통과!
+        if (e.target.closest("button, a, input, select, textarea, .note-overlay-toolbar")) {
+          return;
+        }
+
         const isPen = e.pointerType === "pen";
         if (!isPen && !this.allowTouchDraw) return;
 
         e.preventDefault();
-        canvas.setPointerCapture(e.pointerId);
+        container.setPointerCapture(e.pointerId);
         this.pushUndoSnapshot();
         this.isDrawing = true;
 
@@ -3485,7 +3491,7 @@
         }
       };
 
-      canvas.onpointermove = (e) => {
+      container.onpointermove = (e) => {
         if (!this.isDrawing) return;
         e.preventDefault();
         const { x, y } = this.getPoint(e);
@@ -3500,9 +3506,10 @@
         this.scheduleSave();
       };
 
-      canvas.onpointerup = finishStroke;
-      canvas.onpointercancel = finishStroke;
+      container.onpointerup = finishStroke;
+      container.onpointercancel = finishStroke;
     },
+
 
     renderToolbar() {
       const tb = document.querySelector(".note-overlay-toolbar");
@@ -3656,7 +3663,7 @@
       this.visible = state;
       if (this.canvas) {
         this.canvas.style.opacity = this.visible ? "1" : "0";
-        this.canvas.style.pointerEvents = this.visible ? "auto" : "none";
+        this.canvas.style.pointerEvents = "none";
       }
       this.renderToolbar();
     },
