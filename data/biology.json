@@ -1,7 +1,7 @@
 {
   "subject": "biology",
   "subjectName": "生物題庫",
-  "updatedAt": "2026-11-27T12:04:56.312Z",
+  "updatedAt": "2026-12-21T18:35:43.762Z",
   "chapters": [
     {
       "id": "ch01",
@@ -48,7 +48,7 @@
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "was the first theor y to refute the ideas of special creation"
+          "textHtml": "was the first theory to refute the ideas of special creation"
         },
         {
           "origIdx": 1,
@@ -252,7 +252,7 @@
       "id": "bio_ch01_0009",
       "chapterId": "ch01",
       "questionHtml": "If x indicates the fossils of two closely related species, neither of which is extinct, then their remains may be found in how many of these strata?",
-      "image": null,
+      "image": "images/bio_ch01_0009.webp",
       "options": [
         {
           "origIdx": 0,
@@ -304,7 +304,7 @@
       "id": "bio_ch01_0011",
       "chapterId": "ch01",
       "questionHtml": "Which pair of scientists below would probably have agreed with the process that is depicted by this tree?",
-      "image": null,
+      "image": "images/bio_ch01_0011.webp",
       "options": [
         {
           "origIdx": 0,
@@ -589,7 +589,7 @@
     {
       "id": "bio_ch01_0022",
       "chapterId": "ch01",
-      "questionHtml": "Which of the following statements describe ev olution ?",
+      "questionHtml": "Which of the following statements describe evolution?",
       "image": null,
       "options": [
         {
@@ -606,7 +606,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "Quick changes occur in an individual's phenotype. Bloom's Tax onomy: Knowledge/Comprehension"
+          "textHtml": "Quick changes occur in an individual's phenotype."
         }
       ],
       "answerIndex": 0,
@@ -1318,7 +1318,7 @@
       "id": "bio_ch01_0050",
       "chapterId": "ch01",
       "questionHtml": "Which of the five species, labeled V - Z, is the common ancestor of the fewest number of species?",
-      "image": null,
+      "image": "images/bio_ch01_0050.webp",
       "options": [
         {
           "origIdx": 0,
@@ -1344,7 +1344,7 @@
       "id": "bio_ch01_0051",
       "chapterId": "ch01",
       "questionHtml": "Evolutionary trees such as this are properly understood by scientists to be ________.",
-      "image": null,
+      "image": "images/bio_ch01_0051.webp",
       "options": [
         {
           "origIdx": 0,
@@ -1369,7 +1369,7 @@
     {
       "id": "bio_ch01_0052",
       "chapterId": "ch01",
-      "questionHtml": "About thirteen different species of finches inhabit the Galápagos Islands today, all descendants of a common ancestor from the South American mainland that arrived a few million years ago. Genetically, there are four distinct lineages, but the thirteen species are currently classified among three genera. T he first lineage to diverge from the ancestral lineage was the warbler finch (genus Certhidea ). Next to diverge was the vegetarian finch (genus Camarhynchus ), followed by five tree finch species (also in genus Camarhynchus ) and six ground finch species (ge nus Geospiza ). If the six ground finch species have evolved most recently, then which of these is the most logical prediction?",
+      "questionHtml": "About thirteen different species of finches inhabit the Galápagos Islands today, all descendants of a common ancestor from the South American mainland that arrived a few million years ago. Genetically, there are four distinct lineages, but the thirteen species are currently classified among three genera. The first lineage to diverge from the ancestral lineage was the warbler finch (genus Certhidea). Next to diverge was the vegetarian finch (genus Camarhynchus), followed by five tree finch species (also in genus Camarhynchus) and six ground finch species (genus Geospiza). If the six ground finch species have evolved most recently, then which of these is the most logical prediction?",
       "image": null,
       "options": [
         {
@@ -1386,7 +1386,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "The chances of hybridization between two ground finch species should be less than the chances of hybridization between two tree finch species. The questions below refer to the following evolutionary tree, in which the horizontal axis represents time (present time is on the far right) and the vertical axis represents morphological change."
+          "textHtml": "The chances of hybridization between two ground finch species should be less than the chances of hybridization between two tree finch species."
         }
       ],
       "answerIndex": 1,
@@ -1422,7 +1422,7 @@
       "id": "bio_ch01_0054",
       "chapterId": "ch01",
       "questionHtml": "Which of these is the extant (that is, living) species most closely related to species X?",
-      "image": null,
+      "image": "images/bio_ch01_0054.webp",
       "options": [
         {
           "origIdx": 0,
@@ -1525,7 +1525,7 @@
     {
       "id": "bio_ch01_0058",
       "chapterId": "ch01",
-      "questionHtml": "Within six months of effectively using methicillin to treat S.aureus infections in a community, all new S.aureus infections were caused by MRSA. How can this best be explained?",
+      "questionHtml": "Within six months of effectively using methicillin to treat S. aureus infections in a community, all new S. aureus infections were caused by MRSA. How can this best be explained?",
       "image": null,
       "options": [
         {
@@ -1534,15 +1534,15 @@
         },
         {
           "origIdx": 1,
-          "textHtml": "In response t o the drug, S.aureus began making drug - resistant versions of the protein targeted by the drug."
+          "textHtml": "In response to the drug, S. aureus began making drug-resistant versions of the protein targeted by the drug."
         },
         {
           "origIdx": 2,
-          "textHtml": "Some drug - resistant bacteria were present at the start of treatment, and natural selection increased their frequency."
+          "textHtml": "Some drug-resistant bacteria were present at the start of treatment, and natural selection increased their frequency."
         },
         {
           "origIdx": 3,
-          "textHtml": "S.aureus evolved to resist vaccines ."
+          "textHtml": "S. aureus evolved to resist vaccines."
         }
       ],
       "answerIndex": 2,
@@ -1681,7 +1681,7 @@
     {
       "id": "bio_ch02_0004",
       "chapterId": "ch02",
-      "questionHtml": "Which of the follow ing mechanisms is in the correct sequence of steps (I - IV as listed below) that takes place during the formation of de - etiolation (greening) response proteins in plants? I. Detection of light signal II. Activation of phytochrome III. Activation of specific protein kinase1 IV. Formation of de - etiolation response protein",
+      "questionHtml": "Which of the following mechanisms is in the correct sequence of steps (I-IV as listed below) that takes place during the formation of de-etiolation (greening) response proteins in plants?\nI. Detection of light signal\nII. Activation of phytochrome\nIII. Activation of specific protein kinase\nIV. Formation of de-etiolation response protein",
       "image": null,
       "options": [
         {
@@ -2028,7 +2028,7 @@
         },
         {
           "origIdx": 1,
-          "textHtml": "Auxin - activated proton pumps lower the pH of the cell wall, which breaks bonds an d makes the walls more flexible."
+          "textHtml": "Auxin-activated proton pumps lower the pH of the cell wall, which breaks bonds and makes the walls more flexible."
         },
         {
           "origIdx": 2,
@@ -2036,7 +2036,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "Auxins activate aquaporins that increase turgor pressure in the cells. Sec tion: 39.2"
+          "textHtml": "Auxins activate aquaporins that increase turgor pressure in the cells."
         }
       ],
       "answerIndex": 1,
@@ -2071,12 +2071,12 @@
     {
       "id": "bio_ch02_0019",
       "chapterId": "ch02",
-      "questionHtml": "An eccentric millionaire botanist has offered a $25,000 scholarship to anyone who can successfully get a plant to grow through a vertical maze in complete darkness. The maze is not in a box; the maze is simply drawn on th e wall, and the contestants must get their plant to grow in a pattern that matches the path through the maze. You need the money and feel confident that you can accomplish this task. Which of the following techniques will help you succeed?",
+      "questionHtml": "An eccentric millionaire botanist has offered a $25,000 scholarship to anyone who can successfully get a plant to grow through a vertical maze in complete darkness. The maze is not in a box; the maze is simply drawn on the wall, and the contestants must get their plant to grow in a pattern that matches the path through the maze. You need the money and feel confident that you can accomplish this task. Which of the following techniques will help you succeed?",
       "image": null,
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "Apply auxin d irectly to the shoot tip on the side to which you want the tip to bend."
+          "textHtml": "Apply auxin directly to the shoot tip on the side to which you want the tip to bend."
         },
         {
           "origIdx": 1,
@@ -2084,7 +2084,7 @@
         },
         {
           "origIdx": 2,
-          "textHtml": "Inject compounds that block auxin receptors into the part o f the stem opposite from the direction you want the stem to bend."
+          "textHtml": "Inject compounds that block auxin receptors into the part of the stem opposite from the direction you want the stem to bend."
         },
         {
           "origIdx": 3,
@@ -2218,7 +2218,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "Abscisic acid "
+          "textHtml": "Abscisic acid"
         }
       ],
       "answerIndex": 3,
@@ -2227,7 +2227,7 @@
     {
       "id": "bio_ch02_0025",
       "chapterId": "ch02",
-      "questionHtml": "A population of plants experiences several years of severe drought. Much of the population dies due to lack of water, but a few individuals survive. You set out to discover the physiological basis for thei r adaptation to such an extreme environmental change. You hypothesize that the survivors have the ability to synthesize higher levels of ________ than their siblings do.",
+      "questionHtml": "A population of plants experiences several years of severe drought. Much of the population dies due to lack of water, but a few individuals survive. You set out to discover the physiological basis for their adaptation to such an extreme environmental change. You hypothesize that the survivors have the ability to synthesize higher levels of ________ than their siblings do.",
       "image": null,
       "options": [
         {
@@ -2383,7 +2383,7 @@
     {
       "id": "bio_ch02_0031",
       "chapterId": "ch02",
-      "questionHtml": "Mammalian eyes sense light because the photoreceptor cells have molecules called opsins, which change structure when exposed to light. Which of the following plant molecules wo uld be analogous to mammalian opsins in their light - sensing ability?",
+      "questionHtml": "Mammalian eyes sense light because the photoreceptor cells have molecules called opsins, which change structure when exposed to light. Which of the following plant molecules would be analogous to mammalian opsins in their light-sensing ability?",
       "image": null,
       "options": [
         {
@@ -2392,11 +2392,11 @@
         },
         {
           "origIdx": 1,
-          "textHtml": "auxin and P fr"
+          "textHtml": "auxin and Pfr"
         },
         {
           "origIdx": 2,
-          "textHtml": "P fr and phytochrome"
+          "textHtml": "Pfr and phytochrome"
         },
         {
           "origIdx": 3,
@@ -2409,7 +2409,7 @@
     {
       "id": "bio_ch02_0032",
       "chapterId": "ch02",
-      "questionHtml": "Seed packets give a recommended planting depth for the enclosed seeds. The most likely reason some seeds are to be covered with only 1/4 inch of soil is that the ________.",
+      "questionHtml": "Seed packets give a recommended planting depth for the enclosed seeds. The most likely reason some seeds are to be covered with only 1/4 inch of soil is that the",
       "image": null,
       "options": [
         {
@@ -2422,7 +2422,7 @@
         },
         {
           "origIdx": 2,
-          "textHtml": "seeds require a h igher temperature to germinate"
+          "textHtml": "seeds require a higher temperature to germinate"
         },
         {
           "origIdx": 3,
@@ -2778,22 +2778,22 @@
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "avirulence response"
+          "textHtml": "minimize water loss by evaporation from the cut surface"
         },
         {
           "origIdx": 1,
-          "textHtml": "hypersensitive response"
+          "textHtml": "improve the appearance of the cut surface"
         },
         {
           "origIdx": 2,
-          "textHtml": "resistance response"
+          "textHtml": "stimulate growth of the cork cambium to \"heal\" the wound"
         },
         {
           "origIdx": 3,
-          "textHtml": "virulence response"
+          "textHtml": "block entry of pathogens through the wound"
         }
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "explanationHtml": ""
     },
     {
@@ -3454,19 +3454,19 @@
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "little space between the membranes of adjacent cells"
+          "textHtml": "connective tissue"
         },
         {
           "origIdx": 1,
-          "textHtml": "the ability to transmit electrochemical impulses"
+          "textHtml": "smooth muscle cells"
         },
         {
           "origIdx": 2,
-          "textHtml": "the ability to shorten upon stimulation"
+          "textHtml": "neural tissue"
         },
         {
           "origIdx": 3,
-          "textHtml": "relatively few cells and a large amount of extracellular matrix"
+          "textHtml": "epithelial tissue"
         }
       ],
       "answerIndex": 3,
@@ -3518,7 +3518,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "a voltage change must occur Bloom 's Taxonomy: Application/Analysis"
+          "textHtml": "a voltage change must occur"
         }
       ],
       "answerIndex": 0,
@@ -3674,7 +3674,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "skeletal muscle Bloom's Taxo nomy: Application/Analysis"
+          "textHtml": "skeletal muscle"
         }
       ],
       "answerIndex": 1,
@@ -3761,7 +3761,7 @@
     {
       "id": "bio_ch03_0023",
       "chapterId": "ch03",
-      "questionHtml": "Which organ system is responsible for prot",
+      "questionHtml": "Which organ system is responsible for protection against injury, infection, and dehydration?",
       "image": null,
       "options": [
         {
@@ -3787,7 +3787,7 @@
     {
       "id": "bio_ch03_0024",
       "chapterId": "ch03",
-      "questionHtml": "Which of the following is a true statement ab",
+      "questionHtml": "Which of the following is a true statement about body size and physiology?",
       "image": null,
       "options": [
         {
@@ -3796,7 +3796,7 @@
         },
         {
           "origIdx": 1,
-          "textHtml": "The rate at which an animal uses nutrients and produces waste products is independent volume."
+          "textHtml": "The rate at which an animal uses nutrients and produces waste products is independent of its volume."
         },
         {
           "origIdx": 2,
@@ -3804,7 +3804,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "The wastes produced by an animal double as its volume doubles and triples."
+          "textHtml": "The wastes produced by an animal double as its volume doubles and triple as its surface area triples."
         }
       ],
       "answerIndex": 2,
@@ -3813,20 +3813,20 @@
     {
       "id": "bio_ch03_0025",
       "chapterId": "ch03",
-      "questionHtml": "An elephant and a mouse are running in full sunlight, and both overheat by the same amount above their normal body temperatures. When they move into will cool down faster?",
+      "questionHtml": "An elephant and a mouse are running in full sunlight, and both overheat by the same amount above their normal body temperatures. When they move into the shade and rest, which animal will cool down faster?",
       "image": null,
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "The elephant will because it has the higher surface"
+          "textHtml": "The elephant will because it has the higher surface-area-to-volume ratio."
         },
         {
           "origIdx": 1,
-          "textHtml": "The elephant will because it has the lower surface"
+          "textHtml": "The elephant will because it has the lower surface-area-to-volume ratio."
         },
         {
           "origIdx": 2,
-          "textHtml": "The mouse will because it has the higher sur"
+          "textHtml": "The mouse will because it has the higher surface-area-to-volume ratio."
         },
         {
           "origIdx": 3,
@@ -3839,7 +3839,7 @@
     {
       "id": "bio_ch03_0026",
       "chapterId": "ch03",
-      "questionHtml": "You have a cube of modeling clay in your hands. Which of the following changes shape of this cube of clay will decrease its surface area relative to its volume?",
+      "questionHtml": "You have a cube of modeling clay in your hands. Which of the following changes to the shape of this cube of clay will decrease its surface area relative to its volume?",
       "image": null,
       "options": [
         {
@@ -3856,7 +3856,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "Stretch the cube into a long, shoebox shape. ection against injury, infection, and dehydration? out body size and physiology? of its triple as its surface area the shade and rest, which animal - area - to - volume ratio. - area - to - volume ratio. face - area - to - volume ratio. to the"
+          "textHtml": "Stretch the cube into a long, shoebox shape."
         }
       ],
       "answerIndex": 2,
@@ -4047,7 +4047,7 @@
     {
       "id": "bio_ch03_0034",
       "chapterId": "ch03",
-      "questionHtml": "What would be an advantage for an animal that conforms to a changing environmental condition, s uch as temperature?",
+      "questionHtml": "What would be an advantage for an animal that conforms to a changing environmental condition, such as temperature?",
       "image": null,
       "options": [
         {
@@ -4060,7 +4060,7 @@
         },
         {
           "origIdx": 2,
-          "textHtml": "The animal would spen d more time looking for food."
+          "textHtml": "The animal would spend more time looking for food."
         },
         {
           "origIdx": 3,
@@ -4593,7 +4593,7 @@
     {
       "id": "bio_ch03_0055",
       "chapterId": "ch03",
-      "questionHtml": "Independent of whether an organi sm is an endotherm or ectoderm, the least reliable indicator of an animal's metabolic rate is the amount of ________.",
+      "questionHtml": "Independent of whether an organism is an endotherm or ectoderm, the least reliable indicator of an animal's metabolic rate is the amount of ________.",
       "image": null,
       "options": [
         {
@@ -4610,7 +4610,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "water consumed in one day Bl oom's Taxonomy: Application/Analysis"
+          "textHtml": "water consumed in one day"
         }
       ],
       "answerIndex": 3,
@@ -4723,7 +4723,7 @@
     {
       "id": "bio_ch03_0060",
       "chapterId": "ch03",
-      "questionHtml": "Hummingbirds are small birds that require a regular food supply. When hummingbirds are faced with a situation that decreases t heir food supply, such as a storm, which of the following adaptations would be most useful for the bird to survive such an unpredictable and short - term absence of food resources?",
+      "questionHtml": "Hummingbirds are small birds that require a regular food supply. When hummingbirds are faced with a situation that decreases their food supply, such as a storm, which of the following adaptations would be most useful for the bird to survive such an unpredictable and short-term absence of food resources?",
       "image": null,
       "options": [
         {
@@ -4740,7 +4740,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "burrowing into soil Bloom 's Taxonomy: Application/Analysis"
+          "textHtml": "burrowing into soil"
         }
       ],
       "answerIndex": 1,
@@ -4910,28 +4910,28 @@
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "marine jelly (an invertebrate)"
+          "textHtml": "You know from its high and stable body temperature that it must be an endotherm."
         },
         {
           "origIdx": 1,
-          "textHtml": "snake in a temperate forest"
+          "textHtml": "You subject this reptile to various temperatures in the lab and find that its body temperature and metabolic rate change with the ambient temperature. You conclude that it is an ectotherm."
         },
         {
           "origIdx": 2,
-          "textHtml": "desert insect"
+          "textHtml": "You note that its environment has a high and stable temperature. Because its body temperature matches the environmental temperature, you conclude that it is an ectotherm."
         },
         {
           "origIdx": 3,
-          "textHtml": "desert bird"
+          "textHtml": "You measure the metabolic rate of the reptile, and because it is higher than that of a related species that lives in temperate forests, you conclude that this reptile is an endotherm and its relative is an ectotherm."
         }
       ],
-      "answerIndex": 3,
+      "answerIndex": 1,
       "explanationHtml": ""
     },
     {
       "id": "bio_ch03_0068",
       "chapterId": "ch03",
-      "questionHtml": "Which of the following animals uses the largest percentage of its energy budget for\nhomeostatic regulation?",
+      "questionHtml": "Which of the following animals uses the largest percentage of its energy budget for homeostatic regulation?",
       "image": null,
       "options": [
         {
@@ -4951,7 +4951,7 @@
           "textHtml": "desert bird"
         }
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "explanationHtml": ""
     },
     {
@@ -5252,15 +5252,15 @@
         },
         {
           "origIdx": 1,
-          "textHtml": "are foun d on the surface of cancer cells and stimulate abnormal cell division"
+          "textHtml": "are found on the surface of cancer cells and stimulate abnormal cell division"
         },
         {
           "origIdx": 2,
-          "textHtml": "bind to cell - surface receptors and stimulate growth and development of target cells"
+          "textHtml": "bind to cell-surface receptors and stimulate growth and development of target cells"
         },
         {
           "origIdx": 3,
-          "textHtml": "convey messages between nerve cells Sectio n: 45.1"
+          "textHtml": "convey messages between nerve cells"
         }
       ],
       "answerIndex": 2,
@@ -5321,7 +5321,7 @@
     {
       "id": "bio_ch04_0015",
       "chapterId": "ch04",
-      "questionHtml": "If a portion of the pancreas is surgically removed from a rat and the rat subsequently loses its appetite, one explanat ion is that the removed portion contains cells that secrete a chemical signal that somehow stimulates appetite. Given this scenario, what type of chemical signaling is occurring?",
+      "questionHtml": "If a portion of the pancreas is surgically removed from a rat and the rat subsequently loses its appetite, one explanation is that the removed portion contains cells that secrete a chemical signal that somehow stimulates appetite. Given this scenario, what type of chemical signaling is occurring?",
       "image": null,
       "options": [
         {
@@ -5338,7 +5338,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "neuroendocrine Bloom's T axonomy: Application/Analysis"
+          "textHtml": "neuroendocrine"
         }
       ],
       "answerIndex": 2,
@@ -5494,7 +5494,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "steroid hormones pass through the l ipid bilayer"
+          "textHtml": "steroid hormones pass through the lipid bilayer"
         }
       ],
       "answerIndex": 0,
@@ -5867,12 +5867,12 @@
     {
       "id": "bio_ch04_0036",
       "chapterId": "ch04",
-      "questionHtml": "A product of the anterior pituitary gla nd that causes color changes in its target cells is ________.",
+      "questionHtml": "A product of the anterior pituitary gland that causes color changes in its target cells is ________.",
       "image": null,
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "follicle - stimulating hormone (FSH)"
+          "textHtml": "follicle-stimulating hormone (FSH)"
         },
         {
           "origIdx": 1,
@@ -5880,11 +5880,11 @@
         },
         {
           "origIdx": 2,
-          "textHtml": "thyroid - stimulating hormone (TSH)"
+          "textHtml": "thyroid-stimulating hormone (TSH)"
         },
         {
           "origIdx": 3,
-          "textHtml": "melanocyte - stimulating hormone (MSH)"
+          "textHtml": "melanocyte-stimulating hormone (MSH)"
         }
       ],
       "answerIndex": 3,
@@ -5906,11 +5906,11 @@
         },
         {
           "origIdx": 2,
-          "textHtml": "follicle - stimulating hormone and luteinizing hormone"
+          "textHtml": "follicle-stimulating hormone and luteinizing hormone"
         },
         {
           "origIdx": 3,
-          "textHtml": "lutein izing hormone and oxytocin"
+          "textHtml": "luteinizing hormone and oxytocin"
         }
       ],
       "answerIndex": 1,
@@ -5928,7 +5928,7 @@
         },
         {
           "origIdx": 1,
-          "textHtml": "adenohypophy sis; posterior pituitary"
+          "textHtml": "adenohypophysis; posterior pituitary"
         },
         {
           "origIdx": 2,
@@ -5971,24 +5971,24 @@
     {
       "id": "bio_ch04_0040",
       "chapterId": "ch04",
-      "questionHtml": "Which of the following is the most likely ex planation for hypothyroidism in a patient whose iodine level is normal?",
+      "questionHtml": "Which of the following is the most likely explanation for hypothyroidism in a patient whose iodine level is normal?",
       "image": null,
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "greater production of T 3 than of T 4"
+          "textHtml": "greater production of T3 than of T4"
         },
         {
           "origIdx": 1,
-          "textHtml": "hyposecretion of thyroid - stimulating hormone (TSH)"
+          "textHtml": "hyposecretion of thyroid-stimulating hormone (TSH)"
         },
         {
           "origIdx": 2,
-          "textHtml": "hypersecretion of thyrotropin - releasing hormone (TRH)"
+          "textHtml": "hypersecretion of thyrotropin-releasing hormone (TRH)"
         },
         {
           "origIdx": 3,
-          "textHtml": "a decrease in the thyroid secre tion of calcitonin"
+          "textHtml": "a decrease in the thyroid secretion of calcitonin"
         }
       ],
       "answerIndex": 1,
@@ -6127,7 +6127,7 @@
     {
       "id": "bio_ch04_0046",
       "chapterId": "ch04",
-      "questionHtml": "If the adrenal cortex were surgically removed, an increase in the plasma levels of ________ wo uld likely be observed.",
+      "questionHtml": "If the adrenal cortex were surgically removed, an increase in the plasma levels of ________ would likely be observed.",
       "image": null,
       "options": [
         {
@@ -6222,7 +6222,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "posterior pituitary gland during the day Bloom's Taxonom y: Knowledge/Comprehension"
+          "textHtml": "posterior pituitary gland during the day"
         }
       ],
       "answerIndex": 1,
@@ -6257,7 +6257,7 @@
     {
       "id": "bio_ch04_0051",
       "chapterId": "ch04",
-      "questionHtml": "Following a stressful stimulus, the fight - or - flight response will cause ________.",
+      "questionHtml": "Following a stressful stimulus, the fight-or-flight response will cause ________.",
       "image": null,
       "options": [
         {
@@ -6270,7 +6270,7 @@
         },
         {
           "origIdx": 2,
-          "textHtml": "an increase release of thyr oid hormones"
+          "textHtml": "an increased release of thyroid hormones"
         },
         {
           "origIdx": 3,
@@ -6283,7 +6283,7 @@
     {
       "id": "bio_ch04_0052",
       "chapterId": "ch04",
-      "questionHtml": "Use the figure to answer the following question. Group 1 Group 2 Daily injections of progesterone (milligrams) 0.25 20 Per centage of rats that carried fetus to birth 0 100 In an experiment, rats' ovaries were removed immediately after impregnation, and then the rats were divided into two groups. Treatments and results are summarized in the table. The results most likely o ccurred because progesterone exerts an effect on the ________.",
+      "questionHtml": "Use the table to answer the following question.\n\n| | Group 1 | Group 2 |\n|---|---|---|\n| Daily injections of progesterone (mg) | 0.25 | 20 |\n| Percentage of rats that carried fetus to birth | 0 | 100 |\n\nIn an experiment, rats' ovaries were removed immediately after impregnation, and then the rats were divided into two groups. Treatments and results are summarized in the table. The results most likely occurred because progesterone exerts an effect on the ________.",
       "image": "images/bio_ch04_0052.webp",
       "options": [
         {
@@ -6309,8 +6309,8 @@
     {
       "id": "bio_ch04_0053",
       "chapterId": "ch04",
-      "questionHtml": "Use the bar graph to answer the following question. People who suffer from chronic fatigue syndrome (CFS) experience ongoing, debilitating fatigue. In one study, cortisol levels in the saliva during the first hour after waking were measured and compared betwee n CFS patients and people without CFS (controls). The data is summarized in the graph. What can you infer from the data?",
-      "image": null,
+      "questionHtml": "Use the bar graph to answer the following question. People who suffer from chronic fatigue syndrome (CFS) experience ongoing, debilitating fatigue. In one study, cortisol levels in the saliva during the first hour after waking were measured and compared between CFS patients and people without CFS (controls). The data is summarized in the graph. What can you infer from the data?",
+      "image": "images/bio_ch04_0053.webp",
       "options": [
         {
           "origIdx": 0,
@@ -6326,7 +6326,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "CFS patients are generally more relaxed as demonstrated by their decreased stress response. Bloom's Tax onomy: Application/Analysis"
+          "textHtml": "CFS patients are generally more relaxed as demonstrated by their decreased stress response."
         }
       ],
       "answerIndex": 2,
@@ -6396,7 +6396,7 @@
         },
         {
           "origIdx": 1,
-          "textHtml": "elevated epi nephrine concentrations deplete all of the available glucose in the body"
+          "textHtml": "elevated epinephrine concentrations deplete all of the available glucose in the body"
         },
         {
           "origIdx": 2,
@@ -6404,7 +6404,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "their blood glucose is not being regulated appropriately Sect ion: 45.3"
+          "textHtml": "their blood glucose is not being regulated appropriately"
         }
       ],
       "answerIndex": 2,
@@ -6413,24 +6413,24 @@
     {
       "id": "bio_ch04_0057",
       "chapterId": "ch04",
-      "questionHtml": "Correct and appropriate signal transduction processes are generally under strong selective pressure and are determined by the properties of the molecules involved, the concentrations of signal and receptor molecules, and the binding affinit ies between signal and receptor. Therefore, a hormone action is very specific in a species at any one point in time. However, there are examples of very diverse functions of a specific hormone between groups of organisms. For example, thyroxin, which is pr oduced in all vertebrates and many invertebrates, can trigger growth, differentiation, metamorphosis, maturation, reproduction, behavior, temperature tolerance, osmoregulation, or seasonal adaptation depending on the organism in which it is produced. What is the most logical explanation for such different responses triggered by thyroxin in organisms?",
+      "questionHtml": "Correct and appropriate signal transduction processes are generally under strong selective pressure and are determined by the properties of the molecules involved, the concentrations of signal and receptor molecules, and the binding affinities between signal and receptor. Therefore, a hormone action is very specific in a species at any one point in time. However, there are examples of very diverse functions of a specific hormone between groups of organisms. For example, thyroxine, which is produced in all vertebrates and many invertebrates, can trigger growth, differentiation, metamorphosis, maturation, reproduction, behavior, temperature tolerance, osmoregulation, or seasonal adaptation depending on the organism in which it is produced. What is the most logical explanation for such different responses triggered by thyroxine in organisms?",
       "image": null,
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "The concentration of thyroxin varies in different organisms. Invertebrate organisms do not have as much thyroxin as vertebrate organisms."
+          "textHtml": "The concentration of thyroxine varies in different organisms. Invertebrate organisms do not have as much thyroxine as vertebrate organisms."
         },
         {
           "origIdx": 1,
-          "textHtml": "Thyroxin and it s receptor molecules have a different binding affinity in different organisms."
+          "textHtml": "Thyroxine and its receptor molecules have a different binding affinity in different organisms."
         },
         {
           "origIdx": 2,
-          "textHtml": "Receptor molecules for thyroxin are located on different tissues in different organisms."
+          "textHtml": "Receptor molecules for thyroxine are located on different tissues in different organisms."
         },
         {
           "origIdx": 3,
-          "textHtml": "The function of thyroxine in a particular tissue is determined by the genes that a re transcribed by the activated thyroxine receptor."
+          "textHtml": "The function of thyroxine in a particular tissue is determined by the genes that are transcribed by the activated thyroxine receptor."
         }
       ],
       "answerIndex": 3,
@@ -6496,7 +6496,7 @@
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "Hormones are chemical messengers that travel to t arget cells through the circulatory system."
+          "textHtml": "Hormones are chemical messengers that travel to target cells through the circulatory system."
         },
         {
           "origIdx": 1,
@@ -6508,7 +6508,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "Hormones are often regulated through feedback loops. Blo om's Taxonomy: Knowledge/Comprehension"
+          "textHtml": "Hormones are often regulated through feedback loops."
         }
       ],
       "answerIndex": 2,
@@ -6626,7 +6626,7 @@
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "greater production of T 3 than of T 4"
+          "textHtml": "greater production of T3 than of T4"
         },
         {
           "origIdx": 1,
@@ -6673,7 +6673,7 @@
     {
       "id": "bio_ch05_0001",
       "chapterId": "ch05",
-      "questionHtml": "The following table shows the contents of a multivitamin supplement and its percentage of recommended daily values (% DV). Dietary Supplement % DV Vitamin A 70 Vitamin C 100 Vitamin D 100 Vitamin E 150 Vitamin K 13 Vitamin B 1 100 Vitamin B 2 100 Folic acid 100 Vitamin B 12 41.7 Calcium 20 Phosphorus 5 Iodine 100 Magnesium 25 Zinc 100 Copper 100 Chromium 125 Molybdenum 100 Iron 0 The most lik ely reason that some of the vitamins and minerals in this supplement are found at less than 100% is that ________.",
+      "questionHtml": "The following table shows the contents of a multivitamin supplement and its percentage of recommended daily values (% DV).\n\n| Dietary Supplement | % DV |\n|---|---|\n| Vitamin A | 70 |\n| Vitamin C | 100 |\n| Vitamin D | 100 |\n| Vitamin E | 150 |\n| Vitamin K | 13 |\n| Vitamin B1 | 100 |\n| Vitamin B2 | 100 |\n| Folic acid | 100 |\n| Vitamin B12 | 41.7 |\n| Calcium | 20 |\n| Phosphorus | 5 |\n| Iodine | 100 |\n| Magnesium | 25 |\n| Zinc | 100 |\n| Copper | 100 |\n| Chromium | 125 |\n| Molybdenum | 100 |\n| Iron | 0 |\n\nThe most likely reason that some of the vitamins and minerals in this supplement are found at less than 100% is that ________.",
       "image": "images/bio_ch05_0001.webp",
       "options": [
         {
@@ -6686,11 +6686,11 @@
         },
         {
           "origIdx": 2,
-          "textHtml": "it is too easy to over dose on minerals such as phosphorus and calcium"
+          "textHtml": "it is too easy to overdose on minerals such as phosphorus and calcium"
         },
         {
           "origIdx": 3,
-          "textHtml": "it is dangerous to overdose on fat - soluble vitamins such as A and K"
+          "textHtml": "it is dangerous to overdose on fat-soluble vitamins such as A and K"
         }
       ],
       "answerIndex": 3,
@@ -6808,22 +6808,22 @@
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "Endurance is entirely related to diet."
+          "textHtml": "folic acid supplies vitamins that only pregnant women can use"
         },
         {
           "origIdx": 1,
-          "textHtml": "Maintaining elevated blood sugar improves performance."
+          "textHtml": "the fetus makes high levels of folic acid"
         },
         {
           "origIdx": 2,
-          "textHtml": "An early 50 percent drop in blood glucose is associated with improved endurance."
+          "textHtml": "folic acid deprivation is associated with neural tube defects in a fetus"
         },
         {
           "origIdx": 3,
-          "textHtml": "Diet is not at all related to endurance."
+          "textHtml": "folic acid deprivation is a cause of heart abnormalities in a newborn"
         }
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "explanationHtml": ""
     },
     {
@@ -6912,22 +6912,22 @@
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "excludes the need for extracellular digestion"
+          "textHtml": "intracellularly"
         },
         {
           "origIdx": 1,
-          "textHtml": "allows for specialized regions with specialized functions"
+          "textHtml": "extracellularly"
         },
         {
           "origIdx": 2,
-          "textHtml": "allows extensive branching"
+          "textHtml": "in the alimentary canal"
         },
         {
           "origIdx": 3,
-          "textHtml": "facilitates intracellular digestion"
+          "textHtml": "in the gastrovascular cavity"
         }
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "explanationHtml": ""
     },
     {
@@ -7120,19 +7120,19 @@
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "3"
+          "textHtml": "all types of foods begin their enzymatic digestion in the mouth"
         },
         {
           "origIdx": 1,
-          "textHtml": "4"
+          "textHtml": "after leaving the oral cavity, the bolus enters the larynx"
         },
         {
           "origIdx": 2,
-          "textHtml": "5"
+          "textHtml": "the epiglottis prevents swallowed food from entering the trachea"
         },
         {
           "origIdx": 3,
-          "textHtml": "8"
+          "textHtml": "the trachea leads to the esophagus and then to the stomach"
         }
       ],
       "answerIndex": 2,
@@ -7531,7 +7531,7 @@
     {
       "id": "bio_ch05_0034",
       "chapterId": "ch05",
-      "questionHtml": "Nutrient - rich blood from the intestine is carried through the ________ to the liver.",
+      "questionHtml": "Nutrient-rich blood from the intestine is carried through the ________ to the liver.",
       "image": null,
       "options": [
         {
@@ -7548,7 +7548,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "lymphatic system Bloo m's Taxonomy: Knowledge/Comprehension"
+          "textHtml": "lymphatic system"
         }
       ],
       "answerIndex": 2,
@@ -7678,7 +7678,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "parietal cells Bl oom's Taxonomy: Knowledge/Comprehension"
+          "textHtml": "parietal cells"
         }
       ],
       "answerIndex": 0,
@@ -7964,7 +7964,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "blood proteins Bloom's Taxo nomy: Application/Analysis"
+          "textHtml": "blood proteins"
         }
       ],
       "answerIndex": 1,
@@ -7978,19 +7978,19 @@
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "Obesity is a risk factor for development of type II diabetes mellitus."
+          "textHtml": "Secretin increases the flow of bicarbonate ions from the pancreas into the small intestine to neutralize the stomach acid."
         },
         {
           "origIdx": 1,
-          "textHtml": "If you maintain a normal body weight (body mass index less than 25), you will not get type II diabetes mellitus."
+          "textHtml": "Trypsinogen is activated, thus neutralizing the stomach acid."
         },
         {
           "origIdx": 2,
-          "textHtml": "The incidence of type II diabetes mellitus has increased in the past ten years."
+          "textHtml": "Bile salts from the gallbladder neutralize the stomach acid."
         },
         {
           "origIdx": 3,
-          "textHtml": "People who develop type II diabetes mellitus are typically diag nosed in childhood or adolescence."
+          "textHtml": "When pepsinogen activates pepsin, one result is the neutralization of stomach acid in the stomach."
         }
       ],
       "answerIndex": 0,
@@ -8025,7 +8025,7 @@
     {
       "id": "bio_ch05_0053",
       "chapterId": "ch05",
-      "questionHtml": "In a healthy person, after a carbohydrate - rich meal, the production of ________ will increase, causing the uptake of ________ from the blood into liv er cells.",
+      "questionHtml": "In a healthy person, after a carbohydrate-rich meal, the production of ________ will increase, causing the uptake of ________ from the blood into liver cells.",
       "image": null,
       "options": [
         {
@@ -8068,7 +8068,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "eat complex carbohydrates like starch instead of sweets Bloo m's Taxonomy: Application/Analysis"
+          "textHtml": "eat complex carbohydrates like starch instead of sweets"
         }
       ],
       "answerIndex": 2,
@@ -8129,7 +8129,7 @@
     {
       "id": "bio_ch05_0057",
       "chapterId": "ch05",
-      "questionHtml": "Feelings of hunger can be stimulated by the hormone ________, but suppressed by the hormone ________.",
+      "questionHtml": "Feelings of hunger can be stimulated by the hormone ________ but suppressed by the hormone ________.",
       "image": null,
       "options": [
         {
@@ -8883,7 +8883,7 @@
     {
       "id": "bio_ch06_0022",
       "chapterId": "ch06",
-      "questionHtml": "In humans, the follicular cells that remain behind in the ovary following ovulation bec ome ________.",
+      "questionHtml": "In humans, the follicular cells that remain behind in the ovary following ovulation become ________.",
       "image": null,
       "options": [
         {
@@ -8892,7 +8892,7 @@
         },
         {
           "origIdx": 1,
-          "textHtml": "a steroid - hormone synthesizing structure called the corpus luteum"
+          "textHtml": "a steroid-hormone synthesizing structure called the corpus luteum"
         },
         {
           "origIdx": 2,
@@ -8900,7 +8900,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "the placenta, which secretes cervical mucus Bloo m's Taxonomy: Knowledge/Comprehension"
+          "textHtml": "the placenta, which secretes cervical mucus"
         }
       ],
       "answerIndex": 1,
@@ -8926,7 +8926,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "four zygotes Bloo m's Taxonomy: Knowledge/Comprehension"
+          "textHtml": "four zygotes"
         }
       ],
       "answerIndex": 0,
@@ -8952,7 +8952,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "Only III Bloom's Taxon omy: Application/Analysis"
+          "textHtml": "Only III"
         }
       ],
       "answerIndex": 3,
@@ -9585,7 +9585,7 @@
     {
       "id": "bio_ch06_0049",
       "chapterId": "ch06",
-      "questionHtml": "Use the following information to answ er the question. For your internship at the local zoo, you have been assigned to help with the new orangutan - breeding program. Little is known about orangutan reproductive hormones, but hormone feedback cycles are often the same in closely related animals . You have been asked to use your knowledge of the interactions of human reproductive hormones to recommend injections to 🔗 promote ovulation in a female orangutan when a visiting male arrives for a brief breeding visit. Which of the following hormones woul d you use if you want to induce ovulation in a few days?",
+      "questionHtml": "Use the following information to answer the question.\n\nFor your internship at the local zoo, you have been assigned to help with the new orangutan-breeding program. Little is known about orangutan reproductive hormones, but hormone feedback cycles are often the same in closely related animals. You have been asked to use your knowledge of the interactions of human reproductive hormones to recommend injections to promote ovulation in a female orangutan when a visiting male arrives for a brief breeding visit.\n\nWhich of the following hormones would you use if you want to induce ovulation in a few days?",
       "image": null,
       "options": [
         {
@@ -9602,7 +9602,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "follicle - stimulating hormone (FSH)"
+          "textHtml": "follicle-stimulating hormone (FSH)"
         }
       ],
       "answerIndex": 0,
@@ -9793,7 +9793,7 @@
     {
       "id": "bio_ch06_0057",
       "chapterId": "ch06",
-      "questionHtml": "An ectopic pregnancy occurs when a fertilized egg implants somewhere other than in the lining of the ute rus. Usually it implants in the oviduct. Which of the following would be the most likely explanation for such a pregnancy being unsuccessful?",
+      "questionHtml": "An ectopic pregnancy occurs when a fertilized egg implants somewhere other than in the lining of the uterus. Usually it implants in the oviduct. Which of the following would be the most likely explanation for such a pregnancy being unsuccessful?",
       "image": null,
       "options": [
         {
@@ -9802,7 +9802,7 @@
         },
         {
           "origIdx": 1,
-          "textHtml": "Human chorionic gonadotropin (hCG) cannot be produced in the"
+          "textHtml": "Human chorionic gonadotropin (hCG) cannot be produced in the oviduct."
         },
         {
           "origIdx": 2,
@@ -9819,7 +9819,7 @@
     {
       "id": "bio_ch06_0058",
       "chapterId": "ch06",
-      "questionHtml": "Use the following information to answer the question. Estrogens found in the environment have raised concerns about effects on reproductive health of animals. Researchers studied the effects that estrogens in the water have on sexual differentiation in zebrafish. They exposed embryo - larval (0 - 21 days post hatching), and adult (over 200 days post - hatching) fish to three concentrations of 17 (5, 25, and 100 nanograms/liter) that are within the range of concentrations found in water leaving sewage treatment plants in different countries. They then examined the proportion of males and females when the fish exposed at embryo adulthood. Embryo - larval stage fish that had been exposed to 100 ng/l 17β adult populations that had substantially more females than males compared to control groups. Embryo - larval fish that had been exposed to 5 and 25 ng/l of 17β statistically significant shift in the proportion of females. (Brion, F., C. R. Tyler, X. Palazzi, B. Laillet, J. M. Porcher, J. Garric, and P. Flammarion. 2004. Impacts of 17β environme ntally relevant concentrations, on reproduction after exposure during embryo juvenile - , and adult - life stages in zebrafish ( Danio rerio What is the significance of using the concentrations of 5, 25, and 100 ng/l experiment?",
+      "questionHtml": "Use the following information to answer the question.\n\nEstrogens found in the environment have raised concerns about effects on reproductive health of animals. Researchers studied the effects that estrogens in the water have on sexual differentiation in zebrafish. They exposed embryo-larval (0-21 days post-hatching), juvenile (21-42 days post-hatching), and adult (over 200 days post-hatching) fish to three concentrations of 17β-estradiol (5, 25, and 100 nanograms/liter) that are within the range of concentrations found in water leaving sewage treatment plants in different countries. They then examined the proportion of males and females when the fish exposed at embryo-larval and juvenile stages reached adulthood. Embryo-larval stage fish that had been exposed to 100 ng/L 17β-estradiol resulted in adult populations that had substantially more females than males compared to control groups. Embryo-larval fish that had been exposed to 5 and 25 ng/L of 17β-estradiol did not show a statistically significant shift in the proportion of females. (Brion, F., et al., 2004, Aquatic Toxicology 68:193-217.)\n\nWhat is the significance of using the concentrations of 5, 25, and 100 ng/L of 17β-estradiol in this experiment?",
       "image": null,
       "options": [
         {
@@ -9836,7 +9836,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "These concentrations are standar d in toxicology assays. oviduct. - hatching), juvenile (21 - 42 days post - β - estradiol - larval an d juvenile stages reached - estradiol resulted in - estradiol did not show a - estradiol, including - larval - , ). Aquatic Toxicology 68:193 - 217.) of 17 β - estradiol in this"
+          "textHtml": "These concentrations are standard in toxicology assays."
         }
       ],
       "answerIndex": 1,
@@ -9845,24 +9845,24 @@
     {
       "id": "bio_ch06_0059",
       "chapterId": "ch06",
-      "questionHtml": "Use the following information to answer the question. Estrogens found in the environment have raised concerns about effects on reproductive health of animals. R esearchers studied the effects that estrogens in the water have on sexual differentiation in zebrafish. They exposed embryo - larval (0 - 21 days post hatching), and adult (over 200 days post - hatching) fish to three concent (5, 25, and 100 nanograms/liter) that are within the range of concentrations found in water leaving sewage treatment plants in different countries. They then examined the proportion of males and females when the fish exposed at emb adulthood. Embryo - larval stage fish that had been exposed to 100 ng/l 17β adult populations that had substantially more females than males compared to control groups. Embryo - larval fish that had been exposed to 5 and 25 ng/l of 17β statistically significant shift in the proportion of females. (Brion, F., C. R. Tyler, X. Palazzi, B. Laillet, J. M. Porcher, J. Garric, and P. Flammarion. 2004. Impacts of 17β environmentally relevant concentrations, on reproduction after exposure during embryo juvenile - , and adult - life stages in zebrafish ( Danio rerio You are assigned to write the report to the Environmental Prote what level of 17 β - estradiol to permit in sewage output. You do not want to make the level any lower than necessary, because it requires substantial additional money for the extra treatment of sewage. Given the data presented, what concentration of 17β to prevent feminization of fish?",
+      "questionHtml": "Use the following information to answer the question.\n\nEstrogens found in the environment have raised concerns about effects on reproductive health of animals. Researchers studied the effects that estrogens in the water have on sexual differentiation in zebrafish. They exposed embryo-larval (0-21 days post-hatching), juvenile (21-42 days post-hatching), and adult (over 200 days post-hatching) fish to three concentrations of 17β-estradiol (5, 25, and 100 nanograms/liter) that are within the range of concentrations found in water leaving sewage treatment plants in different countries. They then examined the proportion of males and females when the fish exposed at embryo-larval and juvenile stages reached adulthood. Embryo-larval stage fish that had been exposed to 100 ng/L 17β-estradiol resulted in adult populations that had substantially more females than males compared to control groups. Embryo-larval fish that had been exposed to 5 and 25 ng/L of 17β-estradiol did not show a statistically significant shift in the proportion of females. (Brion, F., et al., 2004, Aquatic Toxicology 68:193-217.)\n\nYou are assigned to write the report to the Environmental Protection Agency that needs to decide what level of 17β-estradiol to permit in sewage output. You do not want to make the level any lower than necessary, because it requires substantial additional money for the extra treatment of sewage. Given the data presented, what concentration of 17β-estradiol would you suggest is safe to prevent feminization of fish?",
       "image": null,
       "options": [
         {
           "origIdx": 0,
-          "textHtml": "2.5 ng/l"
+          "textHtml": "5 ng/L"
         },
         {
           "origIdx": 1,
-          "textHtml": "12.5 ng/l"
+          "textHtml": "12.5 ng/L"
         },
         {
           "origIdx": 2,
-          "textHtml": "25 ng/l"
+          "textHtml": "25 ng/L"
         },
         {
           "origIdx": 3,
-          "textHtml": "100 ng/l"
+          "textHtml": "100 ng/L"
         }
       ],
       "answerIndex": 2,
@@ -9871,7 +9871,7 @@
     {
       "id": "bio_ch06_0060",
       "chapterId": "ch06",
-      "questionHtml": "Which of the following is the most likely explanation for the absence of a protective fi blocking the passage of alcohol between the maternal and fetal circulations in humans?",
+      "questionHtml": "Which of the following is the most likely explanation for the absence of a protective filter blocking the passage of alcohol between the maternal and fetal circulations in humans?",
       "image": null,
       "options": [
         {
@@ -9888,7 +9888,7 @@
         },
         {
           "origIdx": 3,
-          "textHtml": "Alcohol has some positive effects on the fetus, so evolution has resulted in an intermediate level of filtering that blocks all but the worst a - hatching), juvenile (21 - 42 days post - rations of 17β - estradiol ryo - larval and juvenile stages reached - estradiol resulted in - estradiol did not show a - estradiol, includ ing - larval - , ). Aquatic Toxicology 68:193 - 217.) ction Agency that needs to decide - estradiol would you suggest is safe lter buses of alcohol."
+          "textHtml": "Alcohol has some positive effects on the fetus, so evolution has resulted in an intermediate level of filtering that blocks all but the worst abuses of alcohol."
         }
       ],
       "answerIndex": 1,
